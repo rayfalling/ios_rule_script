@@ -19,7 +19,7 @@
 
 ## 自动更新
 
-[Refresh rules](https://github.com/rayfalling/ios_rule_script/actions/workflows/update.yml) 每天北京时间 04:17 触发，也可以选择 Run workflow。运行摘要列出各组增减、保留原因和不可用来源。抓取失败、校验失败或没有差异时不会发布无效版本。推送只涉及分流规则、分组说明和增量记录。
+[Refresh rules](https://github.com/rayfalling/ios_rule_script/actions/workflows/update.yml) 每天北京时间 04:00 触发，也可以选择 Run workflow。运行摘要列出各组增减、保留原因和不可用来源。抓取失败、校验失败或没有差异时不会发布无效版本。推送只涉及分流规则、分组说明和增量记录。
 
 1. [历史提取器](generator/history.py) 读取归档版本和 6 个历史提交。分类、1,068 个去重来源、子规则、排除项和输出变体见 [rules.json](config/rules.json)。[history.json](config/history.json) 保存旧来源及最后出现的采样提交，旧链接只作考证。
 2. [下载器](generator/fetch.py) 按仓库批量下载，只读取指定文本。原项目的本地输入直接取自 [source/rule](source/rule)。[解析器](generator/parse.py) 处理常用分流语法、域名、地址段和部分过滤器语法。忽略未知格式，禁止执行远端内容。

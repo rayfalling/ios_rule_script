@@ -6,7 +6,7 @@
 
 | 内容 | 维护范围 |
 | --- | --- |
-| [Clash / Mihomo](rule/Clash) | 689 组，含嵌套分类。原路径保留，分组页面列出实际存在的文件 |
+| [Clash / Mihomo](rule/Clash) | 691 组，含 689 组原分类及独立维护的 [OpenRouter](rule/Clash/OpenRouter) 和 [Groq](rule/Clash/Groq)。原路径保留，分组页面列出实际存在的文件 |
 | [AdGuard](rule/AdGuard) | 6 份列表，从对应 Clash 组的 DOMAIN 和 DOMAIN-SUFFIX 导出 |
 | [复写](rewrite) | Loon、Quantumult X、Shadowrocket、Stash 和 Surge 的历史版本。保留源文件和 7 个被引用的 JS，不自动执行或更新外部脚本 |
 

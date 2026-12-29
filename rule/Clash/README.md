@@ -1,5 +1,7 @@
 ## 分类
 
+自维护 AI 分流　[OpenRouter](OpenRouter/README.md) · [Groq](Groq/README.md)
+
 
 |📵Advertising|  |  |  |  |
 | ---- | ---- | ---- | ---- | ---- |

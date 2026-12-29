@@ -52,6 +52,8 @@ def restrict_networks(news, original):
 
 
 def reconcile(key, spec, previous, state, inputs, inherited, excluded):
+    if 'local' in spec:
+        return spec['local'], None, 'current' if previous == spec['local'] else 'updated'
     fixed = load_base(previous, state)
     base = set(fixed)
     fresh = set(inherited)
@@ -106,14 +108,22 @@ def reconcile(key, spec, previous, state, inputs, inherited, excluded):
 
 
 def inventory(specs):
-    assert len(specs) == 689 and {f.parent.relative_to(ROOT).as_posix() for f in ROOT.rglob('*.list')} == specs.keys()
+    assert len(specs) == 691 and {f.parent.relative_to(ROOT).as_posix() for f in ROOT.rglob('*.list')} == specs.keys()
     assert {f.stem for f in AD.rglob('*.txt')} == AD_NAMES
-    assert sum(len(v['outputs']) for v in specs.values()) == 2194
+    assert sum(len(v['outputs']) for v in specs.values()) == 2200
     assert len([p for p in Path('rewrite').rglob('*') if p.is_file()]) == 111
 
 
 def run(cache, offline=False, apply=False, check=False, report=None):
     specs = json.loads(read(SPECS))
+    # Independent, locally maintained groups are outside the upstream historical inventory.
+    for key in ('OpenRouter', 'Groq'):
+        src = Path('source/rule/AI') / (key + '.list')
+        rules = sorted(parse(read(src)))
+        if not rules or set(rules) != set(rows(read(src))):
+            raise ValueError(f'Invalid local provider: {src}')
+        specs[key] = dict(sources=[], include=[], exclude=[], flags=[], local=rules,
+                          outputs=['.list', '.yaml', '_No_Resolve.yaml'])
     inventory(specs)
     managed = json.loads(read(STATE))
     order = graphlib.TopologicalSorter({k: v['include'] + v['exclude'] for k, v in specs.items()})
@@ -167,7 +177,7 @@ def run(cache, offline=False, apply=False, check=False, report=None):
             else:
                 managed.pop(key, None)
     if check:
-        print('Verified 689 Clash groups, 2194 Clash files and 6 AdGuard lists; one frozen legacy TXT.')
+        print('Verified 691 Clash groups, 2200 Clash files and 6 AdGuard lists; one frozen legacy TXT.')
         return
     if apply:
         write(STATE, json.dumps(managed, sort_keys=True, indent=2, ensure_ascii=False) + '\n')

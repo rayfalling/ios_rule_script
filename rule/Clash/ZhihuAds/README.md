@@ -4,14 +4,14 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) ![](https://shields.io/badge/-MITM--HOSTNAME合并-brightgreen) 
 
-知乎广告拦截规则由《RULE GENERATOR 规则生成器》自动生成。
+知乎广告拦截规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
 请通过【中华人民共和国 People's Republic of China】合法的互联网出入口信道访问规则中的地址，并确保在使用过程中符合相关法律法规。
 
 ## 规则说明
-本分流规则，需要搭配 https://github.com/blackmatrix7/ios_rule_script/tree/master/script/zhihu 使用。
+本分流规则，需要搭配 https://github.com/rayfalling/ios_rule_script/tree/master/script/zhihu 使用。
 
 ## 规则统计
 
@@ -30,36 +30,21 @@
 
 #### 使用说明
 - ZhihuAds.yaml，请使用 behavior: "classical"。
-- ZhihuAds_Resolve.yaml，请使用 behavior: "classical"。
+- ZhihuAds_No_Resolve.yaml，请使用 behavior: "classical"。
 
 #### 配置建议
 - ZhihuAds.yaml 单独使用。
-- ZhihuAds_Resolve.yaml 单独使用。
+- ZhihuAds_No_Resolve.yaml 单独使用。
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ZhihuAds/ZhihuAds.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ZhihuAds/ZhihuAds.list
 
-**MASTER分支 CDN (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ZhihuAds/ZhihuAds.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ZhihuAds/ZhihuAds.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ZhihuAds/ZhihuAds_No_Resolve.yaml
 
-**MASTER分支 GHProxy (每日更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ZhihuAds/ZhihuAds.yaml
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ZhihuAds/ZhihuAds.yaml
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ZhihuAds/ZhihuAds.yaml
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ZhihuAds/ZhihuAds.yaml
 
 ## 子规则/排除规则
 

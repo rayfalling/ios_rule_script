@@ -1,9 +1,9 @@
 #!name= AdvertisingLite
 #!desc= 最后更新时间 2025-07-12 02:12:05
-#!openUrl= https://github.com/blackmatrix7/ios_rule_script
+#!openUrl= https://github.com/rayfalling/ios_rule_script
 #!author= blackmatrix7
-#!homepage= https://github.com/blackmatrix7/ios_rule_script
-#!icon= https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/avatar.jpg
+#!homepage= https://github.com/rayfalling/ios_rule_script
+#!icon= https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/source/avatar.jpg
 #!reject= 1229
 #!mitm= 902
 #!total= 2131

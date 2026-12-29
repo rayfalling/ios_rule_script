@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) 
 
-Google规则由《RULE GENERATOR 规则生成器》自动生成。
+Google规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -33,36 +33,21 @@ Google规则由《RULE GENERATOR 规则生成器》自动生成。
 
 #### 使用说明
 - Google.yaml，请使用 behavior: "classical"。
-- Google_Resolve.yaml，请使用 behavior: "classical"。
+- Google_No_Resolve.yaml，请使用 behavior: "classical"。
 
 #### 配置建议
 - Google.yaml 单独使用。
-- Google_Resolve.yaml 单独使用。
+- Google_No_Resolve.yaml 单独使用。
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Google/Google.list
 
-**MASTER分支 CDN (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Google/Google.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Google/Google_No_Resolve.yaml
 
-**MASTER分支 GHProxy (每日更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Google/Google.yaml
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Google/Google.yaml
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Google/Google.yaml
 
 ## 子规则/排除规则
 
@@ -82,7 +67,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 《Google》的数据来自以下链接，如与本项目的《Google》规则混合使用，可能会造成规则大量重复。
 
 - https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Google/Google.list
+- https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/source/rule/Google/Google.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list
 - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt

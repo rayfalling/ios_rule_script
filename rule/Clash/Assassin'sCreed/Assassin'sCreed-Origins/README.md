@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4)
 
-刺客教条 起源规则由《RULE GENERATOR 规则生成器》自动生成。
+刺客教条 起源规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -31,17 +31,12 @@
 - Assassin'sCreed-Origins.yaml 单独使用。
 
 #### 规则链接
-**实时版**
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/masterE:\Projects\RuleGenerator\temp\Github\rule/Clash/Assassin'sCreed/Assassin'sCreed-Origins/Assassin'sCreed-Origins.yaml
+**master**
 
-**实时版CDN**
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@masterE:\Projects\RuleGenerator\temp\Github\rule/Clash/Assassin'sCreed/Assassin'sCreed-Origins/Assassin'sCreed-Origins.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Assassin'sCreed/Assassin'sCreed-Origins/Assassin'sCreed-Origins.list
 
-**稳定版**
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/releaseE:\Projects\RuleGenerator\temp\Github\rule/Clash/Assassin'sCreed/Assassin'sCreed-Origins/Assassin'sCreed-Origins.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Assassin'sCreed/Assassin'sCreed-Origins/Assassin'sCreed-Origins.yaml
 
-**稳定版CDN**
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@releaseE:\Projects\RuleGenerator\temp\Github\rule/Clash/Assassin'sCreed/Assassin'sCreed-Origins/Assassin'sCreed-Origins.yaml
 
 ## 子规则/排除规则
 

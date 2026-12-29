@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) 
 
-Facebook规则由《RULE GENERATOR 规则生成器》自动生成。
+Facebook规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -28,36 +28,21 @@ Facebook规则由《RULE GENERATOR 规则生成器》自动生成。
 
 #### 使用说明
 - Facebook.yaml，请使用 behavior: "classical"。
-- Facebook_Resolve.yaml，请使用 behavior: "classical"。
+- Facebook_No_Resolve.yaml，请使用 behavior: "classical"。
 
 #### 配置建议
 - Facebook.yaml 单独使用。
-- Facebook_Resolve.yaml 单独使用。
+- Facebook_No_Resolve.yaml 单独使用。
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Facebook/Facebook.list
 
-**MASTER分支 CDN (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Facebook/Facebook.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Facebook/Facebook_No_Resolve.yaml
 
-**MASTER分支 GHProxy (每日更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Facebook/Facebook.yaml
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Facebook/Facebook.yaml
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Facebook/Facebook.yaml
 
 ## 子规则/排除规则
 
@@ -68,7 +53,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《Facebook》的数据来自以下链接，如与本项目的《Facebook》规则混合使用，可能会造成规则大量重复。
 
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Facebook/Facebook.list
+- https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/source/rule/Facebook/Facebook.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Facebook.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Facebook.yaml

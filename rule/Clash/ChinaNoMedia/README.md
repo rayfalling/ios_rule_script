@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) 
 
-ChinaNoMedia规则由《RULE GENERATOR 规则生成器》自动生成。
+ChinaNoMedia规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -32,63 +32,34 @@ ChinaNoMedia规则由《RULE GENERATOR 规则生成器》自动生成。
 
 #### 使用说明
 - ChinaNoMedia.yaml，请使用 behavior: "classical"。
-- ChinaNoMedia_Resolve.yaml，请使用 behavior: "classical"。
+- ChinaNoMedia_No_Resolve.yaml，请使用 behavior: "classical"。
 - ChinaNoMedia_Classical.yaml，请使用 behavior: "classical"。
 - ChinaNoMedia_Domain.yaml，请使用 behavior: "domain"。
 
 #### 配置建议
 - ChinaNoMedia_Classical.yaml 单独使用。
 - ChinaNoMedia.yaml、ChinaNoMedia_Domain.yaml 共同使用。
-- ChinaNoMedia_Resolve.yaml、ChinaNoMedia_Domain.yaml 共同使用。
+- ChinaNoMedia_No_Resolve.yaml、ChinaNoMedia_Domain.yaml 共同使用。
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia.list
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical.yaml
 
-**MASTER分支 CDN (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical_No_Resolve.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaNoMedia/ChinaNoMedia.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain_For_Clash.txt
 
-**MASTER分支 GHProxy (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_No_Resolve.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaNoMedia/ChinaNoMedia.yaml
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical.yaml
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaNoMedia/ChinaNoMedia.yaml
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical.yaml
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaNoMedia/ChinaNoMedia.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaNoMedia/ChinaNoMedia_Classical.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/ChinaNoMedia/ChinaNoMedia_Domain.txt
 
 ## 子规则/排除规则
 
@@ -108,7 +79,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 《ChinaNoMedia》的数据来自以下链接，如与本项目的《ChinaNoMedia》规则混合使用，可能会造成规则大量重复。
 
 - https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/China/China.list
+- https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/source/rule/China/China.list
 - https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list
 - https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml

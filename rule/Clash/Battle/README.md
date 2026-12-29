@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) 
 
-Battle规则由《RULE GENERATOR 规则生成器》自动生成。
+Battle规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -26,36 +26,21 @@ Battle规则由《RULE GENERATOR 规则生成器》自动生成。
 
 #### 使用说明
 - Battle.yaml，请使用 behavior: "classical"。
-- Battle_Resolve.yaml，请使用 behavior: "classical"。
+- Battle_No_Resolve.yaml，请使用 behavior: "classical"。
 
 #### 配置建议
 - Battle.yaml 单独使用。
-- Battle_Resolve.yaml 单独使用。
+- Battle_No_Resolve.yaml 单独使用。
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Battle/Battle.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Battle/Battle.list
 
-**MASTER分支 CDN (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Battle/Battle.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Battle/Battle.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Battle/Battle_No_Resolve.yaml
 
-**MASTER分支 GHProxy (每日更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Battle/Battle.yaml
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Battle/Battle.yaml
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Battle/Battle.yaml
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/Battle/Battle.yaml
 
 ## 子规则/排除规则
 

@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN与DOMAIN--KEYWORD合并-9cf) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) 
 
-IPTV大陆规则由《RULE GENERATOR 规则生成器》自动生成。
+IPTV大陆规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -26,7 +26,7 @@ IPTV大陆规则由《RULE GENERATOR 规则生成器》自动生成。
 
 #### 使用说明
 - IPTVMainland.yaml，请使用 behavior: "classical"。
-- IPTVMainland_Resolve.yaml，请使用 behavior: "classical"。
+- IPTVMainland_No_Resolve.yaml，请使用 behavior: "classical"。
 - IPTVMainland_Classical.yaml，请使用 behavior: "classical"。
 - IPTVMainland_IP.yaml，请使用 behavior: "ipcidr"。
 - IPTVMainland_IP_No_IPv6.yaml，请使用 behavior: "ipcidr"。
@@ -34,68 +34,25 @@ IPTV大陆规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 配置建议
 - IPTVMainland_Classical.yaml 单独使用。
 - IPTVMainland.yaml、IPTVMainland_IP.yaml 共同使用。
-- IPTVMainland_Resolve.yaml、IPTVMainland_IP.yaml 共同使用。
+- IPTVMainland_No_Resolve.yaml、IPTVMainland_IP.yaml 共同使用。
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland.list
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_IP.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_IP.txt
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_Classical_No_Resolve.yaml
 
-**MASTER分支 CDN (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_IP.txt
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/IPTVMainland/IPTVMainland.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_IP.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/IPTVMainland/IPTVMainland_IP.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_No_Resolve.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/IPTVMainland/IPTVMainland_IP.txt
-
-**MASTER分支 GHProxy (每日更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_IP.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/IPTVMainland/IPTVMainland_IP.txt
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland.yaml
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland_IP.yaml
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland_IP.txt
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/IPTVMainland/IPTVMainland.yaml
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/IPTVMainland/IPTVMainland_IP.yaml
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/IPTVMainland/IPTVMainland_IP.txt
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland_IP.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland_Classical.yaml
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/IPTVMainland/IPTVMainland_IP.txt
 
 ## 子规则/排除规则
 

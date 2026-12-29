@@ -1,0 +1,46 @@
+name: Refresh rules
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 20 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-master
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check baseline and rewrite assets
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 -m generator.build --check
+      - name: Fetch, reconcile and verify
+        run: |
+          python3 -m generator.build --apply --report "$GITHUB_STEP_SUMMARY"
+          python3 -m generator.build --check
+      - name: Publish changed providers only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- rule/Clash rule/AdGuard config/managed.json
+          if git diff --cached --quiet; then
+            echo "No rule changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Refresh verified Clash and AdGuard rules"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:master

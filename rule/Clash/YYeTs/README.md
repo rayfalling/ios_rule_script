@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) 
 
-人人影视规则由《RULE GENERATOR 规则生成器》自动生成。
+人人影视规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -25,36 +25,21 @@
 
 #### 使用说明
 - YYeTs.yaml，请使用 behavior: "classical"。
-- YYeTs_Resolve.yaml，请使用 behavior: "classical"。
+- YYeTs_No_Resolve.yaml，请使用 behavior: "classical"。
 
 #### 配置建议
 - YYeTs.yaml 单独使用。
-- YYeTs_Resolve.yaml 单独使用。
+- YYeTs_No_Resolve.yaml 单独使用。
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YYeTs/YYeTs.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/YYeTs/YYeTs.list
 
-**MASTER分支 CDN (每日更新)**
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/YYeTs/YYeTs.yaml
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YYeTs/YYeTs.yaml
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/YYeTs/YYeTs_No_Resolve.yaml
 
-**MASTER分支 GHProxy (每日更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YYeTs/YYeTs.yaml
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/YYeTs/YYeTs.yaml
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/YYeTs/YYeTs.yaml
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Clash/YYeTs/YYeTs.yaml
 
 ## 子规则/排除规则
 

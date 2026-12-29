@@ -4,7 +4,7 @@
 
 ![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-Stash定制化规则-7cd1e3) ![](https://shields.io/badge/-URL--REGEX转REWRITE-945431) 
 
-本项目的知乎助手Plus规则由《RULE GENERATOR 规则生成器》自动生成。
+本项目的知乎助手Plus规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
 
 所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
 
@@ -12,7 +12,7 @@
 ## 规则说明
 知乎助手，Shadowrocket与Stash由规则生成器转换。
 
-详细的使用配置，请见 https://github.com/blackmatrix7/ios_rule_script/tree/master/script/zhihu
+详细的使用配置，请见 https://github.com/rayfalling/ios_rule_script/tree/master/script/zhihu
 
 ## 规则统计
 
@@ -31,29 +31,10 @@
 ## Stash 
 
 #### 规则链接
-**MASTER分支 (每日更新)**
+**master**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rewrite/Stash/ZhihuAssistant/ZhihuAssistantPlus/zhihu_plus.stoverride
+https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rewrite/Stash/ZhihuAssistant/ZhihuAssistantPlus/zhihu_plus.stoverride
 
-**MASTER分支 CDN (每日更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rewrite/Stash/ZhihuAssistant/ZhihuAssistantPlus/zhihu_plus.stoverride
-
-**MASTER分支 GHProxy (每日更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rewrite/Stash/ZhihuAssistant/ZhihuAssistantPlus/zhihu_plus.stoverride
-
-**RELEASE分支 (不定时更新)**
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rewrite/Stash/ZhihuAssistant/ZhihuAssistantPlus/zhihu_plus.stoverride
-
-**RELEASE分支CDN (不定时更新)**
-
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rewrite/Stash/ZhihuAssistant/ZhihuAssistantPlus/zhihu_plus.stoverride
-
-**RELEASE分支 GHProxy (不定时更新)**
-
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rewrite/Stash/ZhihuAssistant/ZhihuAssistantPlus/zhihu_plus.stoverride
 
 ## 子规则
 

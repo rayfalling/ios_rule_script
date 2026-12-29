@@ -1,10 +1,10 @@
 # NAME: iCloud
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-30 02:43:26
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 60
-# TOTAL: 61
+# DOMAIN-SUFFIX: 61
+# TOTAL: 62
 payload:
   - DOMAIN-SUFFIX,apple-cloudkit.com
   - DOMAIN-SUFFIX,apple-icloud.cn
@@ -67,3 +67,4 @@ payload:
   - DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net
   - DOMAIN-SUFFIX,wwwicloud.com
   - DOMAIN-KEYWORD,icloud.com.akadns.net
+  - DOMAIN-SUFFIX,icloud.com.edgekey.net

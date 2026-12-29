@@ -1,12 +1,12 @@
 # NAME: TikTok
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-16 04:51:01
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN: 4
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 28
+# DOMAIN-SUFFIX: 33
 # PROCESS-NAME: 1
-# TOTAL: 35
+# TOTAL: 40
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
@@ -42,3 +42,8 @@ DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,tiktok
 PROCESS-NAME,com.zhiliaoapp.musically
+DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,ttcdn-us.com
+DOMAIN-SUFFIX,ttlivecdn.com
+DOMAIN-SUFFIX,ttoverseaus.net
+DOMAIN-SUFFIX,ttwstatic.com

@@ -12,15 +12,16 @@ Steam规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库�
 
 ## 规则统计
 
-最后更新时间：2026-10-24 04:55:18
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
+| DOMAIN | 1  | 
 | DOMAIN-KEYWORD | 3  | 
-| DOMAIN-SUFFIX | 54  | 
+| DOMAIN-SUFFIX | 58  | 
 | IP-CIDR | 12  | 
-| TOTAL | 69  | 
+| TOTAL | 74  | 
 
 
 ## Clash 

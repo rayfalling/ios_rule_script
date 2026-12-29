@@ -1,12 +1,12 @@
 # NAME: Alibaba
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-08-12 02:08:43
-# DOMAIN-SUFFIX: 1266
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 1325
 # IP-CIDR: 53
 # IP-CIDR6: 1
 # PROCESS-NAME: 1
-# TOTAL: 1321
+# TOTAL: 1380
 +.10029.com
 +.1688.com
 +.17lai.org
@@ -1273,3 +1273,62 @@
 +.zuodao.com
 +.zwmrxd.com
 +.zwtianshangm.com
++.11222.cn
++.56xiniao.com
++.88cha.com
++.acloudrender.com
++.ae-rus.net
++.aedns.ru
++.aeplatform.ru
++.aestatic.net
++.ali-health.com
++.alibabacloudsso.com
++.alibabafonts.com
++.alibabafoundation.com
++.alibabapictures.com
++.aliexpress-media.com
++.aligames.com
++.alihealth.cn
++.alihive.com
++.aliyundrive.cloud
++.aliyunfile.com
++.amap.net
++.cueme.cn
++.danniao.com
++.dianwoda.cn
++.dianwoda.com
++.dingstore.cn
++.dingtalkcloud.com
++.doservice.com
++.duanqu.com
++.fcapp.run
++.fengniaojipei.net
++.freshippo.com
++.goofish.com
++.hmxs.cn
++.hupan.com
++.jiaoyimao.cn
++.kaolacdn.com
++.lingxigames.com
++.lydaas.cn
++.lydaas.com
++.lydaas.com.cn
++.lydaas.net
++.lydass.cn
++.lydass.com.cn
++.lydass.net
++.mappcloud.com
++.mayibao.cn
++.miaoya.cn
++.pp.cn
++.puata.info
++.shejijia.com
++.shujupie.com
++.taobao.net
++.taotian.com
++.uc-engine.cn
++.xixikf.cn
++.youku.tv
++.youkuhonor.com
++.youkuplay.com
++.ztna-dingtalk.com

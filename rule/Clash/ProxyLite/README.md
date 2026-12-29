@@ -15,17 +15,17 @@ ProxyLite规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓
 
 ## 规则统计
 
-最后更新时间：2026-10-26 04:17:17
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 24  | 
 | DOMAIN-KEYWORD | 20  | 
-| DOMAIN-SUFFIX | 861  | 
+| DOMAIN-SUFFIX | 869  | 
 | IP-CIDR | 89  | 
 | IP-CIDR6 | 4  | 
-| TOTAL | 998  | 
+| TOTAL | 1006  | 
 
 
 ## Clash 

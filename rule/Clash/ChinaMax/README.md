@@ -21,19 +21,19 @@
 
 ## 规则统计
 
-最后更新时间：2026-10-28 05:43:05
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 271  | 
+| DOMAIN | 283  | 
 | DOMAIN-KEYWORD | 13  | 
-| DOMAIN-SUFFIX | 110207  | 
+| DOMAIN-SUFFIX | 113965  | 
 | IP-ASN | 1  | 
-| IP-CIDR | 8244  | 
-| IP-CIDR6 | 4312  | 
+| IP-CIDR | 8278  | 
+| IP-CIDR6 | 4313  | 
 | PROCESS-NAME | 14  | 
-| TOTAL | 123062  | 
+| TOTAL | 126867  | 
 
 
 ## Clash 

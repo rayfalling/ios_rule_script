@@ -12,7 +12,7 @@ Netflix规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓�
 
 ## 规则统计
 
-最后更新时间：2025-07-30 02:08:18
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
@@ -20,10 +20,10 @@ Netflix规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓�
 | DOMAIN | 3  | 
 | DOMAIN-KEYWORD | 4  | 
 | DOMAIN-SUFFIX | 30  | 
-| IP-CIDR | 1115  | 
+| IP-CIDR | 1116  | 
 | IP-CIDR6 | 4  | 
 | PROCESS-NAME | 1  | 
-| TOTAL | 1157  | 
+| TOTAL | 1158  | 
 
 
 ## Clash 

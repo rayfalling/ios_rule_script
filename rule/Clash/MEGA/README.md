@@ -12,16 +12,16 @@ MEGA规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库�
 
 ## 规则统计
 
-最后更新时间：2025-06-06 09:17:45
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN-SUFFIX | 3  | 
+| DOMAIN-SUFFIX | 6  | 
 | IP-CIDR | 3  | 
 | IP-CIDR6 | 7  | 
 | PROCESS-NAME | 1  | 
-| TOTAL | 14  | 
+| TOTAL | 17  | 
 
 
 ## Clash 

@@ -12,18 +12,18 @@ GlobalMedia规则由原作者的 RULE GENERATOR 生成。当前维护方式见[�
 
 ## 规则统计
 
-最后更新时间：2025-12-08 02:08:06
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 37  | 
+| DOMAIN | 40  | 
 | DOMAIN-KEYWORD | 26  | 
-| DOMAIN-SUFFIX | 1275  | 
-| IP-CIDR | 918  | 
+| DOMAIN-SUFFIX | 1279  | 
+| IP-CIDR | 920  | 
 | IP-CIDR6 | 6  | 
 | PROCESS-NAME | 3  | 
-| TOTAL | 2265  | 
+| TOTAL | 2274  | 
 
 
 ## Clash 

@@ -1,10 +1,10 @@
 # NAME: GlobalScholar
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-05-28 02:51:09
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 229
-# TOTAL: 230
+# DOMAIN-SUFFIX: 230
+# TOTAL: 231
 payload:
   - DOMAIN,scholar.google.com
   - DOMAIN-SUFFIX,1lib.cloud
@@ -236,3 +236,4 @@ payload:
   - DOMAIN-SUFFIX,zlibcdn.com
   - DOMAIN-SUFFIX,zlibcdn2.com
   - DOMAIN-SUFFIX,zotero.org
+  - DOMAIN-SUFFIX,cnki.net

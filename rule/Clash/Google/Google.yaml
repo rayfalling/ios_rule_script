@@ -1,14 +1,14 @@
 # NAME: Google
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-05-12 02:38:11
-# DOMAIN: 1
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN: 2
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 684
+# DOMAIN-SUFFIX: 736
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # PROCESS-NAME: 6
-# TOTAL: 701
+# TOTAL: 754
 payload:
   - DOMAIN,voice.telephony.goog
   - DOMAIN-SUFFIX,0emm.com
@@ -711,3 +711,56 @@ payload:
   - PROCESS-NAME,com.google.android.gsf
   - PROCESS-NAME,com.google.android.play.games
   - PROCESS-NAME,BackupandSync
+  - DOMAIN,antigravity.static.usercontent.goog
+  - DOMAIN-SUFFIX,actifio.com
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN-SUFFIX,ai.studio
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,app-ads-services.com
+  - DOMAIN-SUFFIX,app-analytics-services-att.com
+  - DOMAIN-SUFFIX,azabu-u.ac.jp
+  - DOMAIN-SUFFIX,calicolabs.com
+  - DOMAIN-SUFFIX,couchcoaster.jp
+  - DOMAIN-SUFFIX,delivery.dmkt-sp.jp
+  - DOMAIN-SUFFIX,docs.new
+  - DOMAIN-SUFFIX,doubleclick-net.com
+  - DOMAIN-SUFFIX,doubleclick.cn
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
+  - DOMAIN-SUFFIX,doubleclick1.xyz
+  - DOMAIN-SUFFIX,doubleclick2.xyz
+  - DOMAIN-SUFFIX,doubleclick3.xyz
+  - DOMAIN-SUFFIX,doubleclick4.xyz
+  - DOMAIN-SUFFIX,doubleclick5.xyz
+  - DOMAIN-SUFFIX,doubleclick6.xyz
+  - DOMAIN-SUFFIX,doubleclicks.me
+  - DOMAIN-SUFFIX,ehg-youtube.hitbox.com
+  - DOMAIN-SUFFIX,firebase.com
+  - DOMAIN-SUFFIX,firebase.dev
+  - DOMAIN-SUFFIX,firebase.io
+  - DOMAIN-SUFFIX,fitbit.com
+  - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,get.new
+  - DOMAIN-SUFFIX,get.rsvp
+  - DOMAIN-SUFFIX,gfiber.com
+  - DOMAIN-SUFFIX,haplorrhini.com
+  - DOMAIN-SUFFIX,hey.boo
+  - DOMAIN-SUFFIX,idx.dev
+  - DOMAIN-SUFFIX,isomorphiclabs.com
+  - DOMAIN-SUFFIX,kaggle.net
+  - DOMAIN-SUFFIX,kaggleusercontent.com
+  - DOMAIN-SUFFIX,m-78.jp
+  - DOMAIN-SUFFIX,new.day
+  - DOMAIN-SUFFIX,nichibenren.or.jp
+  - DOMAIN-SUFFIX,nicorette.co.kr
+  - DOMAIN-SUFFIX,openxla.org
+  - DOMAIN-SUFFIX,pub.dev
+  - DOMAIN-SUFFIX,sheets.new
+  - DOMAIN-SUFFIX,slides.new
+  - DOMAIN-SUFFIX,ssl-youtube.2cnt.net
+  - DOMAIN-SUFFIX,webpass.net
+  - DOMAIN-SUFFIX,whats.new
+  - DOMAIN-SUFFIX,wing.com
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
+  - DOMAIN-SUFFIX,youtube.112.2o7.net
+  - DOMAIN-SUFFIX,youtube.2cnt.net

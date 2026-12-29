@@ -12,14 +12,14 @@ HuluUSA规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓�
 
 ## 规则统计
 
-最后更新时间：2025-06-06 09:17:41
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN-SUFFIX | 52  | 
+| DOMAIN-SUFFIX | 57  | 
 | PROCESS-NAME | 1  | 
-| TOTAL | 53  | 
+| TOTAL | 58  | 
 
 
 ## Clash 

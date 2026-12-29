@@ -1,9 +1,9 @@
 # NAME: Hupu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 DOMAIN-SUFFIX,afpchinesesports.com
 DOMAIN-SUFFIX,goalhi.cn
 DOMAIN-SUFFIX,hellof1.com
@@ -16,3 +16,4 @@ DOMAIN-SUFFIX,hupucdn.com
 DOMAIN-SUFFIX,hupujrs.com
 DOMAIN-SUFFIX,shihuo.cn
 DOMAIN-SUFFIX,vwanjia.com
+DOMAIN-SUFFIX,shihuocdn.cn

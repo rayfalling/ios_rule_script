@@ -1,9 +1,9 @@
 # NAME: TCL
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:38
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
 DOMAIN-SUFFIX,alcatel-home.com
 DOMAIN-SUFFIX,alcatelmobile.com
 DOMAIN-SUFFIX,blackberry.com
@@ -11,3 +11,7 @@ DOMAIN-SUFFIX,hmeng.cn
 DOMAIN-SUFFIX,hmeng.net.cn
 DOMAIN-SUFFIX,tcl.com
 DOMAIN-SUFFIX,tcl.com.cn
+DOMAIN-SUFFIX,leiniao.com
+DOMAIN-SUFFIX,my7v.com
+DOMAIN-SUFFIX,tclai.top
+DOMAIN-SUFFIX,tcltech.com

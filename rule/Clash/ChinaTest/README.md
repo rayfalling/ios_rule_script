@@ -12,17 +12,17 @@ ChinaTest规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓
 
 ## 规则统计
 
-最后更新时间：2026-10-28 05:42:31
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 92  | 
 | DOMAIN-KEYWORD | 9  | 
-| DOMAIN-SUFFIX | 109937  | 
+| DOMAIN-SUFFIX | 111143  | 
 | IP-CIDR | 11  | 
 | IP-CIDR6 | 4  | 
-| TOTAL | 110053  | 
+| TOTAL | 111259  | 
 
 
 ## Clash 

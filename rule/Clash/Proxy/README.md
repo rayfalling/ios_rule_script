@@ -12,17 +12,17 @@ Proxy规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库�
 
 ## 规则统计
 
-最后更新时间：2026-10-26 04:16:32
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 9  | 
+| DOMAIN | 15  | 
 | DOMAIN-KEYWORD | 26  | 
-| DOMAIN-SUFFIX | 6850  | 
-| IP-CIDR | 96  | 
+| DOMAIN-SUFFIX | 7047  | 
+| IP-CIDR | 98  | 
 | IP-CIDR6 | 4  | 
-| TOTAL | 6985  | 
+| TOTAL | 7190  | 
 
 
 ## Clash 

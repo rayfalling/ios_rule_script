@@ -1,10 +1,10 @@
 # NAME: Blizzard
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-26 04:14:58
-# DOMAIN-SUFFIX: 39
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 41
 # IP-CIDR: 23
-# TOTAL: 62
+# TOTAL: 64
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,battlenet.com.cn
 DOMAIN-SUFFIX,blizzard.com
@@ -67,3 +67,5 @@ IP-CIDR,222.231.22.1/32,no-resolve
 IP-CIDR,137.221.105.2/32,no-resolve
 IP-CIDR,210.71.148.11/32,no-resolve
 IP-CIDR,211.115.104.1/32,no-resolve
+DOMAIN-SUFFIX,diablo.com
+DOMAIN-SUFFIX,diablo4.com

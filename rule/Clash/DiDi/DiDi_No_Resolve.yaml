@@ -1,9 +1,9 @@
 # NAME: DiDi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
-# DOMAIN-SUFFIX: 25
-# TOTAL: 25
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 26
+# TOTAL: 26
 payload:
   - DOMAIN-SUFFIX,apptaxi.com.cn
   - DOMAIN-SUFFIX,cxyule.com
@@ -30,3 +30,4 @@ payload:
   - DOMAIN-SUFFIX,udache.com
   - DOMAIN-SUFFIX,xiaojuchefu.cn
   - DOMAIN-SUFFIX,xiaojukeji.com
+  - DOMAIN-SUFFIX,hongyibo.com.cn

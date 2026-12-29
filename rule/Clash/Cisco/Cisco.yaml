@@ -1,9 +1,9 @@
 # NAME: Cisco
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN-SUFFIX: 118
-# TOTAL: 118
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 121
+# TOTAL: 121
 payload:
   - DOMAIN-SUFFIX,academynetriders.com
   - DOMAIN-SUFFIX,app-dynamics.com
@@ -123,3 +123,6 @@ payload:
   - DOMAIN-SUFFIX,whyiwantciscotelepresence.com
   - DOMAIN-SUFFIX,wifi-mx.com
   - DOMAIN-SUFFIX,youtubecisco.com
+  - DOMAIN-SUFFIX,opendns.com
+  - DOMAIN-SUFFIX,splunk.com
+  - DOMAIN-SUFFIX,umbrella.com

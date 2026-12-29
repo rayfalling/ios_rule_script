@@ -17,14 +17,14 @@ AdBlock Plus EasyPrivacy，仅抽取DOMAIN-SUFFIX类型。
 
 ## 规则统计
 
-最后更新时间：2025-06-06 09:18:45
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 8  | 
-| DOMAIN-SUFFIX | 39939  | 
-| TOTAL | 39947  | 
+| DOMAIN | 12  | 
+| DOMAIN-SUFFIX | 41139  | 
+| TOTAL | 41151  | 
 
 
 ## Clash 

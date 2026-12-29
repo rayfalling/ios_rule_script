@@ -1,13 +1,13 @@
 # NAME: Twitch
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:48
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 8
+# DOMAIN-SUFFIX: 9
 # IP-CIDR: 11
 # IP-CIDR6: 1
 # PROCESS-NAME: 1
-# TOTAL: 22
+# TOTAL: 23
 payload:
   - DOMAIN-SUFFIX,ext-twitch.tv
   - DOMAIN-SUFFIX,jtvnw.net
@@ -31,3 +31,4 @@ payload:
   - IP-CIDR,99.181.64.0/18
   - IP-CIDR6,2402:2a80::/32
   - PROCESS-NAME,tv.twitch.android.app
+  - DOMAIN-SUFFIX,twitchcon.com

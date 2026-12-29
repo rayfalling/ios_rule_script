@@ -21,18 +21,18 @@ Global规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库
 
 ## 规则统计
 
-最后更新时间：2026-10-28 05:42:04
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 129  | 
+| DOMAIN | 139  | 
 | DOMAIN-KEYWORD | 36  | 
-| DOMAIN-SUFFIX | 34993  | 
-| IP-CIDR | 115  | 
+| DOMAIN-SUFFIX | 35376  | 
+| IP-CIDR | 117  | 
 | IP-CIDR6 | 4  | 
 | PROCESS-NAME | 1  | 
-| TOTAL | 35278  | 
+| TOTAL | 35673  | 
 
 
 ## Clash 

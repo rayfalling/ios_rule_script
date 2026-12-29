@@ -1,12 +1,12 @@
 # NAME: Lan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-20 05:59:47
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 115
-# IP-CIDR: 14
-# IP-CIDR6: 4
-# TOTAL: 142
+# DOMAIN-SUFFIX: 116
+# IP-CIDR: 17
+# IP-CIDR6: 12
+# TOTAL: 154
 payload:
   - DOMAIN,asusrouter.com
   - DOMAIN,instant.arubanetworks.com
@@ -150,3 +150,15 @@ payload:
   - IP-CIDR6,fc00::/7
   - IP-CIDR6,fe80::/10
   - IP-CIDR6,ff00::/8
+  - DOMAIN-SUFFIX,miwifi.com
+  - IP-CIDR,17.0.0.0/8
+  - IP-CIDR,192.31.196.0/24
+  - IP-CIDR,192.52.193.0/24
+  - IP-CIDR6,100::/64
+  - IP-CIDR6,2001::/23
+  - IP-CIDR6,2001:db8::/32
+  - IP-CIDR6,2620:4f:8000::/48
+  - IP-CIDR6,3fff::/20
+  - IP-CIDR6,5f00::/16
+  - IP-CIDR6,64:ff9b:1::/48
+  - IP-CIDR6,64:ff9b::/96

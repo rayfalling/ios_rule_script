@@ -1,10 +1,10 @@
 # NAME: Disney
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-07-30 02:08:18
-# DOMAIN-SUFFIX: 172
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 185
 # PROCESS-NAME: 2
-# TOTAL: 174
+# TOTAL: 187
 DOMAIN-SUFFIX,20thcenturystudios.com.au
 DOMAIN-SUFFIX,20thcenturystudios.com.br
 DOMAIN-SUFFIX,20thcenturystudios.jp
@@ -179,3 +179,16 @@ DOMAIN-SUFFIX,watchdisneyfe.com
 DOMAIN-SUFFIX,watchespn.com
 PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
 PROCESS-NAME,com.disney.disneyplus
+DOMAIN-SUFFIX,20thcenturystudios.com
+DOMAIN-SUFFIX,bamtech.net
+DOMAIN-SUFFIX,detpress.com
+DOMAIN-SUFFIX,disneyaccount.com
+DOMAIN-SUFFIX,disneyanimation.com
+DOMAIN-SUFFIX,freeform.com
+DOMAIN-SUFFIX,hongkongdisneyland.com
+DOMAIN-SUFFIX,lucasfilm.com
+DOMAIN-SUFFIX,pixar.com
+DOMAIN-SUFFIX,searchlightpictures.com
+DOMAIN-SUFFIX,shanghaidisneyresort.com
+DOMAIN-SUFFIX,tokyodisneyresort.jp
+DOMAIN-SUFFIX,waltdisneystudios.com

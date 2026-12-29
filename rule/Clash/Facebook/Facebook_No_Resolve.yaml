@@ -1,12 +1,12 @@
 # NAME: Facebook
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:55
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 544
+# DOMAIN-SUFFIX: 548
 # IP-ASN: 1
-# IP-CIDR: 23
-# TOTAL: 570
+# IP-CIDR: 33
+# TOTAL: 584
 payload:
   - DOMAIN-SUFFIX,aboutfacebook.com
   - DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -578,3 +578,17 @@ payload:
   - IP-CIDR,54.235.23.242/32,no-resolve
   - IP-CIDR,54.93.124.31/32,no-resolve
   - IP-ASN,32934,no-resolve
+  - DOMAIN-SUFFIX,fb.gg
+  - DOMAIN-SUFFIX,fb.watch
+  - DOMAIN-SUFFIX,fbwat.ch
+  - DOMAIN-SUFFIX,tfbnw.net
+  - IP-CIDR,103.4.96.0/22,no-resolve
+  - IP-CIDR,179.60.192.0/22,no-resolve
+  - IP-CIDR,185.60.216.0/22,no-resolve
+  - IP-CIDR,204.15.20.0/22,no-resolve
+  - IP-CIDR,31.13.24.0/21,no-resolve
+  - IP-CIDR,45.64.40.0/22,no-resolve
+  - IP-CIDR,66.220.144.0/20,no-resolve
+  - IP-CIDR,69.171.224.0/19,no-resolve
+  - IP-CIDR,69.63.176.0/20,no-resolve
+  - IP-CIDR,74.119.76.0/22,no-resolve

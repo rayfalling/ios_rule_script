@@ -1,9 +1,9 @@
 # NAME: WangSuKeJi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
-# DOMAIN-SUFFIX: 189
-# TOTAL: 189
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 193
+# TOTAL: 193
 DOMAIN-SUFFIX,51cdn.com
 DOMAIN-SUFFIX,8686c.com
 DOMAIN-SUFFIX,90kuai.net
@@ -193,3 +193,7 @@ DOMAIN-SUFFIX,wswebpic.info
 DOMAIN-SUFFIX,wswebpic.org
 DOMAIN-SUFFIX,wtxcdn.com
 DOMAIN-SUFFIX,xs3cnc.com
+DOMAIN-SUFFIX,cdnmg.com
+DOMAIN-SUFFIX,lxdns.cn
+DOMAIN-SUFFIX,npsv6.com
+DOMAIN-SUFFIX,wsglb.com

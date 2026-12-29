@@ -15,16 +15,16 @@
 
 ## 规则统计
 
-最后更新时间：2026-10-24 04:55:18
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 8  | 
+| DOMAIN | 10  | 
 | DOMAIN-KEYWORD | 4  | 
-| DOMAIN-SUFFIX | 542  | 
+| DOMAIN-SUFFIX | 581  | 
 | IP-CIDR | 58  | 
-| TOTAL | 612  | 
+| TOTAL | 653  | 
 
 
 ## Clash 

@@ -1,13 +1,13 @@
 # NAME: Advertising
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-28 05:39:09
-# DOMAIN: 16436
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN: 16446
 # DOMAIN-KEYWORD: 278
-# DOMAIN-SUFFIX: 273956
-# IP-CIDR: 486
-# IP-CIDR6: 3
-# TOTAL: 291159
+# DOMAIN-SUFFIX: 281738
+# IP-CIDR: 498
+# IP-CIDR6: 4
+# TOTAL: 298964
 payload:
   - DOMAIN-KEYWORD,-logging.nextmedia.com
   - DOMAIN-KEYWORD,-rtb.gravite.net
@@ -776,3 +776,16 @@ payload:
   - IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128
   - IP-CIDR6,240e:928:1400:10::25/128
   - IP-CIDR6,2402:db40:5100:1011::5/128
+  - IP-CIDR,118.144.88.208/28
+  - IP-CIDR,118.89.204.198/32
+  - IP-CIDR,123.139.154.0/24
+  - IP-CIDR,175.6.223.15/32
+  - IP-CIDR,183.59.53.184/29
+  - IP-CIDR,183.6.188.224/29
+  - IP-CIDR,211.98.71.192/29
+  - IP-CIDR,221.179.46.128/25
+  - IP-CIDR,60.19.29.16/28
+  - IP-CIDR,60.210.17.0/24
+  - IP-CIDR,61.132.255.128/25
+  - IP-CIDR,61.174.50.128/25
+  - IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128

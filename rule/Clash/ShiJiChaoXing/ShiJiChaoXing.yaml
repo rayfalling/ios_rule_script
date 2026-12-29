@@ -1,9 +1,9 @@
 # NAME: ShiJiChaoXing
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:25
-# DOMAIN-SUFFIX: 33
-# TOTAL: 33
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 36
+# TOTAL: 36
 payload:
   - DOMAIN-SUFFIX,16q.cn
   - DOMAIN-SUFFIX,5read.com
@@ -38,3 +38,6 @@ payload:
   - DOMAIN-SUFFIX,zaifan.com
   - DOMAIN-SUFFIX,zaifan.com.cn
   - DOMAIN-SUFFIX,zhihang100.com
+  - DOMAIN-SUFFIX,cldisk.com
+  - DOMAIN-SUFFIX,dayainfo.com
+  - DOMAIN-SUFFIX,xuexitong.com

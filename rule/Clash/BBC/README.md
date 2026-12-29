@@ -12,15 +12,15 @@ BBC规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说
 
 ## 规则统计
 
-最后更新时间：2025-06-06 09:16:56
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 11  | 
 | DOMAIN-KEYWORD | 2  | 
-| DOMAIN-SUFFIX | 15  | 
-| TOTAL | 28  | 
+| DOMAIN-SUFFIX | 17  | 
+| TOTAL | 30  | 
 
 
 ## Clash 

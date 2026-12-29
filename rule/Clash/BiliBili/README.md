@@ -12,16 +12,16 @@ BiliBili规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓�
 
 ## 规则统计
 
-最后更新时间：2026-03-20 02:20:59
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 53  | 
-| DOMAIN-SUFFIX | 62  | 
+| DOMAIN-SUFFIX | 66  | 
 | IP-CIDR | 8  | 
 | PROCESS-NAME | 6  | 
-| TOTAL | 129  | 
+| TOTAL | 133  | 
 
 
 ## Clash 

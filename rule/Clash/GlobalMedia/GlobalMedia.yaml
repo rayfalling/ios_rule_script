@@ -1,14 +1,14 @@
 # NAME: GlobalMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:08:06
-# DOMAIN: 37
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN: 40
 # DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 1275
-# IP-CIDR: 918
+# DOMAIN-SUFFIX: 1279
+# IP-CIDR: 920
 # IP-CIDR6: 6
 # PROCESS-NAME: 3
-# TOTAL: 2265
+# TOTAL: 2274
 payload:
   - DOMAIN-KEYWORD,abematv.akamaized.net
   - DOMAIN-KEYWORD,anthropic
@@ -963,3 +963,5 @@ payload:
   - PROCESS-NAME,com.viu.pad
   - PROCESS-NAME,com.viu.phone
   - PROCESS-NAME,com.vuclip.viu
+  - IP-CIDR,203.74.95.128/28
+  - IP-CIDR,52.71.0.0/16

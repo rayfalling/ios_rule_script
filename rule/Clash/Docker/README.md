@@ -12,14 +12,14 @@ Docker规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库
 
 ## 规则统计
 
-最后更新时间：2025-06-06 09:17:43
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 3  | 
-| DOMAIN-SUFFIX | 4  | 
-| TOTAL | 7  | 
+| DOMAIN | 5  | 
+| DOMAIN-SUFFIX | 5  | 
+| TOTAL | 10  | 
 
 
 ## Clash 

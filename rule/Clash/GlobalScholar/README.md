@@ -12,14 +12,14 @@ GlobalScholar规则由原作者的 RULE GENERATOR 生成。当前维护方式见
 
 ## 规则统计
 
-最后更新时间：2026-05-28 02:51:09
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 1  | 
-| DOMAIN-SUFFIX | 229  | 
-| TOTAL | 230  | 
+| DOMAIN-SUFFIX | 230  | 
+| TOTAL | 231  | 
 
 
 ## Clash 

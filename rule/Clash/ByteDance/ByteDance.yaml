@@ -1,11 +1,11 @@
 # NAME: ByteDance
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-04 04:29:43
-# DOMAIN-SUFFIX: 370
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 378
 # IP-CIDR: 1
 # PROCESS-NAME: 1
-# TOTAL: 372
+# TOTAL: 380
 payload:
   - DOMAIN-SUFFIX,2333333333333.com
   - DOMAIN-SUFFIX,365yg.com
@@ -379,3 +379,11 @@ payload:
   - DOMAIN-SUFFIX,zijieapi.com
   - IP-CIDR,114.246.10.65/32
   - PROCESS-NAME,com.zhiliaoapp.musically
+  - DOMAIN-SUFFIX,douyinfe.com
+  - DOMAIN-SUFFIX,hypercachenode.com
+  - DOMAIN-SUFFIX,idouyinliving.com
+  - DOMAIN-SUFFIX,ihuoshanlive.com
+  - DOMAIN-SUFFIX,ihuoshanstatic.com
+  - DOMAIN-SUFFIX,supercachenet.com
+  - DOMAIN-SUFFIX,supercachenode.com
+  - DOMAIN-SUFFIX,ultracachenode.com

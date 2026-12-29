@@ -1,13 +1,13 @@
 # NAME: China
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:36:19
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN: 17
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
+# DOMAIN-SUFFIX: 3746
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 3721
+# TOTAL: 3793
 analytics.strava.com
 blzddist1-a.akamaihd.net
 cdn.angruo.com
@@ -3699,3 +3699,75 @@ www.yxssp.com
 +.zybang.com
 +.zyh365.com
 +.zzdtec.com
++.10086.cn
++.12306.cn
++.189.cn
++.360.cn
++.abchina.com.cn
++.acfun.cn
++.aiqicha.com
++.airhotels.cn
++.appstore.com
++.autohome.com.cn
++.aweray.com
++.boc.cn
++.ccb.com.cn
++.ccgslb.com.cn
++.chdbits.co
++.cmbt.cn
++.deepseek.com
++.didi.cn
++.dingtalkcloud.com
++.doubao.com
++.douyinfe.com
++.download-cdn.jetbrains.com.cn
++.download.jetbrains.com.cn
++.edu.cn
++.feishuapp.com
++.feishudoc.com
++.feishuimg.com
++.google.cn
++.gov.cn
++.hjfile.cn
++.huoshancdn.com
++.huoshanimg.com
++.huoshanlive.com
++.huoshanvod.com
++.hypercachenode.com
++.icbc.com.cn
++.idouyinliving.com
++.idouyinpic.com
++.idouyinstatic.com
++.idouyinvod.com
++.iesdouyin.net
++.ihuoshanimg.com
++.ihuoshanlive.com
++.ihuoshanstatic.com
++.ihuoshanvod.com
++.kaspersky.com.cn
++.kimi.com
++.nlark.com
++.oray.net
++.pddcdn.com
++.pingan.com.cn
++.qlogo.cn
++.qpic.cn
++.raylink.live
++.rednotecdn.com
++.rnote.com
++.shimonote.com
++.sinaimg.cn
++.sm.ms
++.speedtest.net
++.sunlogin.net
++.supercachenet.com
++.supercachenode.com
++.todesk.com
++.ultracachenode.com
++.volcengine.com
++.volcengineapi.com
++.weibo.cn
++.wps.cn
++.wpscdn.com
++.yhgfb-cn-static.com
++.ysepay.cn

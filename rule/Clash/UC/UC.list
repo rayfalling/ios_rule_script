@@ -1,9 +1,9 @@
 # NAME: UC
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:39
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 39
+# TOTAL: 39
 DOMAIN-SUFFIX,appchaoshi.cn
 DOMAIN-SUFFIX,appsmall.mobi
 DOMAIN-SUFFIX,babybubble.cn
@@ -42,3 +42,4 @@ DOMAIN-SUFFIX,yun.cn
 DOMAIN-SUFFIX,zjbuc.cn
 DOMAIN-SUFFIX,zjbuc.com
 DOMAIN-SUFFIX,zjbuc.com.cn
+DOMAIN-SUFFIX,uczzd.cn

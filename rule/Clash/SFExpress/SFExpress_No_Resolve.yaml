@@ -1,9 +1,9 @@
 # NAME: SFExpress
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:37
-# DOMAIN-SUFFIX: 20
-# TOTAL: 20
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
 payload:
   - DOMAIN-SUFFIX,feng1.com
   - DOMAIN-SUFFIX,fslinker.com
@@ -25,3 +25,5 @@ payload:
   - DOMAIN-SUFFIX,sfcar.hk
   - DOMAIN-SUFFIX,sffix.cn
   - DOMAIN-SUFFIX,sfgy.org
+  - DOMAIN-SUFFIX,ibobscs.com
+  - DOMAIN-SUFFIX,sf-international.com

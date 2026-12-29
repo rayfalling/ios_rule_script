@@ -12,18 +12,18 @@ ChinaMedia规则由原作者的 RULE GENERATOR 生成。当前维护方式见[�
 
 ## 规则统计
 
-最后更新时间：2026-03-20 02:21:26
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 67  | 
 | DOMAIN-KEYWORD | 2  | 
-| DOMAIN-SUFFIX | 252  | 
+| DOMAIN-SUFFIX | 263  | 
 | IP-CIDR | 55  | 
 | IP-CIDR6 | 29  | 
 | PROCESS-NAME | 6  | 
-| TOTAL | 411  | 
+| TOTAL | 422  | 
 
 
 ## Clash 

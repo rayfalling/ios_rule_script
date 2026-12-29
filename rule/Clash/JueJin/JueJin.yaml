@@ -1,9 +1,9 @@
 # NAME: JueJin
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
 payload:
   - DOMAIN-SUFFIX,b-gold-cdn.xitu.io
   - DOMAIN-SUFFIX,juejin.im
@@ -17,3 +17,5 @@ payload:
   - DOMAIN-SUFFIX,p7-juejin.byteimg.com
   - DOMAIN-SUFFIX,p8-juejin.byteimg.com
   - DOMAIN-SUFFIX,p9-juejin.byteimg.com
+  - DOMAIN-SUFFIX,juejin.cn
+  - DOMAIN-SUFFIX,xitu.io

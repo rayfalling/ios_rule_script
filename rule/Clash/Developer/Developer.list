@@ -1,9 +1,9 @@
 # NAME: Developer
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:56
-# DOMAIN-SUFFIX: 70
-# TOTAL: 70
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 75
+# TOTAL: 75
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple.com.akadns.net
@@ -74,3 +74,8 @@ DOMAIN-SUFFIX,spring.io
 DOMAIN-SUFFIX,spring.net
 DOMAIN-SUFFIX,stackoverflow.com
 DOMAIN-SUFFIX,unpkg.com
+DOMAIN-SUFFIX,figma.com
+DOMAIN-SUFFIX,linear.app
+DOMAIN-SUFFIX,neon.com
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,vercel.com

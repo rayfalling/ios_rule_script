@@ -1,11 +1,11 @@
 # NAME: XiaoMi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-16 03:24:05
-# DOMAIN-SUFFIX: 148
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 153
 # IP-CIDR: 9
 # PROCESS-NAME: 2
-# TOTAL: 159
+# TOTAL: 164
 DOMAIN-SUFFIX,408399.com
 DOMAIN-SUFFIX,408399.net
 DOMAIN-SUFFIX,816798.net
@@ -165,3 +165,8 @@ IP-CIDR,58.220.58.152/31,no-resolve
 IP-CIDR,58.220.59.2/32,no-resolve
 PROCESS-NAME,com.xiaomi.mibrain.speech
 PROCESS-NAME,小米云服务.exe
+DOMAIN-SUFFIX,mi-fds.com
+DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,tjqonline.cn
+DOMAIN-SUFFIX,xiaomiauto.com
+DOMAIN-SUFFIX,zmifi.com

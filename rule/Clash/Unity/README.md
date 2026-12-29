@@ -12,14 +12,14 @@ Unity规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库�
 
 ## 规则统计
 
-最后更新时间：2025-08-01 02:09:03
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN-SUFFIX | 9  | 
+| DOMAIN-SUFFIX | 10  | 
 | PROCESS-NAME | 1  | 
-| TOTAL | 10  | 
+| TOTAL | 11  | 
 
 
 ## Clash 

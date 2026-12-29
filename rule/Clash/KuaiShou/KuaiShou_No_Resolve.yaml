@@ -1,9 +1,9 @@
 # NAME: KuaiShou
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-09-26 02:09:25
-# DOMAIN-SUFFIX: 678
-# TOTAL: 678
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 689
+# TOTAL: 689
 payload:
   - DOMAIN-SUFFIX,00y9334535.com
   - DOMAIN-SUFFIX,027g3nkf40.com
@@ -683,3 +683,14 @@ payload:
   - DOMAIN-SUFFIX,zvryuq7xg31x5g.com
   - DOMAIN-SUFFIX,zwaztizp.com
   - DOMAIN-SUFFIX,zygvqivs.com
+  - DOMAIN-SUFFIX,ac.fun
+  - DOMAIN-SUFFIX,acfun.net
+  - DOMAIN-SUFFIX,adbkwai.com
+  - DOMAIN-SUFFIX,ecukwai.com
+  - DOMAIN-SUFFIX,kwaishop.com
+  - DOMAIN-SUFFIX,kwaixiaodian.com
+  - DOMAIN-SUFFIX,mojidoc.com
+  - DOMAIN-SUFFIX,qingque.cn
+  - DOMAIN-SUFFIX,viviv.com
+  - DOMAIN-SUFFIX,wskwai.com
+  - DOMAIN-SUFFIX,wsukwai.com

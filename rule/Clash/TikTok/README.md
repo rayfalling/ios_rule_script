@@ -12,16 +12,16 @@ TikTok规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库
 
 ## 规则统计
 
-最后更新时间：2026-10-16 04:51:01
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 4  | 
 | DOMAIN-KEYWORD | 2  | 
-| DOMAIN-SUFFIX | 28  | 
+| DOMAIN-SUFFIX | 33  | 
 | PROCESS-NAME | 1  | 
-| TOTAL | 35  | 
+| TOTAL | 40  | 
 
 
 ## Clash 

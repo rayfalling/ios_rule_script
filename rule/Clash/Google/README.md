@@ -15,18 +15,18 @@ Google规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库
 
 ## 规则统计
 
-最后更新时间：2026-05-12 02:38:11
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 1  | 
+| DOMAIN | 2  | 
 | DOMAIN-KEYWORD | 5  | 
-| DOMAIN-SUFFIX | 684  | 
+| DOMAIN-SUFFIX | 736  | 
 | IP-CIDR | 4  | 
 | IP-CIDR6 | 1  | 
 | PROCESS-NAME | 6  | 
-| TOTAL | 701  | 
+| TOTAL | 754  | 
 
 
 ## Clash 

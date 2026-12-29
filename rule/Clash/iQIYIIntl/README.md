@@ -12,16 +12,16 @@ iQIYIIntl规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓
 
 ## 规则统计
 
-最后更新时间：2025-06-06 09:18:24
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 1  | 
 | DOMAIN-SUFFIX | 5  | 
-| IP-CIDR | 13  | 
+| IP-CIDR | 14  | 
 | PROCESS-NAME | 2  | 
-| TOTAL | 21  | 
+| TOTAL | 22  | 
 
 
 ## Clash 

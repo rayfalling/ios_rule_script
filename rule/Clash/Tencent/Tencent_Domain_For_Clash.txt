@@ -1,10 +1,10 @@
 # NAME: Tencent
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-10-20 02:09:09
-# DOMAIN-SUFFIX: 2498
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN-SUFFIX: 2551
 # IP-CIDR: 20
-# TOTAL: 2518
+# TOTAL: 2571
 +.001dl.cn
 +.002dl.cn
 +.003dl.cn
@@ -2503,3 +2503,56 @@
 +.zw-tencentclb.work
 +.zxgcloud.com
 +.zxgstock.com
++.97ting.com
++.aireads.cn
++.binglianhuajianzhan.com
++.chatdrama.cn
++.chatdrama.net
++.chatqidian.cn
++.chatqidian.net
++.chattext.cn
++.chatwrite.net
++.chatxiaoxiang.com
++.chatyuewen.cn
++.dishu3.com
++.dot.pub
++.happyhlddz.com
++.hdyxgame.com
++.intltencentcos.com
++.levelinfinite.com
++.midasbuy.com
++.nikke-en.com
++.oracle-tencent.cn
++.oracle-tencent.com
++.oracle-tencent.com.cn
++.qqmusic.com
++.robloxdev.cn
++.rongshuxia.com
++.rumt-sg.com
++.rumt-us.com
++.sccreators.cn
++.sgtmos.com
++.skydweller.cn
++.sogoucdndl.com
++.sogouimecdn.com
++.syxlgame.com
++.tencentcloud.com
++.tencentgames.com
++.tencentmiying.com
++.tenpayglobal.com
++.tingmall.com
++.tjstats.com
++.ultimatemusic.cn
++.wannianqingjianzhan.com
++.webnovel.com
++.wesure.cn
++.wesure100.com
++.xiangrikuijianzhan.com
++.xiangrikuisite.com
++.xn--owtw8cc49ajfl.cn
++.xxsypro.com
++.yuweikuijianzhan.com
++.yxdmgame.com
++.yxwsgame.com
++.yzyxgame.com
++.zcjbgame.com

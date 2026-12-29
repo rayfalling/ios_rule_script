@@ -1,13 +1,13 @@
 # NAME: AdvertisingLite
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:03:38
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN: 23753
 # DOMAIN-KEYWORD: 187
-# DOMAIN-SUFFIX: 13939
+# DOMAIN-SUFFIX: 13941
 # IP-CIDR: 186
 # IP-CIDR6: 1
-# TOTAL: 38066
+# TOTAL: 38068
 payload:
   - '00-gov.cn'
   - '0024aadd.com'
@@ -37701,3 +37701,5 @@ payload:
   - '+.zzyonghao.com'
   - '+.zzz7.52896368.com'
   - '+.zzzzz4.52896368.com'
+  - '+.analysys.cn'
+  - '+.gridsum.com'

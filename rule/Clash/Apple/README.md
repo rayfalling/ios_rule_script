@@ -12,18 +12,18 @@ Apple规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库�
 
 ## 规则统计
 
-最后更新时间：2026-10-26 04:15:00
+最后更新时间：2026-12-30 02:08:57
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
 | DOMAIN | 9  | 
 | DOMAIN-KEYWORD | 7  | 
-| DOMAIN-SUFFIX | 1550  | 
+| DOMAIN-SUFFIX | 1551  | 
 | IP-CIDR | 10  | 
 | IP-CIDR6 | 3  | 
 | PROCESS-NAME | 13  | 
-| TOTAL | 1592  | 
+| TOTAL | 1593  | 
 
 
 ## Clash 

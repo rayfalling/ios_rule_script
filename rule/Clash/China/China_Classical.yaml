@@ -1,13 +1,13 @@
 # NAME: China
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:36:19
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
 # DOMAIN: 17
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
+# DOMAIN-SUFFIX: 3746
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 3721
+# TOTAL: 3793
 payload:
   - DOMAIN,analytics.strava.com
   - DOMAIN,blzddist1-a.akamaihd.net
@@ -3730,3 +3730,75 @@ payload:
   - IP-CIDR6,2a0b:b581::/48
   - IP-CIDR6,2a0b:b582::/48
   - IP-CIDR6,2a0b:b583::/48
+  - DOMAIN-SUFFIX,10086.cn
+  - DOMAIN-SUFFIX,12306.cn
+  - DOMAIN-SUFFIX,189.cn
+  - DOMAIN-SUFFIX,360.cn
+  - DOMAIN-SUFFIX,abchina.com.cn
+  - DOMAIN-SUFFIX,acfun.cn
+  - DOMAIN-SUFFIX,aiqicha.com
+  - DOMAIN-SUFFIX,airhotels.cn
+  - DOMAIN-SUFFIX,appstore.com
+  - DOMAIN-SUFFIX,autohome.com.cn
+  - DOMAIN-SUFFIX,aweray.com
+  - DOMAIN-SUFFIX,boc.cn
+  - DOMAIN-SUFFIX,ccb.com.cn
+  - DOMAIN-SUFFIX,ccgslb.com.cn
+  - DOMAIN-SUFFIX,chdbits.co
+  - DOMAIN-SUFFIX,cmbt.cn
+  - DOMAIN-SUFFIX,deepseek.com
+  - DOMAIN-SUFFIX,didi.cn
+  - DOMAIN-SUFFIX,dingtalkcloud.com
+  - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,douyinfe.com
+  - DOMAIN-SUFFIX,download-cdn.jetbrains.com.cn
+  - DOMAIN-SUFFIX,download.jetbrains.com.cn
+  - DOMAIN-SUFFIX,edu.cn
+  - DOMAIN-SUFFIX,feishuapp.com
+  - DOMAIN-SUFFIX,feishudoc.com
+  - DOMAIN-SUFFIX,feishuimg.com
+  - DOMAIN-SUFFIX,google.cn
+  - DOMAIN-SUFFIX,gov.cn
+  - DOMAIN-SUFFIX,hjfile.cn
+  - DOMAIN-SUFFIX,huoshancdn.com
+  - DOMAIN-SUFFIX,huoshanimg.com
+  - DOMAIN-SUFFIX,huoshanlive.com
+  - DOMAIN-SUFFIX,huoshanvod.com
+  - DOMAIN-SUFFIX,hypercachenode.com
+  - DOMAIN-SUFFIX,icbc.com.cn
+  - DOMAIN-SUFFIX,idouyinliving.com
+  - DOMAIN-SUFFIX,idouyinpic.com
+  - DOMAIN-SUFFIX,idouyinstatic.com
+  - DOMAIN-SUFFIX,idouyinvod.com
+  - DOMAIN-SUFFIX,iesdouyin.net
+  - DOMAIN-SUFFIX,ihuoshanimg.com
+  - DOMAIN-SUFFIX,ihuoshanlive.com
+  - DOMAIN-SUFFIX,ihuoshanstatic.com
+  - DOMAIN-SUFFIX,ihuoshanvod.com
+  - DOMAIN-SUFFIX,kaspersky.com.cn
+  - DOMAIN-SUFFIX,kimi.com
+  - DOMAIN-SUFFIX,nlark.com
+  - DOMAIN-SUFFIX,oray.net
+  - DOMAIN-SUFFIX,pddcdn.com
+  - DOMAIN-SUFFIX,pingan.com.cn
+  - DOMAIN-SUFFIX,qlogo.cn
+  - DOMAIN-SUFFIX,qpic.cn
+  - DOMAIN-SUFFIX,raylink.live
+  - DOMAIN-SUFFIX,rednotecdn.com
+  - DOMAIN-SUFFIX,rnote.com
+  - DOMAIN-SUFFIX,shimonote.com
+  - DOMAIN-SUFFIX,sinaimg.cn
+  - DOMAIN-SUFFIX,sm.ms
+  - DOMAIN-SUFFIX,speedtest.net
+  - DOMAIN-SUFFIX,sunlogin.net
+  - DOMAIN-SUFFIX,supercachenet.com
+  - DOMAIN-SUFFIX,supercachenode.com
+  - DOMAIN-SUFFIX,todesk.com
+  - DOMAIN-SUFFIX,ultracachenode.com
+  - DOMAIN-SUFFIX,volcengine.com
+  - DOMAIN-SUFFIX,volcengineapi.com
+  - DOMAIN-SUFFIX,weibo.cn
+  - DOMAIN-SUFFIX,wps.cn
+  - DOMAIN-SUFFIX,wpscdn.com
+  - DOMAIN-SUFFIX,yhgfb-cn-static.com
+  - DOMAIN-SUFFIX,ysepay.cn

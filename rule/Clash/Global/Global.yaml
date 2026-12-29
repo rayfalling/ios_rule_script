@@ -1,14 +1,14 @@
 # NAME: Global
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-28 05:42:04
-# DOMAIN: 129
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN: 139
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 34993
-# IP-CIDR: 115
+# DOMAIN-SUFFIX: 35376
+# IP-CIDR: 117
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
-# TOTAL: 35278
+# TOTAL: 35673
 payload:
   - DOMAIN-KEYWORD,amazon
   - DOMAIN-KEYWORD,avoddashs
@@ -166,3 +166,5 @@ payload:
   - IP-CIDR6,2001:b28:f23f::/48
   - IP-CIDR6,2a0a:f280::/32
   - PROCESS-NAME,LookupViewService
+  - IP-CIDR,108.168.0.0/16
+  - IP-CIDR,69.171.0.0/16

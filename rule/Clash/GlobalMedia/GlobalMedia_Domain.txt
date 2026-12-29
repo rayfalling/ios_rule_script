@@ -1,14 +1,14 @@
 # NAME: GlobalMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:08:06
-# DOMAIN: 37
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN: 40
 # DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 1275
-# IP-CIDR: 918
+# DOMAIN-SUFFIX: 1279
+# IP-CIDR: 920
 # IP-CIDR6: 6
 # PROCESS-NAME: 3
-# TOTAL: 2265
+# TOTAL: 2274
 ai.google.dev
 aistudio.google.com
 akmcdnoversea-tw.inter.ptqy.gitv.tv
@@ -1321,3 +1321,10 @@ sydney.bing.com
 .youtubemobilesupport.com
 .yt.be
 .ytimg.com
+np-edge.itunes.apple.com
+play-edge.itunes.apple.com
+uts-api.itunes.apple.com
+.amazonprimevideo.cn
+.amazonprimevideo.com.cn
+.soundcloud.cloud
+.tvbc.com.cn

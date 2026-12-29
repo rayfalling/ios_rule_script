@@ -1,13 +1,13 @@
 # NAME: Proxy
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-26 04:16:32
-# DOMAIN: 9
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 02:08:57
+# DOMAIN: 15
 # DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 6850
-# IP-CIDR: 96
+# DOMAIN-SUFFIX: 7047
+# IP-CIDR: 98
 # IP-CIDR6: 4
-# TOTAL: 6985
+# TOTAL: 7190
 payload:
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,1e100
@@ -135,3 +135,5 @@ payload:
   - IP-CIDR6,2001:b28:f23d::/48,no-resolve
   - IP-CIDR6,2001:b28:f23f::/48,no-resolve
   - IP-CIDR6,2a0a:f280::/32,no-resolve
+  - IP-CIDR,108.168.0.0/16,no-resolve
+  - IP-CIDR,69.171.0.0/16,no-resolve

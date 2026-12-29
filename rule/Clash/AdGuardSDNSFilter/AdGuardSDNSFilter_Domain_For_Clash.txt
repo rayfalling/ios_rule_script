@@ -1,9 +1,9 @@
 # NAME: AdGuardSDNSFilter
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 03:12:57
-# DOMAIN-SUFFIX: 211441
-# TOTAL: 211441
+# UPDATED: 2026-12-30 04:10:59
+# DOMAIN-SUFFIX: 211473
+# TOTAL: 211473
 +.0.avmarket.rs
 +.0.myikas.com
 +.000491b06a.com
@@ -24594,6 +24594,7 @@
 +.btadas.soim.jp
 +.btagmedia.com
 +.btaireiaxqjgf.com
++.btaqrcebmeshe.site
 +.btbsv.theinkeylist.com
 +.btbuckets.com
 +.btcfbr.mejshop.jp
@@ -34666,6 +34667,7 @@
 +.cupcbn.otrium.de
 +.cupdknmilgfus.online
 +.cupdyxvpmiqfc.space
++.cupfulsrubasse.com
 +.cuphk.ecsportsusa.com
 +.cupidrecession.com
 +.cupis-lady-dreampartner.com
@@ -35279,6 +35281,7 @@
 +.cynrroxyt.com
 +.cyntgd.anticipazioni.tv
 +.cyntgd.anticipazionitv.it
++.cyogupnepspbf.space
 +.cyohmj.catawiki.com
 +.cyomdeklchsae.site
 +.cyouzksosjvif.site
@@ -45705,6 +45708,7 @@
 +.dhmjikiixeq.com
 +.dhoagmnzufhgh.site
 +.dhobiesands.cfd
++.dhobilasa.com
 +.dhobyindiumscatha.cfd
 +.dhole.samuelhubbard.com
 +.dhootiepawed.com
@@ -50006,6 +50010,7 @@
 +.eagerknight.com
 +.eagerlycuisinecast.com
 +.eagermortgage.pro
++.eagerorange.biz
 +.eagks.painfulpleasures.com
 +.eagle-insight.com
 +.eagle.roarfilm.com.au
@@ -60130,6 +60135,7 @@
 +.fwfzomszkhywg.online
 +.fwghmj.piatapanda.ro
 +.fwgoogxackrqd.online
++.fwgzmwbzsdffm.space
 +.fwhiygzlhmklt.website
 +.fwhpmbyhxazcj.space
 +.fwhzvu.peterthomasroth.com
@@ -73514,6 +73520,7 @@
 +.hlldhqbexrphm.site
 +.hllzhsqburw.com
 +.hlmdrcrnmnqow.online
++.hlmixcm.click
 +.hlmuubusjchkw.space
 +.hlmzybqylirgp.site
 +.hlnuh.condition1.com
@@ -79913,6 +79920,7 @@
 +.ishopk.com
 +.ishuaejlhqsfk.space
 +.isi-tracking.eventim.com
++.isiafqmflbkse.space
 +.isic.kopirkaostrava.cz
 +.isicpartner.mamechut.cz
 +.isiyxikfxjqwh.online
@@ -84070,6 +84078,7 @@
 +.kgdp030vm1.com
 +.kgdvs9ov3l2aasw4nuts.com
 +.kgerqn.shopix.fr
++.kgezxswzifhtl.site
 +.kgfjfy.ambiendo.at
 +.kgfjfy.ambiendo.ch
 +.kgfjfy.ambiendo.de
@@ -85205,6 +85214,7 @@
 +.kpowzd.outdoornativitysets.com
 +.kppgz.grandinroad.com
 +.kppqi.pavlok.com
++.kppwstsucjkur.online
 +.kpqgh.directmeds.com
 +.kpqjrlcfnycjl.website
 +.kpqlrfyy.xyz
@@ -100678,6 +100688,7 @@
 +.matchjunkie.com
 +.mateast.com
 +.mateinoma.com
++.matelike.com
 +.matelso.de
 +.materialfirearm.com
 +.materialisticgossip.com
@@ -108021,6 +108032,7 @@
 +.mfcdp.headwallcreative.com
 +.mfceixqmtysce.online
 +.mfcewkrob.com
++.mfcjkvgtyehou.online
 +.mfcyy.revelationhealth.com
 +.mfdagitsgxwqx.site
 +.mfdgzjlhrvtnw.space
@@ -109003,6 +109015,7 @@
 +.mlisppwofddht.site
 +.mliyokonw.com
 +.mljfff.zgbv.tech
++.mljnovupmrilo.online
 +.mljsn.bakedbymelissa.com
 +.mlkblr.la-becanerie.com
 +.mlkdqt.jacadi.de
@@ -113817,6 +113830,7 @@
 +.nklzj.schoolyardsnacks.com
 +.nkmaf.omnicreatine.com
 +.nkmsite.com
++.nkmsuwsiozlpx.website
 +.nknky.bicyclebluebook.com
 +.nknqotgyblbpr.space
 +.nkono.myvocalmist.com
@@ -118758,6 +118772,7 @@
 +.outhuntsorrowy.cyou
 +.outishlungyis.com
 +.outkickfetchermatch.cyou
++.outlawcaltrapcrisply.cfd
 +.outlawshilts.click
 +.outletdoorstepconnected.com
 +.outletpeople.com
@@ -123202,6 +123217,7 @@
 +.plcxocydjdfhe.space
 +.ple.pearlinsurance.com
 +.pleasantalpaca.com
++.pleasantaspen.info
 +.pleasantinformation.com
 +.pleasantocean.com
 +.pleasantpony.com
@@ -127958,6 +127974,7 @@
 +.qsxeffbbyzyxs.website
 +.qsxmlczgojkfr.space
 +.qsxzijeumalbe.site
++.qsycmobojgbay.website
 +.qszcdmiwrcxrk.com
 +.qszhjnugcayie.space
 +.qszqcceuyxrxw.site
@@ -128939,6 +128956,7 @@
 +.ragwortgunster.shop
 +.ragxtlbtbehwc.website
 +.rahat.nextpagebd.com
++.rahdaribelch.com
 +.rahikhjwtcyivf.com
 +.rahqe.bighorngolfer.com
 +.rahrcumhbyxrm.space
@@ -130995,6 +131013,7 @@
 +.reyiwapissffq.space
 +.reyokedlactide.cfd
 +.reyqzwgcxdcdh.website
++.reysonmikie.com
 +.reyzol.jdsports.dk
 +.reyztsieolbni.online
 +.rezhiv.ru
@@ -134112,6 +134131,7 @@
 +.rztrkr.com
 +.rzudujudehhwn.online
 +.rzuitwlxozftj.website
++.rzuofkkc.de
 +.rzvhdirvvtqcl.site
 +.rzvln.eshakti.com
 +.rzwhxy.urco.cl
@@ -146350,6 +146370,7 @@
 +.shngp.toothpod.co
 +.shntfrcsspugb.space
 +.sho.shopmoda39.com
++.shoalgames.com
 +.shocked-failure.com
 +.shockedguard.com
 +.shocking-honey.com
@@ -147953,6 +147974,7 @@
 +.slavingaint.com
 +.slawhomager.com
 +.slayingbugeyes.com
++.slayingpranged.com
 +.slaysweater.com
 +.slazq.wakakuu.com
 +.slbedxzbqsnfj.site
@@ -174870,6 +174892,7 @@
 +.stonepole.com
 +.stonetumble.com
 +.stonewillow.biz
++.stonieddaroga.com
 +.stonierteddy.com
 +.stonkstime.com
 +.stonysuingtartness.com
@@ -179511,6 +179534,7 @@
 +.talysu.info
 +.tam.volkswagen.com
 +.tamal.plasticmartbd.com
++.tamamalls.click
 +.tambacsleung.com
 +.tamealongpast.com
 +.tamerliqus.com
@@ -183478,6 +183502,7 @@
 +.topdisplaycontent.com
 +.topdisplayformat.com
 +.topdisplaynetwork.com
++.topfishingadvice.com
 +.topguidance.cortelec-pt.com
 +.topguidance.lumiraliving.net
 +.tophanmem.com
@@ -192715,6 +192740,7 @@
 +.uisxua.benettonmall.com
 +.uitdz.biomel.life
 +.uitxpqlwxaxdx.site
++.uiudizngjpify.online
 +.uiuhawavotxsv.space
 +.uivsstyggpxpd.website
 +.uivybz.frankfurter-jobanzeiger.de
@@ -194250,6 +194276,7 @@
 +.usbtvi.glossyblossom.com
 +.usbuzz.net
 +.usc8nll40.com
++.uscafvaksssiw.site
 +.uscahcjmcjyuj.space
 +.uscrqsfjxzovb.site
 +.uscu-defender.pro
@@ -197984,6 +198011,7 @@
 +.vlwzmhgxjsujo.website
 +.vlxhvoidlnrjf.space
 +.vlxmfvvknsxldw.com
++.vlxnjfqxpwi.com
 +.vlxnksaccdhmv.site
 +.vlxrvlvnasoys.space
 +.vlyahb.ingolstaedter-jobanzeiger.de
@@ -200008,6 +200036,7 @@
 +.waterfallalder.com
 +.waterfallplain.com
 +.waterfallreluctant.com
++.waterfallwave.com
 +.watering.drinkflowater.com
 +.waterloco.com
 +.waterloggedkind.com
@@ -204315,6 +204344,7 @@
 +.xalkkk.drunensruiterhuis.nl
 +.xamotrvpgkapn.site
 +.xamxcaiizwbhu.space
++.xamyefghxmrbg.space
 +.xanalytics.vip
 +.xaniueikmujyp.online
 +.xankzgpeqersd.site
@@ -206643,6 +206673,7 @@
 +.xsdsr.whatgoesaroundnyc.com
 +.xsdvzvvynldpy.website
 +.xsell.6waves.com
++.xsepmbddixkko.site
 +.xserver.professoramislenerosa.com.br
 +.xsezjw.karlsruher-jobanzeiger.de
 +.xsfcgwydeqhuz.online
@@ -208378,6 +208409,7 @@
 +.yohxkdhlsmvue.website
 +.yoi5bxipuoucw549w7iuvq5qjv.cfd
 +.yoifwi.levi.com.ph
++.yoiinsocwmjag.site
 +.yoijqtva1.stape.qa
 +.yoiku-sub.yoiku.support
 +.yoimeuyjstcyw.space

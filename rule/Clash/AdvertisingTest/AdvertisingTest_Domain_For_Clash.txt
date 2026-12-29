@@ -1,13 +1,13 @@
 # NAME: AdvertisingTest
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 03:12:57
+# UPDATED: 2026-12-30 04:10:59
 # DOMAIN: 12825
 # DOMAIN-KEYWORD: 128
-# DOMAIN-SUFFIX: 330590
+# DOMAIN-SUFFIX: 330622
 # IP-CIDR: 473
 # IP-CIDR6: 1
-# TOTAL: 344017
+# TOTAL: 344049
 0.code.cotsta.ru
 00-gov.cn
 0026645142c89aeb1.com
@@ -54045,6 +54045,7 @@ zzxosget.com
 +.btagmedia.com
 +.btaireiaxqjgf.com
 +.btaoc.xyz
++.btaqrcebmeshe.site
 +.btaumppksprkk.website
 +.btbsv.theinkeylist.com
 +.btbuckets.com
@@ -71843,6 +71844,7 @@ zzxosget.com
 +.cupcbn.otrium.de
 +.cupdknmilgfus.online
 +.cupdyxvpmiqfc.space
++.cupfulsrubasse.com
 +.cuphk.ecsportsusa.com
 +.cupid.iqiyi.com
 +.cupidirresolute.com
@@ -72858,6 +72860,7 @@ zzxosget.com
 +.cyntgd.anticipazioni.tv
 +.cyntgd.anticipazionitv.it
 +.cyogohljccozi.site
++.cyogupnepspbf.space
 +.cyohmj.catawiki.com
 +.cyomdeklchsae.site
 +.cyonix.to
@@ -85868,6 +85871,7 @@ zzxosget.com
 +.dhoagmnzufhgh.site
 +.dhobiesands.cfd
 +.dhobieslocater.uno
++.dhobilasa.com
 +.dhobisbeiges.top
 +.dhobybailli.com
 +.dhobyindiumscatha.cfd
@@ -93687,6 +93691,7 @@ zzxosget.com
 +.eagerlist.pro
 +.eagerlycuisinecast.com
 +.eagermortgage.pro
++.eagerorange.biz
 +.eagjohwicefoq.website
 +.eagks.painfulpleasures.com
 +.eagle-insight.com
@@ -111958,6 +111963,7 @@ zzxosget.com
 +.fwfzomszkhywg.online
 +.fwghmj.piatapanda.ro
 +.fwgoogxackrqd.online
++.fwgzmwbzsdffm.space
 +.fwhhcpj.xyz
 +.fwhiygzlhmklt.website
 +.fwhpmbyhxazcj.space
@@ -132781,6 +132787,7 @@ zzxosget.com
 +.hlmdrcrnmnqow.online
 +.hlmicuawvsysm.website
 +.hlmiq.com
++.hlmixcm.click
 +.hlms.ecologie.gouv.fr
 +.hlmuubusjchkw.space
 +.hlmzybqylirgp.site
@@ -144534,6 +144541,7 @@ zzxosget.com
 +.ishowms.com
 +.ishuaejlhqsfk.space
 +.ishuoshuo.com
++.isiafqmflbkse.space
 +.isic.kopirkaostrava.cz
 +.isicpartner.mamechut.cz
 +.isinaa.cn
@@ -152995,6 +153003,7 @@ zzxosget.com
 +.kgemxbnquuvhp.website
 +.kgerqn.shopix.fr
 +.kgeshe.site
++.kgezxswzifhtl.site
 +.kgfjfy.ambiendo.at
 +.kgfjfy.ambiendo.ch
 +.kgfjfy.ambiendo.de
@@ -155208,6 +155217,7 @@ zzxosget.com
 +.kppav.info
 +.kppgz.grandinroad.com
 +.kppqi.pavlok.com
++.kppwstsucjkur.online
 +.kpqdkg.xyz
 +.kpqgh.directmeds.com
 +.kpqjrlcfnycjl.website
@@ -178159,6 +178169,7 @@ zzxosget.com
 +.mateast.com
 +.matecatenae.com
 +.mateinoma.com
++.matelike.com
 +.matelso.de
 +.material.lionmobi.com
 +.material.mtty.xin
@@ -186854,6 +186865,7 @@ zzxosget.com
 +.mfceixqmtysce.online
 +.mfceqvxjdownjm.xyz
 +.mfcewkrob.com
++.mfcjkvgtyehou.online
 +.mfcvxw.cn
 +.mfcyy.revelationhealth.com
 +.mfd.myfirstdressing.com
@@ -188779,6 +188791,7 @@ zzxosget.com
 +.mljavkmftukgvwy.xyz
 +.mljcfymfve.com
 +.mljfff.zgbv.tech
++.mljnovupmrilo.online
 +.mljsn.bakedbymelissa.com
 +.mlkblr.la-becanerie.com
 +.mlkdqt.jacadi.de
@@ -197741,6 +197754,7 @@ zzxosget.com
 +.nkmaf.omnicreatine.com
 +.nkmopmwspeem.net
 +.nkmsite.com
++.nkmsuwsiozlpx.website
 +.nknky.bicyclebluebook.com
 +.nknowledconsideu.org
 +.nknqotgyblbpr.space
@@ -207311,6 +207325,7 @@ zzxosget.com
 +.outlandish-feature.pro
 +.outlandish-net.pro
 +.outlandishanalyst.pro
++.outlawcaltrapcrisply.cfd
 +.outlawchillpropose.com
 +.outlawcontinuing.com
 +.outlawshilts.click
@@ -215439,6 +215454,7 @@ zzxosget.com
 +.pleasant-gear.com
 +.pleasant-process.pro
 +.pleasantalpaca.com
++.pleasantaspen.info
 +.pleasanthistorian.com
 +.pleasantinformation.com
 +.pleasantlyknives.com
@@ -224951,6 +224967,7 @@ zzxosget.com
 +.qsxmlczgojkfr.space
 +.qsxptjxruxrttu.xyz
 +.qsxzijeumalbe.site
++.qsycmobojgbay.website
 +.qsydjlvebcnhs.site
 +.qszcdmiwrcxrk.com
 +.qszftkiylgowv.site
@@ -226744,6 +226761,7 @@ zzxosget.com
 +.ragwviw.com
 +.ragxtlbtbehwc.website
 +.rahat.nextpagebd.com
++.rahdaribelch.com
 +.raheglin.xyz
 +.rahikhjwtcyivf.com
 +.rahjolly.shop
@@ -230877,6 +230895,7 @@ zzxosget.com
 +.reyormis.site
 +.reypelis.tv
 +.reyqzwgcxdcdh.website
++.reysonmikie.com
 +.reyswrloef.xyz
 +.reytata.ru
 +.reyun.com
@@ -236056,6 +236075,7 @@ zzxosget.com
 +.rztrkr.com
 +.rzudujudehhwn.online
 +.rzuitwlxozftj.website
++.rzuofkkc.de
 +.rzuqqpwtpkztw.online
 +.rzvhdirvvtqcl.site
 +.rzviy.com
@@ -251000,6 +251020,7 @@ zzxosget.com
 +.shoaghaglaug.net
 +.shoagloumtoamir.net
 +.shoagooy.net
++.shoalgames.com
 +.shoalike.fr
 +.shoaltor.com
 +.shoartustoash.net
@@ -253702,6 +253723,7 @@ zzxosget.com
 +.slayeyeshadow.com
 +.slayingbugeyes.com
 +.slayinglance.com
++.slayingpranged.com
 +.slaysweater.com
 +.slazq.wakakuu.com
 +.slb-p2p.vcloud.ks-live.com
@@ -284145,6 +284167,7 @@ zzxosget.com
 +.stonepole.com
 +.stonetumble.com
 +.stonewillow.biz
++.stonieddaroga.com
 +.stonierteddy.com
 +.stonkphymata.com
 +.stonkstime.com
@@ -290946,6 +290969,7 @@ zzxosget.com
 +.talysu.info
 +.tam.volkswagen.com
 +.tamal.plasticmartbd.com
++.tamamalls.click
 +.tamamatdwtzet.online
 +.tamaraoolympic.life
 +.tambacsleung.com
@@ -297975,6 +297999,7 @@ zzxosget.com
 +.topeditsolutions.com
 +.topesgroin.click
 +.topfdeals.com
++.topfishingadvice.com
 +.topflownews.com
 +.topfreenewsfeeds.com
 +.topgreatxoffers.com
@@ -308674,6 +308699,7 @@ zzxosget.com
 +.uitrens.ru
 +.uittupxr.com
 +.uitxpqlwxaxdx.site
++.uiudizngjpify.online
 +.uiuhawavotxsv.space
 +.uiulsijcmimxb.site
 +.uiuspakmn.bar
@@ -311743,6 +311769,7 @@ zzxosget.com
 +.usbuzz.net
 +.usbvhzg.cn
 +.usc8nll40.com
++.uscafvaksssiw.site
 +.uscahcjmcjyuj.space
 +.uscdn.top
 +.usciwhhghsc.com
@@ -317875,6 +317902,7 @@ zzxosget.com
 +.vlxctnusilgeh.site
 +.vlxhvoidlnrjf.space
 +.vlxmfvvknsxldw.com
++.vlxnjfqxpwi.com
 +.vlxnksaccdhmv.site
 +.vlxrvlvnasoys.space
 +.vlxx.host
@@ -321359,6 +321387,7 @@ zzxosget.com
 +.waterfallchequeomnipotent.com
 +.waterfallplain.com
 +.waterfallreluctant.com
++.waterfallwave.com
 +.waterfrontfewersuccessive.com
 +.watering.drinkflowater.com
 +.waterlinesheet.org
@@ -330410,6 +330439,7 @@ zzxosget.com
 +.xammcokaho.com
 +.xamotrvpgkapn.site
 +.xamxcaiizwbhu.space
++.xamyefghxmrbg.space
 +.xanawet.com
 +.xanax-online.dot.de
 +.xanax-online.run.to
@@ -334014,6 +334044,7 @@ zzxosget.com
 +.xsedsmmfzdgeg.online
 +.xsell.6waves.com
 +.xseobmymwhaks.website
++.xsepmbddixkko.site
 +.xserver.professoramislenerosa.com.br
 +.xsezjw.karlsruher-jobanzeiger.de
 +.xsfcgwydeqhuz.online
@@ -337469,6 +337500,7 @@ zzxosget.com
 +.yoibbka.com
 +.yoifwi.levi.com.ph
 +.yoig.cn
++.yoiinsocwmjag.site
 +.yoijqtva1.stape.qa
 +.yoiku-sub.yoiku.support
 +.yoimeuyjstcyw.space

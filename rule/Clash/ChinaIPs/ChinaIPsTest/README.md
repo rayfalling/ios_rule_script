@@ -1,6 +1,6 @@
 # ChinaIPs/ChinaIPsTest
 
-共 20,091 条规则。
+共 20,087 条规则。
 
 ## 订阅
 

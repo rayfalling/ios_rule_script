@@ -1,8 +1,8 @@
 ! Title: AdvertisingTest
 ! Author: rayfalling (based on blackmatrix7)
 ! Homepage: https://github.com/rayfalling/ios_rule_script
-! Updated: 2026-12-30 03:12:57
-! Total: 343415
+! Updated: 2026-12-30 04:10:59
+! Total: 343447
 
 
 ||0.avmarket.rs^
@@ -43049,6 +43049,7 @@
 ||btagmedia.com^
 ||btaireiaxqjgf.com^
 ||btaoc.xyz^
+||btaqrcebmeshe.site^
 ||btaumppksprkk.website^
 ||btbsv.theinkeylist.com^
 ||btbuckets.com^
@@ -61604,6 +61605,7 @@
 ||cupcbn.otrium.de^
 ||cupdknmilgfus.online^
 ||cupdyxvpmiqfc.space^
+||cupfulsrubasse.com^
 ||cuphk.ecsportsusa.com^
 ||cupid.iqiyi.com^
 ||cupidirresolute.com^
@@ -62663,6 +62665,7 @@
 ||cyntgd.anticipazioni.tv^
 ||cyntgd.anticipazionitv.it^
 ||cyogohljccozi.site^
+||cyogupnepspbf.space^
 ||cyohmj.catawiki.com^
 ||cyomdeklchsae.site^
 ||cyonix.to^
@@ -75872,6 +75875,7 @@
 ||dhoagmnzufhgh.site^
 ||dhobiesands.cfd^
 ||dhobieslocater.uno^
+||dhobilasa.com^
 ||dhobisbeiges.top^
 ||dhobybailli.com^
 ||dhobyindiumscatha.cfd^
@@ -84006,6 +84010,7 @@
 ||eagerlist.pro^
 ||eagerlycuisinecast.com^
 ||eagermortgage.pro^
+||eagerorange.biz^
 ||eagjohwicefoq.website^
 ||eagks.painfulpleasures.com^
 ||eagle-insight.com^
@@ -103035,6 +103040,7 @@
 ||fwfzomszkhywg.online^
 ||fwghmj.piatapanda.ro^
 ||fwgoogxackrqd.online^
+||fwgzmwbzsdffm.space^
 ||fwhhcpj.xyz^
 ||fwhiygzlhmklt.website^
 ||fwhpmbyhxazcj.space^
@@ -124502,6 +124508,7 @@
 ||hlmdrcrnmnqow.online^
 ||hlmicuawvsysm.website^
 ||hlmiq.com^
+||hlmixcm.click^
 ||hlms.ecologie.gouv.fr^
 ||hlmuubusjchkw.space^
 ||hlmzybqylirgp.site^
@@ -136805,6 +136812,7 @@
 ||ishowms.com^
 ||ishuaejlhqsfk.space^
 ||ishuoshuo.com^
+||isiafqmflbkse.space^
 ||isic.kopirkaostrava.cz^
 ||isicpartner.mamechut.cz^
 ||isinaa.cn^
@@ -145777,6 +145785,7 @@
 ||kgemxbnquuvhp.website^
 ||kgerqn.shopix.fr^
 ||kgeshe.site^
+||kgezxswzifhtl.site^
 ||kgfjfy.ambiendo.at^
 ||kgfjfy.ambiendo.ch^
 ||kgfjfy.ambiendo.de^
@@ -148111,6 +148120,7 @@
 ||kppav.info^
 ||kppgz.grandinroad.com^
 ||kppqi.pavlok.com^
+||kppwstsucjkur.online^
 ||kpqdkg.xyz^
 ||kpqgh.directmeds.com^
 ||kpqjrlcfnycjl.website^
@@ -171675,6 +171685,7 @@
 ||mateast.com^
 ||matecatenae.com^
 ||mateinoma.com^
+||matelike.com^
 ||matelso.de^
 ||material.lionmobi.com^
 ||material.mtty.xin^
@@ -180489,6 +180500,7 @@
 ||mfceixqmtysce.online^
 ||mfceqvxjdownjm.xyz^
 ||mfcewkrob.com^
+||mfcjkvgtyehou.online^
 ||mfcvxw.cn^
 ||mfcyy.revelationhealth.com^
 ||mfd.myfirstdressing.com^
@@ -182495,6 +182507,7 @@
 ||mljavkmftukgvwy.xyz^
 ||mljcfymfve.com^
 ||mljfff.zgbv.tech^
+||mljnovupmrilo.online^
 ||mljsn.bakedbymelissa.com^
 ||mljzbcrvexzn.com^
 ||mlkblr.la-becanerie.com^
@@ -191896,6 +191909,7 @@
 ||nkmaf.omnicreatine.com^
 ||nkmopmwspeem.net^
 ||nkmsite.com^
+||nkmsuwsiozlpx.website^
 ||nknky.bicyclebluebook.com^
 ||nknowledconsideu.org^
 ||nknqotgyblbpr.space^
@@ -201983,6 +201997,7 @@
 ||outlandish-feature.pro^
 ||outlandish-net.pro^
 ||outlandishanalyst.pro^
+||outlawcaltrapcrisply.cfd^
 ||outlawchillpropose.com^
 ||outlawcontinuing.com^
 ||outlawshilts.click^
@@ -210420,6 +210435,7 @@
 ||pleasant-gear.com^
 ||pleasant-process.pro^
 ||pleasantalpaca.com^
+||pleasantaspen.info^
 ||pleasanthistorian.com^
 ||pleasantinformation.com^
 ||pleasantlyknives.com^
@@ -220482,6 +220498,7 @@
 ||qsxmlczgojkfr.space^
 ||qsxptjxruxrttu.xyz^
 ||qsxzijeumalbe.site^
+||qsycmobojgbay.website^
 ||qsydjlvebcnhs.site^
 ||qszcdmiwrcxrk.com^
 ||qszftkiylgowv.site^
@@ -222382,6 +222399,7 @@
 ||ragwviw.com^
 ||ragxtlbtbehwc.website^
 ||rahat.nextpagebd.com^
+||rahdaribelch.com^
 ||raheglin.xyz^
 ||rahikhjwtcyivf.com^
 ||rahjolly.shop^
@@ -226668,6 +226686,7 @@
 ||reyormis.site^
 ||reypelis.tv^
 ||reyqzwgcxdcdh.website^
+||reysonmikie.com^
 ||reyswrloef.xyz^
 ||reytata.ru^
 ||reyun.com^
@@ -232075,6 +232094,7 @@
 ||rztrkr.com^
 ||rzudujudehhwn.online^
 ||rzuitwlxozftj.website^
+||rzuofkkc.de^
 ||rzuqqpwtpkztw.online^
 ||rzvhdirvvtqcl.site^
 ||rzviy.com^
@@ -247292,6 +247312,7 @@
 ||shoaghaglaug.net^
 ||shoagloumtoamir.net^
 ||shoagooy.net^
+||shoalgames.com^
 ||shoalike.fr^
 ||shoaltor.com^
 ||shoartustoash.net^
@@ -250081,6 +250102,7 @@
 ||slayeyeshadow.com^
 ||slayingbugeyes.com^
 ||slayinglance.com^
+||slayingpranged.com^
 ||slaysweater.com^
 ||slazq.wakakuu.com^
 ||slb-p2p.vcloud.ks-live.com^
@@ -280745,6 +280767,7 @@
 ||stonepole.com^
 ||stonetumble.com^
 ||stonewillow.biz^
+||stonieddaroga.com^
 ||stonierteddy.com^
 ||stonkphymata.com^
 ||stonkstime.com^
@@ -287699,6 +287722,7 @@
 ||talysu.info^
 ||tam.volkswagen.com^
 ||tamal.plasticmartbd.com^
+||tamamalls.click^
 ||tamamatdwtzet.online^
 ||tamaraoolympic.life^
 ||tambacsleung.com^
@@ -294984,6 +295008,7 @@
 ||topesgroin.click^
 ||topeuro.biz^
 ||topfdeals.com^
+||topfishingadvice.com^
 ||topflownews.com^
 ||topfox.co.uk^
 ||topfreenewsfeeds.com^
@@ -306018,6 +306043,7 @@
 ||uitrens.ru^
 ||uittupxr.com^
 ||uitxpqlwxaxdx.site^
+||uiudizngjpify.online^
 ||uiuhawavotxsv.space^
 ||uiulsijcmimxb.site^
 ||uiuspakmn.bar^
@@ -309229,6 +309255,7 @@
 ||usbuzz.net^
 ||usbvhzg.cn^
 ||usc8nll40.com^
+||uscafvaksssiw.site^
 ||uscahcjmcjyuj.space^
 ||uscarefusedshi.info^
 ||uscdn.top^
@@ -315653,6 +315680,7 @@
 ||vlxctnusilgeh.site^
 ||vlxhvoidlnrjf.space^
 ||vlxmfvvknsxldw.com^
+||vlxnjfqxpwi.com^
 ||vlxnksaccdhmv.site^
 ||vlxrvlvnasoys.space^
 ||vlxszjkbwgt.com^
@@ -319361,6 +319389,7 @@
 ||waterfallchequeomnipotent.com^
 ||waterfallplain.com^
 ||waterfallreluctant.com^
+||waterfallwave.com^
 ||waterfrontfewersuccessive.com^
 ||watering.drinkflowater.com^
 ||waterlinesheet.org^
@@ -329451,6 +329480,7 @@
 ||xammcokaho.com^
 ||xamotrvpgkapn.site^
 ||xamxcaiizwbhu.space^
+||xamyefghxmrbg.space^
 ||xanawet.com^
 ||xanax-online.dot.de^
 ||xanax-online.run.to^
@@ -333296,6 +333326,7 @@
 ||xsedsmmfzdgeg.online^
 ||xsell.6waves.com^
 ||xseobmymwhaks.website^
+||xsepmbddixkko.site^
 ||xserver.professoramislenerosa.com.br^
 ||xsezjw.karlsruher-jobanzeiger.de^
 ||xsfcgwydeqhuz.online^
@@ -336987,6 +337018,7 @@
 ||yoibbka.com^
 ||yoifwi.levi.com.ph^
 ||yoig.cn^
+||yoiinsocwmjag.site^
 ||yoijqtva1.stape.qa^
 ||yoiku-sub.yoiku.support^
 ||yoimeuyjstcyw.space^

@@ -1,7 +1,7 @@
 # NAME: iFlytek
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 152
 # TOTAL: 152
 DOMAIN-SUFFIX,4006806555.com
@@ -37,6 +37,7 @@ DOMAIN-SUFFIX,dungkarime.com
 DOMAIN-SUFFIX,edulines.cn
 DOMAIN-SUFFIX,edux.design
 DOMAIN-SUFFIX,eltt.org
+DOMAIN-SUFFIX,ets100.com
 DOMAIN-SUFFIX,exd.design
 DOMAIN-SUFFIX,fxk.net.cn
 DOMAIN-SUFFIX,fxkedu.cn
@@ -155,4 +156,3 @@ DOMAIN-SUFFIX,zhixue.cn
 DOMAIN-SUFFIX,zhixue.com
 DOMAIN-SUFFIX,zhybedu.cn
 DOMAIN-SUFFIX,zyjyyun.com
-DOMAIN-SUFFIX,ets100.com

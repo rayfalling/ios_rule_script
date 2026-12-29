@@ -1,7 +1,7 @@
 # NAME: CNKI
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 18
 # TOTAL: 18
 DOMAIN-SUFFIX,bbf.org.cn
@@ -11,6 +11,7 @@ DOMAIN-SUFFIX,chndoi.com
 DOMAIN-SUFFIX,chndoi.com.cn
 DOMAIN-SUFFIX,chndoi.net
 DOMAIN-SUFFIX,chndoi.org
+DOMAIN-SUFFIX,cnki.com.cn
 DOMAIN-SUFFIX,cnki.net
 DOMAIN-SUFFIX,cnkidoi.cn
 DOMAIN-SUFFIX,cnkidoi.com
@@ -21,4 +22,3 @@ DOMAIN-SUFFIX,wuxizazhi.com
 DOMAIN-SUFFIX,wuxizazhi.com.cn
 DOMAIN-SUFFIX,wuxizazhi.net
 DOMAIN-SUFFIX,wuxizazhi.net.cn
-DOMAIN-SUFFIX,cnki.com.cn

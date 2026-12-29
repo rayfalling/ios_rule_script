@@ -1,7 +1,7 @@
 # NAME: 360
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 276
 # TOTAL: 276
 payload:
@@ -16,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,360-jr.com
   - DOMAIN-SUFFIX,360.cn
   - DOMAIN-SUFFIX,360.com
+  - DOMAIN-SUFFIX,360.net
   - DOMAIN-SUFFIX,3600.com
   - DOMAIN-SUFFIX,360adlab.cn
   - DOMAIN-SUFFIX,360adlab.com
@@ -63,6 +64,7 @@ payload:
   - DOMAIN-SUFFIX,360qurl.cn
   - DOMAIN-SUFFIX,360qyaq.com
   - DOMAIN-SUFFIX,360safe.com
+  - DOMAIN-SUFFIX,360scdn.com
   - DOMAIN-SUFFIX,360shouji.com
   - DOMAIN-SUFFIX,360shuke.com
   - DOMAIN-SUFFIX,360sjyh.cn
@@ -79,6 +81,7 @@ payload:
   - DOMAIN-SUFFIX,360totalsecurity.com
   - DOMAIN-SUFFIX,360tpcdn.cn
   - DOMAIN-SUFFIX,360tpcdn.com
+  - DOMAIN-SUFFIX,360tres.com
   - DOMAIN-SUFFIX,360vcloud.com
   - DOMAIN-SUFFIX,360vcloud.net
   - DOMAIN-SUFFIX,360webcache.com
@@ -107,7 +110,9 @@ payload:
   - DOMAIN-SUFFIX,b0xot.cn
   - DOMAIN-SUFFIX,b1pnz.cn
   - DOMAIN-SUFFIX,b8zey.cn
+  - DOMAIN-SUFFIX,baomitu.com
   - DOMAIN-SUFFIX,bbm0v.cn
+  - DOMAIN-SUFFIX,beifangsl.cn
   - DOMAIN-SUFFIX,bogg4.cn
   - DOMAIN-SUFFIX,brmnq.com
   - DOMAIN-SUFFIX,by0pq.cn
@@ -127,6 +132,7 @@ payload:
   - DOMAIN-SUFFIX,dgno3.cn
   - DOMAIN-SUFFIX,dhrest.com
   - DOMAIN-SUFFIX,dhrest2.com
+  - DOMAIN-SUFFIX,dhsvc.cn
   - DOMAIN-SUFFIX,dj3ba.cn
   - DOMAIN-SUFFIX,druqq.cn
   - DOMAIN-SUFFIX,du6fk.cn
@@ -177,6 +183,8 @@ payload:
   - DOMAIN-SUFFIX,luyou360.cn
   - DOMAIN-SUFFIX,mgamer.cn
   - DOMAIN-SUFFIX,monidata.com
+  - DOMAIN-SUFFIX,n.cn
+  - DOMAIN-SUFFIX,namiso.com
   - DOMAIN-SUFFIX,ncfimg.com
   - DOMAIN-SUFFIX,nelab-bdst.org.cn
   - DOMAIN-SUFFIX,nicaifu.com
@@ -212,6 +220,8 @@ payload:
   - DOMAIN-SUFFIX,qhtui.com
   - DOMAIN-SUFFIX,qhupdate.cn
   - DOMAIN-SUFFIX,qhupdate.com
+  - DOMAIN-SUFFIX,qifu.com
+  - DOMAIN-SUFFIX,qifu.tech
   - DOMAIN-SUFFIX,qihoo.cn
   - DOMAIN-SUFFIX,qihoo.com
   - DOMAIN-SUFFIX,qihoo.com.cn
@@ -236,6 +246,7 @@ payload:
   - DOMAIN-SUFFIX,so.com
   - DOMAIN-SUFFIX,sou.cn
   - DOMAIN-SUFFIX,sou.com
+  - DOMAIN-SUFFIX,starworldgames.com
   - DOMAIN-SUFFIX,syscan360.com
   - DOMAIN-SUFFIX,syscan360.net
   - DOMAIN-SUFFIX,syscan360.org
@@ -245,12 +256,16 @@ payload:
   - DOMAIN-SUFFIX,vcloudgtm.cn
   - DOMAIN-SUFFIX,vcloudgtm.com
   - DOMAIN-SUFFIX,vcloudgtm.net
+  - DOMAIN-SUFFIX,warsaga.cn
   - DOMAIN-SUFFIX,wggames.cn
   - DOMAIN-SUFFIX,worldofship.cn
   - DOMAIN-SUFFIX,worldoftank.cn
+  - DOMAIN-SUFFIX,worldoftanks.cn
+  - DOMAIN-SUFFIX,worldoftanks.com.cn
   - DOMAIN-SUFFIX,wotgame.cn
   - DOMAIN-SUFFIX,wowsgame.cn
   - DOMAIN-SUFFIX,woxihuan.com
+  - DOMAIN-SUFFIX,wukongsafe.cn
   - DOMAIN-SUFFIX,wztsy.cn
   - DOMAIN-SUFFIX,wztsy.com
   - DOMAIN-SUFFIX,xianousiqi.com
@@ -264,20 +279,5 @@ payload:
   - DOMAIN-SUFFIX,yunpan.cn
   - DOMAIN-SUFFIX,yunpan.com
   - DOMAIN-SUFFIX,yunpan.com.cn
-  - DOMAIN-SUFFIX,360.net
-  - DOMAIN-SUFFIX,360scdn.com
-  - DOMAIN-SUFFIX,360tres.com
-  - DOMAIN-SUFFIX,baomitu.com
-  - DOMAIN-SUFFIX,beifangsl.cn
-  - DOMAIN-SUFFIX,dhsvc.cn
-  - DOMAIN-SUFFIX,n.cn
-  - DOMAIN-SUFFIX,namiso.com
-  - DOMAIN-SUFFIX,qifu.com
-  - DOMAIN-SUFFIX,qifu.tech
-  - DOMAIN-SUFFIX,starworldgames.com
-  - DOMAIN-SUFFIX,warsaga.cn
-  - DOMAIN-SUFFIX,worldoftanks.cn
-  - DOMAIN-SUFFIX,worldoftanks.com.cn
-  - DOMAIN-SUFFIX,wukongsafe.cn
   - DOMAIN-SUFFIX,zhaomi.cn
   - DOMAIN-SUFFIX,zhaomishijie.com

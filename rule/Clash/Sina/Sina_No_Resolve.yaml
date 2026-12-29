@@ -1,19 +1,18 @@
 # NAME: Sina
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 108
-# TOTAL: 109
+# DOMAIN-SUFFIX: 97
+# TOTAL: 98
 payload:
+  - DOMAIN-KEYWORD,weibo
   - DOMAIN-SUFFIX,001wifi.com
   - DOMAIN-SUFFIX,1kapp.com
   - DOMAIN-SUFFIX,4sender.com
   - DOMAIN-SUFFIX,4sender.net
   - DOMAIN-SUFFIX,51xiancheng.com
   - DOMAIN-SUFFIX,7g8g.cn
-  - DOMAIN-SUFFIX,97973.com
-  - DOMAIN-SUFFIX,adimages.sina.com.hk
   - DOMAIN-SUFFIX,aduspot.com
   - DOMAIN-SUFFIX,appchizi.com
   - DOMAIN-SUFFIX,applinzi.com
@@ -35,11 +34,11 @@ payload:
   - DOMAIN-SUFFIX,kanyouxi.com
   - DOMAIN-SUFFIX,kanyouxi.com.cn
   - DOMAIN-SUFFIX,kanyouxi.tv
+  - DOMAIN-SUFFIX,krcom.cn
   - DOMAIN-SUFFIX,leju.com
   - DOMAIN-SUFFIX,maileds.com
   - DOMAIN-SUFFIX,miaopai.com
   - DOMAIN-SUFFIX,mingxigu.com
-  - DOMAIN-SUFFIX,oascentral.sina.com.hk
   - DOMAIN-SUFFIX,paogame.cn
   - DOMAIN-SUFFIX,picself.cn
   - DOMAIN-SUFFIX,picself.com.cn
@@ -101,17 +100,7 @@ payload:
   - DOMAIN-SUFFIX,wbimg.com
   - DOMAIN-SUFFIX,wbimg.com.cn
   - DOMAIN-SUFFIX,wcdn.cn
-  - DOMAIN-SUFFIX,weibo.com.cn
-  - DOMAIN-SUFFIX,weibo.tv
-  - DOMAIN-SUFFIX,weibocdn.cn
-  - DOMAIN-SUFFIX,weiboums.com
   - DOMAIN-SUFFIX,weipan.cn
   - DOMAIN-SUFFIX,weipan.com.cn
-  - DOMAIN-SUFFIX,xhaiwai.com
   - DOMAIN-SUFFIX,xiaoka.tv
   - DOMAIN-SUFFIX,yangfan.org.cn
-  - DOMAIN-SUFFIX,weibo.cn
-  - DOMAIN-SUFFIX,weibo.com
-  - DOMAIN-SUFFIX,weibocdn.com
-  - DOMAIN-KEYWORD,weibo
-  - DOMAIN-SUFFIX,krcom.cn

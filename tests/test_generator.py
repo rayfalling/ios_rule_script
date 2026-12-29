@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 import unittest
 
-from generator.build import reconcile, load_base
+from generator.build import assemble, guard, check, SPECS
 from generator.parse import parse, compact
 from generator.render import read, project, adrows
 
@@ -48,24 +48,26 @@ IP6-CIDR,2001:db8::/32,DIRECT
         self.assertEqual(list(project(rules, '_IP_No_IPv6.yaml', variants)), ["  - '192.0.2.0/24'"])
         self.assertEqual(adrows(rules), ['||x.example^'])
 
-    def test_state_and_failure(self):
-        a, b, c = ['DOMAIN,' + x + '.example' for x in 'abc']
-        spec = {'sources': ['one', 'two'], 'flags': []}
-
-        def update(prev, state, values):
-            return reconcile('Demo', spec, prev, state, values, set(), set())
-
-        both = {('one', False): {a, b}, ('two', False): {a, c}}
-        current, state, label = update([a], None, both)
-        self.assertEqual(label, 'updated')
-        self.assertEqual(load_base(current, state), [a])
-        self.assertEqual(update(current, state, both)[2], 'current')
-        self.assertEqual(update(current, state, {('one', False): {a}})[0], current)
-        self.assertEqual(update(current, state, {('one', False): {a}, ('two', False): {a}})[0], [a])
+    def test_full_refresh_and_failure(self):
+        spec = {'sources': ['x'], 'include': [], 'exclude': [], 'flags': []}
+        graph = {'X':spec, 'Y':dict(spec, sources=[], include=['X'])}
+        for name in ('first.test', 'second.test'):
+            values = {'DOMAIN,' + name}
+            self.assertEqual(assemble(graph, {('x', False): values})['Y'], values)
         with self.assertRaises(ValueError):
-            load_base([a, b], state)
-        spike = {a} | {f'DOMAIN,{i}.example' for i in range(50)}
-        self.assertEqual(update([a], None, {('one', False): spike})[2], 'change limit')
+            guard('test', set(range(100)), set(range(40)))
+        with self.assertRaises(ValueError):
+            guard('test', {'previous'}, set())
+        with self.assertRaises(ValueError):
+            assemble({'empty': dict(spec, sources=[])}, {})
+
+    def test_local_ai(self):
+        for key in ('OpenRouter', 'Groq', 'Claude', 'Copilot', 'Gemini', 'Anthropic'):
+            self.assertEqual(parse(read(Path('source/rule/AI') / (key + '.list'))),
+                             parse(read(Path('rule/Clash') / key / (key + '.list'))))
+        for key, host in [('OpenRouter', 'openrouter.ai'), ('Groq', 'groq.com')]:
+            self.assertEqual(parse(read(Path('rule/Clash') / key / (key + '.yaml'))),
+                             {'DOMAIN-SUFFIX,' + host})
 
     def test_rewrite_assets(self):
         files = [p for p in Path('rewrite').rglob('*') if p.is_file()]
@@ -83,12 +85,12 @@ IP6-CIDR,2001:db8::/32,DIRECT
         self.assertEqual(dependencies, {p.as_posix() for p in Path('script').rglob('*.js')})
         self.assertEqual(len(dependencies), 7)
 
-    def test_historical_recipe(self):
-        spec = json.loads(read(Path('config/rules.json')))
-        self.assertEqual(set(spec['Proxy']['exclude']), {'Claude', 'OpenAI', 'Advertising'})
-        self.assertEqual(len(spec['ChinaMax']['sources']), 300)
-        self.assertIn('Cloud/AmazonCloud', spec['Cloud/CloudGlobal']['include'])
-        self.assertEqual(len(spec['OpenAI']['sources']), 2)
-        evidence = json.loads(read(Path('config/history.json')))
-        self.assertEqual(len(evidence['commits']), 6)
-        self.assertIn('OpenAI', evidence['last_seen'])
+    def test_sources_and_outputs(self):
+        specs = json.loads(read(SPECS))
+        self.assertFalse(Path('rule/Clash/ProxyLite/ProxyLite_Domain.txt').exists())
+        self.assertFalse(Path('config/history.json').exists())
+        for name, spec in specs.items():
+            self.assertTrue(spec['include'] or spec['sources'], name)
+            self.assertFalse(set(spec['exclude'] + spec['include']) - specs.keys())
+            for u in spec['sources']:
+                self.assertTrue(u.startswith('https://') or (u.startswith('source/rule/') and Path(u).is_file()))

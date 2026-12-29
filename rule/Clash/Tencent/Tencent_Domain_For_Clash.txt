@@ -1,7 +1,7 @@
 # NAME: Tencent
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 2551
 # IP-CIDR: 20
 # TOTAL: 2571
@@ -40,6 +40,7 @@
 +.7888.com
 +.7grandcross.com
 +.91facts.com
++.97ting.com
 +.9uma.cn
 +.abetterchoice.cn
 +.accessibility-union.cn
@@ -65,6 +66,7 @@
 +.agcloudcs.com
 +.agpolis.com
 +.aigclsp.com
++.aireads.cn
 +.aitangyou.com
 +.aitransfy.com
 +.aizools.com
@@ -104,6 +106,7 @@
 +.binaryai.cn
 +.binaryai.net
 +.binaryai.tech
++.binglianhuajianzhan.com
 +.bitosscdn.com
 +.bj-tencentclb.cloud
 +.bj-tencentclb.com
@@ -166,6 +169,14 @@
 +.cgoec-tencentclb.com
 +.cgoec-tencentclb.net
 +.cgoec-tencentclb.work
++.chatdrama.cn
++.chatdrama.net
++.chatqidian.cn
++.chatqidian.net
++.chattext.cn
++.chatwrite.net
++.chatxiaoxiang.com
++.chatyuewen.cn
 +.chinatechie.cn
 +.chinatechie.com
 +.chinatechie.com.cn
@@ -285,6 +296,7 @@
 +.discuz.com
 +.discuz.net
 +.discuz.org
++.dishu3.com
 +.dllzff.cn
 +.dns.pub
 +.dnsapi.cn
@@ -352,6 +364,7 @@
 +.dnsxv5.com
 +.dnsxv5.net
 +.doh.pub
++.dot.pub
 +.dothework.cn
 +.douyu.com
 +.douyu.tv
@@ -641,8 +654,10 @@
 +.haina.com
 +.haina.net
 +.haiwaioo.com
++.happyhlddz.com
 +.hayday-game.cn
 +.haydaypop.cn
++.hdyxgame.com
 +.helixapp.cn
 +.helmicro.com
 +.heyyo.com
@@ -717,6 +732,7 @@
 +.insightpower.cn
 +.intencent.com
 +.intlgame.cn
++.intltencentcos.com
 +.ioasaas.com
 +.iot-tencent.com
 +.iqmie.com
@@ -766,6 +782,7 @@
 +.labycore.cn
 +.lazyaudio.com
 +.leshare.work
++.levelinfinite.com
 +.lexiang-app.com
 +.lexiang-asset.com
 +.lexiang-asset.net
@@ -816,6 +833,7 @@
 +.mgse.info
 +.mh2u.cn
 +.microaiav.com
++.midasbuy.com
 +.miloli.info
 +.mini-program-acc.com
 +.minishops.co
@@ -874,6 +892,7 @@
 +.nextplayground.com.cn
 +.nextstudios.com
 +.nextworkshop.net
++.nikke-en.com
 +.nintendoswitch.cn
 +.nintendoswitch.com.cn
 +.nj-tencentclb.cloud
@@ -903,6 +922,9 @@
 +.openhippy.com
 +.openmidas.com
 +.oracle-on-qcloud.cn
++.oracle-tencent.cn
++.oracle-tencent.com
++.oracle-tencent.com.cn
 +.oracle-tencent.net
 +.oracle-tencent.net.cn
 +.oracle-tencent.org
@@ -1082,6 +1104,7 @@
 +.qqmapyx.com
 +.qqmra.cn
 +.qqmra.com
++.qqmusic.com
 +.qqmusic.store
 +.qqnaozhong.com
 +.qqopenapp.com
@@ -1156,13 +1179,17 @@
 +.rmall-solution.com
 +.rmwxgame.com
 +.roblox.cn
++.robloxdev.cn
 +.romzj.com
 +.ronghe-edu.org.cn
 +.rongheedu.org.cn
++.rongshuxia.com
 +.rootjl.com
 +.rtx.com.cn
 +.rtxapp.com
 +.rtxonline.com
++.rumt-sg.com
++.rumt-us.com
 +.rumt-zh.com
 +.ruyh.cn
 +.rxwsls.com
@@ -1182,6 +1209,7 @@
 +.sao-tencentclb.net
 +.sao-tencentclb.work
 +.sccreator.cn
++.sccreators.cn
 +.scescdn.cn
 +.scid.cn
 +.scl0.cn
@@ -1198,6 +1226,7 @@
 +.sg-tencentclb.net
 +.sg-tencentclb.work
 +.sgrastudio.com
++.sgtmos.com
 +.sgurl.cn
 +.sh-tencentclb.cloud
 +.sh-tencentclb.com
@@ -1240,6 +1269,7 @@
 +.sjwec-tencentclb.com
 +.sjwec-tencentclb.net
 +.sjwec-tencentclb.work
++.skydweller.cn
 +.smoba.net
 +.smtcdns.com
 +.smtcdns.net
@@ -1252,6 +1282,8 @@
 +.sogou-kantu.com
 +.sogou-pdf.com
 +.sogou-wallpaper.com
++.sogoucdndl.com
++.sogouimecdn.com
 +.soso.com
 +.spark-page.com
 +.spark-page0.com
@@ -1287,6 +1319,7 @@
 +.swd7.cn
 +.systemserviceable.com
 +.syurl.cn
++.syxlgame.com
 +.szjr-tencentclb.cloud
 +.szjr-tencentclb.com
 +.szjr-tencentclb.net
@@ -1597,6 +1630,7 @@
 +.tencentclb.zone
 +.tencentcloud-aiot.com
 +.tencentcloud-demo.com
++.tencentcloud.com
 +.tencentcloud.io
 +.tencentcloudapi.cn
 +.tencentcloudapi.com
@@ -1791,6 +1825,7 @@
 +.tencentfoundation.org
 +.tencentga.com
 +.tencentgames.co
++.tencentgames.com
 +.tencentgames.us
 +.tencentgme.com
 +.tencentgoosefs.cn
@@ -1832,6 +1867,7 @@
 +.tencentmfa.com
 +.tencentmfa.com.cn
 +.tencentmind.com
++.tencentmiying.com
 +.tencentmovie.com
 +.tencentmusic.com
 +.tencentntp.cn
@@ -1917,6 +1953,7 @@
 +.tengyunqq.com
 +.tenovatech.com
 +.tenpay.com
++.tenpayglobal.com
 +.tenpayglobal.com.cn
 +.tensure.com
 +.tenwukong.com
@@ -1958,8 +1995,10 @@
 +.timibase.com
 +.timmerse.com
 +.tingbook.com
++.tingmall.com
 +.tisi.org
 +.titanm.com
++.tjstats.com
 +.tlbsbigdata.com
 +.tlinkaccess.cn
 +.tlinkaccess.com
@@ -2214,6 +2253,7 @@
 +.ugcimg.cn
 +.ugdtimg.com
 +.uisa0.cn
++.ultimatemusic.cn
 +.um.run
 +.uncnn.cn
 +.univod.cn
@@ -2305,12 +2345,14 @@
 +.vxo7tu.com
 +.wangzherongyao.com
 +.wanjiashow.com
++.wannianqingjianzhan.com
 +.warframeofficial.com
 +.wavecommittee.com
 +.wcbygame.com
 +.we-park.cn
 +.we-pass.com
 +.webacc.net
++.webnovel.com
 +.websec1.com
 +.websec1.net
 +.wechat.com
@@ -2356,6 +2398,8 @@
 +.wesing-game.com
 +.wesingapp.cn
 +.wesingapp.com
++.wesure.cn
++.wesure100.com
 +.wetest.cn
 +.wetest.host
 +.wetest.net
@@ -2422,6 +2466,8 @@
 +.xgz0.cn
 +.xgz1.cn
 +.xgz2.cn
++.xiangrikuijianzhan.com
++.xiangrikuisite.com
 +.xijingjianzhan.com
 +.xijingjianzhan0.com
 +.xijingjianzhan1.com
@@ -2439,6 +2485,7 @@
 +.xiyec-tencentclb.com
 +.xiyec-tencentclb.net
 +.xiyec-tencentclb.work
++.xn--owtw8cc49ajfl.cn
 +.xn--r70as2s.xn--fiqs8s
 +.xqa1.cn
 +.xqd1.cn
@@ -2451,6 +2498,7 @@
 +.xuz0.cn
 +.xxsy.com
 +.xxsy.net
++.xxsypro.com
 +.yakgamer.com
 +.yayagushi.cn
 +.yayagushi.com
@@ -2472,12 +2520,17 @@
 +.yuntus.com
 +.yuntus.com.cn
 +.yuntus.net
++.yuweikuijianzhan.com
 +.yux.team
 +.ywurl.cn
 +.ywurl.com
++.yxdmgame.com
 +.yximg.cn
 +.yxsgame.com
++.yxwsgame.com
 +.yxzggame.com
++.yzyxgame.com
++.zcjbgame.com
 +.zenvideo.cn
 +.zhiqi.info
 +.zhixinliancos.cn
@@ -2503,56 +2556,3 @@
 +.zw-tencentclb.work
 +.zxgcloud.com
 +.zxgstock.com
-+.97ting.com
-+.aireads.cn
-+.binglianhuajianzhan.com
-+.chatdrama.cn
-+.chatdrama.net
-+.chatqidian.cn
-+.chatqidian.net
-+.chattext.cn
-+.chatwrite.net
-+.chatxiaoxiang.com
-+.chatyuewen.cn
-+.dishu3.com
-+.dot.pub
-+.happyhlddz.com
-+.hdyxgame.com
-+.intltencentcos.com
-+.levelinfinite.com
-+.midasbuy.com
-+.nikke-en.com
-+.oracle-tencent.cn
-+.oracle-tencent.com
-+.oracle-tencent.com.cn
-+.qqmusic.com
-+.robloxdev.cn
-+.rongshuxia.com
-+.rumt-sg.com
-+.rumt-us.com
-+.sccreators.cn
-+.sgtmos.com
-+.skydweller.cn
-+.sogoucdndl.com
-+.sogouimecdn.com
-+.syxlgame.com
-+.tencentcloud.com
-+.tencentgames.com
-+.tencentmiying.com
-+.tenpayglobal.com
-+.tingmall.com
-+.tjstats.com
-+.ultimatemusic.cn
-+.wannianqingjianzhan.com
-+.webnovel.com
-+.wesure.cn
-+.wesure100.com
-+.xiangrikuijianzhan.com
-+.xiangrikuisite.com
-+.xn--owtw8cc49ajfl.cn
-+.xxsypro.com
-+.yuweikuijianzhan.com
-+.yxdmgame.com
-+.yxwsgame.com
-+.yzyxgame.com
-+.zcjbgame.com

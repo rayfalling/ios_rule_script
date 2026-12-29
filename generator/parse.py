@@ -41,7 +41,7 @@ def parse_line(raw, allow=False):
             return
     elif kind in ('IP-CIDR', 'IP-CIDR6'):
         network = ipaddress.ip_network(value, strict=False)
-        if network.prefixlen < (8 if network.version == 4 else 16):
+        if network.prefixlen < (8 if network.version == 4 else 16) and not network.is_private:
             return
         kind = 'IP-CIDR' if network.version == 4 else 'IP-CIDR6'
         return f'{kind},{network},no-resolve'
@@ -81,14 +81,16 @@ def compact(candidates, fixed, excluded, flags):
     candidates = candidates - fixed - excluded
     blocked = {s.split(',')[1] for s in excluded if s.startswith('DOMAIN-SUFFIX,')}
     fixed_suffix = {s.split(',')[1] for s in fixed if s.startswith('DOMAIN-SUFFIX,')}
-    keywords = {s.split(',')[1] for s in fixed if s.startswith('DOMAIN-KEYWORD,')}
+    keywords = {s.split(',')[1] for s in candidates if s.startswith('DOMAIN-KEYWORD,')}
+    denied_names = {s.split(',')[1] for s in excluded if s.startswith(DOM)}
+    deny_parents = {part for name in denied_names for part in parents(name)}
     merged = set()
     networks = {4: [], 6: []}
     for row in sorted(candidates, key=lambda s: (not s.startswith('DOMAIN-SUFFIX,'), len(s))):
         kind, val = row.split(',')[:2]
         if row.startswith(DOM):
             names = list(parents(val))
-            if blocked.intersection(names):
+            if blocked.intersection(names) or (kind == 'DOMAIN-SUFFIX' and val in deny_parents):
                 continue
             merge = ('DOMAIN与DOMAIN--SUFFIX合并' if kind == 'DOMAIN' else 'DOMAIN--SUFFIX间合并')
             if merge in flags and fixed_suffix.intersection(names):

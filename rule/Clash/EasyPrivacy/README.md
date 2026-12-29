@@ -1,82 +1,18 @@
-# 🧸 EasyPrivacy
+# EasyPrivacy
 
-## 前言
+共 40,792 条规则。
 
-![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN与DOMAIN--SUFFIX合并-green) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) 
+## 订阅
 
-EasyPrivacy规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
+- [EasyPrivacy.list](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy.list)
+- [EasyPrivacy_Classical.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Classical.yaml)
+- [EasyPrivacy_Classical_No_Resolve.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Classical_No_Resolve.yaml)
+- [EasyPrivacy_Domain.txt](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Domain.txt)
+- [EasyPrivacy_Domain.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Domain.yaml)
+- [EasyPrivacy_Domain_For_Clash.txt](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Domain_For_Clash.txt)
 
-分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
-
-请通过【中华人民共和国 People's Republic of China】合法的互联网出入口信道访问规则中的地址，并确保在使用过程中符合相关法律法规。
-
-## 规则说明
-AdBlock Plus EasyPrivacy，仅抽取DOMAIN-SUFFIX类型。
-
-其他类型后续支持。
-
-## 规则统计
-
-最后更新时间：2026-12-30 02:08:57
-
-各类型规则统计：
-| 类型 | 数量(条)  | 
-| ---- | ----  |
-| DOMAIN | 12  | 
-| DOMAIN-SUFFIX | 41139  | 
-| TOTAL | 41151  | 
-
-
-## Clash 
-
-#### 使用说明
-- EasyPrivacy.yaml，请使用 behavior: "classical"。
-- EasyPrivacy_Classical.yaml，请使用 behavior: "classical"。
-- EasyPrivacy_Domain.yaml，请使用 behavior: "domain"。
-
-#### 配置建议
-- EasyPrivacy_Domain.yaml 单独使用。
-- EasyPrivacy_Classical.yaml 单独使用。
-- EasyPrivacy.yaml、EasyPrivacy_Domain.yaml 共同使用。
-
-#### 规则链接
-**master**
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy.list
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Classical.yaml
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Classical_No_Resolve.yaml
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Domain.txt
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Domain.yaml
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/EasyPrivacy/EasyPrivacy_Domain_For_Clash.txt
-
-
-## 子规则/排除规则
-
-
-当前分流规则，未包含其他子规则。
+完整列表使用 `_Classical.yaml`。按类型拆分的文件分别使用 domain 或 ipcidr。
 
 ## 数据来源
 
-《EasyPrivacy》的数据来自以下链接，如与本项目的《EasyPrivacy》规则混合使用，可能会造成规则大量重复。
-
 - https://easylist-downloads.adblockplus.org/easyprivacy.txt
-
-
-感谢以上规则作者的辛勤付出（排名不分先后）。
-
-## 最后
-
-### 感谢
-
-[@fiiir](https://github.com/fiiir) [@Tartarus2014](https://github.com/Tartarus2014) [@zjcfynn](https://github.com/zjcfynn) [@chenyiping1995](https://github.com/chenyiping1995) [@vhdj](https://github.com/vhdj)
-
-提供规则数据源及改进建议。
-
-### 其他
-
-请不要对外宣传本项目。

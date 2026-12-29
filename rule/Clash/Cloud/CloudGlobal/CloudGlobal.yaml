@@ -1,7 +1,7 @@
 # NAME: CloudGlobal
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 59
 # IP-CIDR: 1983
 # IP-CIDR6: 859
@@ -9,30 +9,16 @@
 payload:
   - DOMAIN-SUFFIX,1fhjlv1.oloadcdn.net
   - DOMAIN-SUFFIX,a.o333o.com
-  - DOMAIN-SUFFIX,cdn.vidarequre.com
-  - DOMAIN-SUFFIX,deliver.vkcdnservice.com
-  - DOMAIN-SUFFIX,dog1.verystream.com
-  - DOMAIN-SUFFIX,freepornhdonlinegay.com
-  - DOMAIN-SUFFIX,gounlimited.to
-  - DOMAIN-SUFFIX,megapornfreehd.com
-  - DOMAIN-SUFFIX,openload.co
-  - DOMAIN-SUFFIX,playercdn.net
-  - DOMAIN-SUFFIX,propvideo.net
-  - DOMAIN-SUFFIX,rapidvideo.com
-  - DOMAIN-SUFFIX,signal.netu.tv
-  - DOMAIN-SUFFIX,speedcurve.com
-  - DOMAIN-SUFFIX,streamango.com
-  - DOMAIN-SUFFIX,streamcherry.com
-  - DOMAIN-SUFFIX,thumb.oloadcdn.net
-  - DOMAIN-SUFFIX,vidcpm.com
-  - DOMAIN-SUFFIX,vkcache.com
   - DOMAIN-SUFFIX,b-cdn.net
   - DOMAIN-SUFFIX,bunny.net
   - DOMAIN-SUFFIX,bunnycdn.com
+  - DOMAIN-SUFFIX,cdn.vidarequre.com
   - DOMAIN-SUFFIX,cdn77.com
   - DOMAIN-SUFFIX,cdn77.org
   - DOMAIN-SUFFIX,cdnjs.com
+  - DOMAIN-SUFFIX,deliver.vkcdnservice.com
   - DOMAIN-SUFFIX,delvenetworks.com
+  - DOMAIN-SUFFIX,dog1.verystream.com
   - DOMAIN-SUFFIX,esm.run
   - DOMAIN-SUFFIX,esm.sh
   - DOMAIN-SUFFIX,fastly-edge.com
@@ -44,8 +30,10 @@ payload:
   - DOMAIN-SUFFIX,fastlydns.net
   - DOMAIN-SUFFIX,fastlylabs.com
   - DOMAIN-SUFFIX,fastlylb.net
+  - DOMAIN-SUFFIX,freepornhdonlinegay.com
   - DOMAIN-SUFFIX,gcore.com
   - DOMAIN-SUFFIX,gcore.pro
+  - DOMAIN-SUFFIX,gounlimited.to
   - DOMAIN-SUFFIX,imgix.com
   - DOMAIN-SUFFIX,imgix.net
   - DOMAIN-SUFFIX,jsdelivr.com
@@ -57,12 +45,24 @@ payload:
   - DOMAIN-SUFFIX,llnw.net
   - DOMAIN-SUFFIX,llnwd.net
   - DOMAIN-SUFFIX,llnwi.net
+  - DOMAIN-SUFFIX,megapornfreehd.com
+  - DOMAIN-SUFFIX,openload.co
   - DOMAIN-SUFFIX,pagecdn.com
   - DOMAIN-SUFFIX,pagecdn.io
+  - DOMAIN-SUFFIX,playercdn.net
+  - DOMAIN-SUFFIX,propvideo.net
   - DOMAIN-SUFFIX,quantil.com
+  - DOMAIN-SUFFIX,rapidvideo.com
+  - DOMAIN-SUFFIX,signal.netu.tv
+  - DOMAIN-SUFFIX,speedcurve.com
   - DOMAIN-SUFFIX,stackpath.com
   - DOMAIN-SUFFIX,stackpath.dev
+  - DOMAIN-SUFFIX,streamango.com
+  - DOMAIN-SUFFIX,streamcherry.com
+  - DOMAIN-SUFFIX,thumb.oloadcdn.net
   - DOMAIN-SUFFIX,verizondigitalmedia.com
+  - DOMAIN-SUFFIX,vidcpm.com
+  - DOMAIN-SUFFIX,vkcache.com
   - DOMAIN-SUFFIX,vrcdn.cloud
   - DOMAIN-SUFFIX,vrcdn.live
   - DOMAIN-SUFFIX,vrcdn.video

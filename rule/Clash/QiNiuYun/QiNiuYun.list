@@ -1,7 +1,7 @@
 # NAME: QiNiuYun
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 54
 # TOTAL: 54
 DOMAIN-SUFFIX,atlab.ai
@@ -56,5 +56,5 @@ DOMAIN-SUFFIX,qnsdk.com
 DOMAIN-SUFFIX,qnssl.com
 DOMAIN-SUFFIX,qnydns.com
 DOMAIN-SUFFIX,qnydns.net
-DOMAIN-SUFFIX,staticfile.org
 DOMAIN-SUFFIX,staticfile.net
+DOMAIN-SUFFIX,staticfile.org

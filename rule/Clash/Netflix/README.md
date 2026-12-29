@@ -1,92 +1,26 @@
-# 🧸 Netflix
+# Netflix
 
-## 前言
+共 1,147 条规则。
 
-![](https://shields.io/badge/-移除重复规则-ff69b4) ![](https://shields.io/badge/-DOMAIN--SUFFIX间合并-critical) ![](https://shields.io/badge/-DOMAIN--SUFFIX与DOMAIN--KEYWORD合并-blue) ![](https://shields.io/badge/-IP--CIDR(6)合并-blueviolet) 
+## 订阅
 
-Netflix规则由原作者的 RULE GENERATOR 生成。当前维护方式见[仓库说明](https://github.com/rayfalling/ios_rule_script#readme)。
+- [Netflix.list](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix.list)
+- [Netflix.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix.yaml)
+- [Netflix_Classical.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml)
+- [Netflix_Classical_No_Resolve.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical_No_Resolve.yaml)
+- [Netflix_IP.txt](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_IP.txt)
+- [Netflix_IP.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_IP.yaml)
+- [Netflix_No_Resolve.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_No_Resolve.yaml)
 
-分流规则是互联网公共服务的域名和IP地址汇总，所有数据均收集自互联网公开信息，不代表我们支持或使用这些服务。
-
-请通过【中华人民共和国 People's Republic of China】合法的互联网出入口信道访问规则中的地址，并确保在使用过程中符合相关法律法规。
-
-## 规则统计
-
-最后更新时间：2026-12-30 02:08:57
-
-各类型规则统计：
-| 类型 | 数量(条)  | 
-| ---- | ----  |
-| DOMAIN | 3  | 
-| DOMAIN-KEYWORD | 4  | 
-| DOMAIN-SUFFIX | 30  | 
-| IP-CIDR | 1116  | 
-| IP-CIDR6 | 4  | 
-| PROCESS-NAME | 1  | 
-| TOTAL | 1158  | 
-
-
-## Clash 
-
-#### 使用说明
-- Netflix.yaml，请使用 behavior: "classical"。
-- Netflix_No_Resolve.yaml，请使用 behavior: "classical"。
-- Netflix_Classical.yaml，请使用 behavior: "classical"。
-- Netflix_IP.yaml，请使用 behavior: "ipcidr"。
-- Netflix_IP_No_IPv6.yaml，请使用 behavior: "ipcidr"。
-
-#### 配置建议
-- Netflix_Classical.yaml 单独使用。
-- Netflix.yaml、Netflix_IP.yaml 共同使用。
-- Netflix_No_Resolve.yaml、Netflix_IP.yaml 共同使用。
-
-#### 规则链接
-**master**
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix.list
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix.yaml
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical_No_Resolve.yaml
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_IP.txt
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_IP.yaml
-
-https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Netflix/Netflix_No_Resolve.yaml
-
-
-## 子规则/排除规则
-
-
-当前分流规则，未包含其他子规则。
+完整列表使用 `_Classical.yaml`。按类型拆分的文件分别使用 domain 或 ipcidr。
 
 ## 数据来源
 
-《Netflix》的数据来自以下链接，如与本项目的《Netflix》规则混合使用，可能会造成规则大量重复。
-
+- https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Netflix.yaml
+- https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/NetflixIP.yaml
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list
+- https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetflixIP.list
 - https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Netflix.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Netflix.list
 - https://raw.githubusercontent.com/QiuSimons/Netflix_IP/master/getflix.txt
-- https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetflixIP.list
-- https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Netflix.yaml
 - https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/QuantumultX/rules/Netflix.list
-- https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/NetflixIP.yaml
-
-
-感谢以上规则作者的辛勤付出（排名不分先后）。
-
-## 最后
-
-### 感谢
-
-[@fiiir](https://github.com/fiiir) [@Tartarus2014](https://github.com/Tartarus2014) [@zjcfynn](https://github.com/zjcfynn) [@chenyiping1995](https://github.com/chenyiping1995) [@vhdj](https://github.com/vhdj)
-
-提供规则数据源及改进建议。
-
-### 其他
-
-请不要对外宣传本项目。

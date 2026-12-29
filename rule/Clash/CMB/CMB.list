@@ -1,7 +1,7 @@
 # NAME: CMB
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 40
 # TOTAL: 40
 DOMAIN-SUFFIX,8008205555.cn
@@ -31,16 +31,16 @@ DOMAIN-SUFFIX,cmf.biz
 DOMAIN-SUFFIX,cmf.ltd
 DOMAIN-SUFFIX,cmfchina.com
 DOMAIN-SUFFIX,cmfunds.cn
+DOMAIN-SUFFIX,cnki.com.cn
 DOMAIN-SUFFIX,cnki.net
 DOMAIN-SUFFIX,cnkidoi.cn
 DOMAIN-SUFFIX,cnkidoi.com
 DOMAIN-SUFFIX,cnkidoi.net
 DOMAIN-SUFFIX,cnkidoi.org
+DOMAIN-SUFFIX,joying.com
 DOMAIN-SUFFIX,test-cignacmb.com
 DOMAIN-SUFFIX,wuxizazhi.cn
 DOMAIN-SUFFIX,wuxizazhi.com
 DOMAIN-SUFFIX,wuxizazhi.com.cn
 DOMAIN-SUFFIX,wuxizazhi.net
 DOMAIN-SUFFIX,wuxizazhi.net.cn
-DOMAIN-SUFFIX,cnki.com.cn
-DOMAIN-SUFFIX,joying.com

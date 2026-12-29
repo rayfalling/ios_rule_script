@@ -1,7 +1,7 @@
 # NAME: DanDanZan
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 9
 # TOTAL: 9
 payload:
@@ -9,8 +9,8 @@ payload:
   - DOMAIN-SUFFIX,baduziyuan.com
   - DOMAIN-SUFFIX,com-hs-hkdy.com
   - DOMAIN-SUFFIX,czybjz.com
+  - DOMAIN-SUFFIX,dandanzan.cc
   - DOMAIN-SUFFIX,dandanzan.com
   - DOMAIN-SUFFIX,fjhps.com
   - DOMAIN-SUFFIX,kuyunbo.club
-  - DOMAIN-SUFFIX,dandanzan.cc
   - DOMAIN-SUFFIX,nunuyy.cc

@@ -1,13 +1,16 @@
 # NAME: LeTV
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 16
 # TOTAL: 16
 DOMAIN-SUFFIX,le.com
+DOMAIN-SUFFIX,leautolink.com
 DOMAIN-SUFFIX,lecloud.com
+DOMAIN-SUFFIX,lecloudapi.com
 DOMAIN-SUFFIX,lelecdn.com
 DOMAIN-SUFFIX,lemall.com
+DOMAIN-SUFFIX,leso.cn
 DOMAIN-SUFFIX,letv.com
 DOMAIN-SUFFIX,letv8.com
 DOMAIN-SUFFIX,letvcdn.com
@@ -17,6 +20,3 @@ DOMAIN-SUFFIX,letvlive.com
 DOMAIN-SUFFIX,letvstore.com
 DOMAIN-SUFFIX,sanguowudi.com
 DOMAIN-SUFFIX,videougc.com
-DOMAIN-SUFFIX,leautolink.com
-DOMAIN-SUFFIX,lecloudapi.com
-DOMAIN-SUFFIX,leso.cn

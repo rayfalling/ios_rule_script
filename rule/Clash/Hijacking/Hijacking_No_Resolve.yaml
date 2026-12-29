@@ -1,16 +1,15 @@
 # NAME: Hijacking
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:02
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 185
+# DOMAIN-SUFFIX: 177
 # IP-CIDR: 42
-# TOTAL: 228
+# TOTAL: 220
 payload:
   - DOMAIN,geo2.adobe.com
   - DOMAIN-SUFFIX,17gouwuba.com
   - DOMAIN-SUFFIX,186078.com
-  - DOMAIN-SUFFIX,189key.com
   - DOMAIN-SUFFIX,189zj.cn
   - DOMAIN-SUFFIX,285680.com
   - DOMAIN-SUFFIX,3721zh.com
@@ -29,8 +28,6 @@ payload:
   - DOMAIN-SUFFIX,abbyychina.com
   - DOMAIN-SUFFIX,adsame.com
   - DOMAIN-SUFFIX,akuai.top
-  - DOMAIN-SUFFIX,alienskins.cn
-  - DOMAIN-SUFFIX,anydeskchina.cn
   - DOMAIN-SUFFIX,atplay.cn
   - DOMAIN-SUFFIX,baiwanchuangyi.com
   - DOMAIN-SUFFIX,bartender.cc
@@ -70,7 +67,6 @@ payload:
   - DOMAIN-SUFFIX,fkku194.com
   - DOMAIN-SUFFIX,flash.cn
   - DOMAIN-SUFFIX,flstudiochina.com
-  - DOMAIN-SUFFIX,folxchina.cn
   - DOMAIN-SUFFIX,formysql.com
   - DOMAIN-SUFFIX,freedrive.cn
   - DOMAIN-SUFFIX,gclick.cn
@@ -83,13 +79,11 @@ payload:
   - DOMAIN-SUFFIX,haoshengtoys.com
   - DOMAIN-SUFFIX,hbssjd.cn
   - DOMAIN-SUFFIX,huishenghuiying.com.cn
-  - DOMAIN-SUFFIX,hypeapp.cn
   - DOMAIN-SUFFIX,hypersnap.net
   - DOMAIN-SUFFIX,hyunke.com
   - DOMAIN-SUFFIX,ichaosheng.com
   - DOMAIN-SUFFIX,iconworkshop.cn
   - DOMAIN-SUFFIX,idmchina.net
-  - DOMAIN-SUFFIX,imazingchina.com
   - DOMAIN-SUFFIX,imindmap.cc
   - DOMAIN-SUFFIX,ishop789.com
   - DOMAIN-SUFFIX,jdkic.com
@@ -130,7 +124,6 @@ payload:
   - DOMAIN-SUFFIX,nicelabel.cc
   - DOMAIN-SUFFIX,ntfsformac.cc
   - DOMAIN-SUFFIX,ntfsformac.cn
-  - DOMAIN-SUFFIX,officesoftcn.com
   - DOMAIN-SUFFIX,overturechina.com
   - DOMAIN-SUFFIX,passwordrecovery.cn
   - DOMAIN-SUFFIX,pdfexpert.cc
@@ -160,7 +153,6 @@ payload:
   - DOMAIN-SUFFIX,tcxshop.com
   - DOMAIN-SUFFIX,tjqonline.cn
   - DOMAIN-SUFFIX,topitme.com
-  - DOMAIN-SUFFIX,tt114.net
   - DOMAIN-SUFFIX,tt3sm4.cn
   - DOMAIN-SUFFIX,tuia.cn
   - DOMAIN-SUFFIX,tuipenguin.com

@@ -1,16 +1,16 @@
 # NAME: Mojitianqi
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 10
 # TOTAL: 10
 DOMAIN-SUFFIX,airnut.com
 DOMAIN-SUFFIX,moji.com
+DOMAIN-SUFFIX,moji001.com
+DOMAIN-SUFFIX,moji002.com
 DOMAIN-SUFFIX,mojicb.com
+DOMAIN-SUFFIX,mojicdn.com
 DOMAIN-SUFFIX,mojichina.com
 DOMAIN-SUFFIX,mojitest.com
 DOMAIN-SUFFIX,moweather.com
 DOMAIN-SUFFIX,xiaomo.cn
-DOMAIN-SUFFIX,moji001.com
-DOMAIN-SUFFIX,moji002.com
-DOMAIN-SUFFIX,mojicdn.com

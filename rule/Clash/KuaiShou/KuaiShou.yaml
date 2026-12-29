@@ -1,7 +1,7 @@
 # NAME: KuaiShou
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 689
 # TOTAL: 689
 payload:
@@ -120,13 +120,16 @@ payload:
   - DOMAIN-SUFFIX,a1t2w1lzfr.com
   - DOMAIN-SUFFIX,aarkpbkc.com
   - DOMAIN-SUFFIX,aatcmdvi.com
+  - DOMAIN-SUFFIX,ac.fun
   - DOMAIN-SUFFIX,acfun.cn
   - DOMAIN-SUFFIX,acfun.com
+  - DOMAIN-SUFFIX,acfun.net
   - DOMAIN-SUFFIX,acfun.tv
   - DOMAIN-SUFFIX,acfunchina.cn
   - DOMAIN-SUFFIX,acfunchina.com
   - DOMAIN-SUFFIX,acfunchina.net
   - DOMAIN-SUFFIX,acguxhda.com
+  - DOMAIN-SUFFIX,adbkwai.com
   - DOMAIN-SUFFIX,adkwai.com
   - DOMAIN-SUFFIX,adukwai.com
   - DOMAIN-SUFFIX,aievsge.com
@@ -197,6 +200,7 @@ payload:
   - DOMAIN-SUFFIX,ec07yxgd11.com
   - DOMAIN-SUFFIX,eckgxbfa.com
   - DOMAIN-SUFFIX,eckwai.com
+  - DOMAIN-SUFFIX,ecukwai.com
   - DOMAIN-SUFFIX,eczuafam.com
   - DOMAIN-SUFFIX,egpctiz.com
   - DOMAIN-SUFFIX,egqkxzd.com
@@ -355,6 +359,7 @@ payload:
   - DOMAIN-SUFFIX,kwairpoewaum3s9z41.com
   - DOMAIN-SUFFIX,kwairr9aw56vso581r.com
   - DOMAIN-SUFFIX,kwaisczway7r4tz7m8.com
+  - DOMAIN-SUFFIX,kwaishop.com
   - DOMAIN-SUFFIX,kwaishou.cn
   - DOMAIN-SUFFIX,kwaishouapp.cn
   - DOMAIN-SUFFIX,kwaishouapp.com
@@ -364,6 +369,7 @@ payload:
   - DOMAIN-SUFFIX,kwaitv.cn
   - DOMAIN-SUFFIX,kwaitv.com
   - DOMAIN-SUFFIX,kwaiww7t3qi8x217.com
+  - DOMAIN-SUFFIX,kwaixiaodian.com
   - DOMAIN-SUFFIX,kwaiying.cn
   - DOMAIN-SUFFIX,kwaiying.com
   - DOMAIN-SUFFIX,kwaiymx64war5a7f.com
@@ -392,6 +398,7 @@ payload:
   - DOMAIN-SUFFIX,miawycxs.com
   - DOMAIN-SUFFIX,mitpgxvm.com
   - DOMAIN-SUFFIX,mki7rxcwmfe7c.com
+  - DOMAIN-SUFFIX,mojidoc.com
   - DOMAIN-SUFFIX,mok8uptsmk19.com
   - DOMAIN-SUFFIX,mrqoxfvs.com
   - DOMAIN-SUFFIX,ms7caryw5i48t.com
@@ -460,6 +467,7 @@ payload:
   - DOMAIN-SUFFIX,qeyopxb.com
   - DOMAIN-SUFFIX,qg3oed7882.com
   - DOMAIN-SUFFIX,qgswvza.com
+  - DOMAIN-SUFFIX,qingque.cn
   - DOMAIN-SUFFIX,qixayrvo.com
   - DOMAIN-SUFFIX,qpmwg68cre9pci.com
   - DOMAIN-SUFFIX,qq3xkm64kavh.com
@@ -579,6 +587,7 @@ payload:
   - DOMAIN-SUFFIX,vevsmize.com
   - DOMAIN-SUFFIX,vg89qeas3xagd.com
   - DOMAIN-SUFFIX,video-voip.com
+  - DOMAIN-SUFFIX,viviv.com
   - DOMAIN-SUFFIX,vk6oqcevmd1a.com
   - DOMAIN-SUFFIX,vkrtzzc.com
   - DOMAIN-SUFFIX,vosvmamt.com
@@ -599,6 +608,8 @@ payload:
   - DOMAIN-SUFFIX,wqszwhf.com
   - DOMAIN-SUFFIX,wqzsc36ou356m.com
   - DOMAIN-SUFFIX,wseqtza.com
+  - DOMAIN-SUFFIX,wskwai.com
+  - DOMAIN-SUFFIX,wsukwai.com
   - DOMAIN-SUFFIX,wtg7ew8cvzxbk.com
   - DOMAIN-SUFFIX,wvkygvmu.com
   - DOMAIN-SUFFIX,wvmrczc.com
@@ -683,14 +694,3 @@ payload:
   - DOMAIN-SUFFIX,zvryuq7xg31x5g.com
   - DOMAIN-SUFFIX,zwaztizp.com
   - DOMAIN-SUFFIX,zygvqivs.com
-  - DOMAIN-SUFFIX,ac.fun
-  - DOMAIN-SUFFIX,acfun.net
-  - DOMAIN-SUFFIX,adbkwai.com
-  - DOMAIN-SUFFIX,ecukwai.com
-  - DOMAIN-SUFFIX,kwaishop.com
-  - DOMAIN-SUFFIX,kwaixiaodian.com
-  - DOMAIN-SUFFIX,mojidoc.com
-  - DOMAIN-SUFFIX,qingque.cn
-  - DOMAIN-SUFFIX,viviv.com
-  - DOMAIN-SUFFIX,wskwai.com
-  - DOMAIN-SUFFIX,wsukwai.com

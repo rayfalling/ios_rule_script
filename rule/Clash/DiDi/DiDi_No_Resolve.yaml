@@ -1,7 +1,7 @@
 # NAME: DiDi
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 26
 # TOTAL: 26
 payload:
@@ -26,8 +26,8 @@ payload:
   - DOMAIN-SUFFIX,didiyun.com
   - DOMAIN-SUFFIX,didiyun.org
   - DOMAIN-SUFFIX,didiyunapi.com
+  - DOMAIN-SUFFIX,hongyibo.com.cn
   - DOMAIN-SUFFIX,juyanwenjuan.com
   - DOMAIN-SUFFIX,udache.com
   - DOMAIN-SUFFIX,xiaojuchefu.cn
   - DOMAIN-SUFFIX,xiaojukeji.com
-  - DOMAIN-SUFFIX,hongyibo.com.cn

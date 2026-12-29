@@ -1,7 +1,7 @@
 # NAME: ifanr
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 35
 # TOTAL: 35
 payload:
@@ -21,6 +21,7 @@ payload:
   - DOMAIN-SUFFIX,ifanrprod.com
   - DOMAIN-SUFFIX,ifanrprod.net
   - DOMAIN-SUFFIX,ifanrusercontent.com
+  - DOMAIN-SUFFIX,ifanrx.com
   - DOMAIN-SUFFIX,ifdesigninc.cn
   - DOMAIN-SUFFIX,ifdesignstudio.cn
   - DOMAIN-SUFFIX,jmp.gd
@@ -39,4 +40,3 @@ payload:
   - DOMAIN-SUFFIX,xiaoapp.io
   - DOMAIN-SUFFIX,xiaoma.io
   - DOMAIN-SUFFIX,zhixiaochengxu.com
-  - DOMAIN-SUFFIX,ifanrx.com

@@ -1,7 +1,7 @@
 # NAME: Beats
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 715
 # TOTAL: 715
 payload:
@@ -118,6 +118,7 @@ payload:
   - DOMAIN-SUFFIX,beatsbydre-store.com
   - DOMAIN-SUFFIX,beatsbydre-studio.com
   - DOMAIN-SUFFIX,beatsbydre-us.com
+  - DOMAIN-SUFFIX,beatsbydre.com.cn
   - DOMAIN-SUFFIX,beatsbydre.jp
   - DOMAIN-SUFFIX,beatsbydre2081.com
   - DOMAIN-SUFFIX,beatsbydre411.com
@@ -719,4 +720,3 @@ payload:
   - DOMAIN-SUFFIX,wholesaleonlinemart.com
   - DOMAIN-SUFFIX,worldcoinpay.com
   - DOMAIN-SUFFIX,yourmonsterbeats.com
-  - DOMAIN-SUFFIX,beatsbydre.com.cn

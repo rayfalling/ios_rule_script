@@ -1,12 +1,12 @@
 # NAME: Lan
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 116
-# IP-CIDR: 17
-# IP-CIDR6: 12
-# TOTAL: 154
+# IP-CIDR: 16
+# IP-CIDR6: 11
+# TOTAL: 152
 payload:
   - DOMAIN,asusrouter.com
   - DOMAIN,instant.arubanetworks.com
@@ -119,6 +119,7 @@ payload:
   - DOMAIN-SUFFIX,leike.cc
   - DOMAIN-SUFFIX,localhost.ptlogin2.qq.com
   - DOMAIN-SUFFIX,localhost.sec.qq.com
+  - DOMAIN-SUFFIX,miwifi.com
   - DOMAIN-SUFFIX,my.router
   - DOMAIN-SUFFIX,p.to
   - DOMAIN-SUFFIX,peiluyou.com
@@ -137,23 +138,17 @@ payload:
   - IP-CIDR,100.64.0.0/10,no-resolve
   - IP-CIDR,127.0.0.0/8,no-resolve
   - IP-CIDR,169.254.0.0/16,no-resolve
+  - IP-CIDR,17.0.0.0/8,no-resolve
   - IP-CIDR,172.16.0.0/12,no-resolve
   - IP-CIDR,192.0.0.0/24,no-resolve
   - IP-CIDR,192.0.2.0/24,no-resolve
   - IP-CIDR,192.168.0.0/16,no-resolve
+  - IP-CIDR,192.31.196.0/24,no-resolve
+  - IP-CIDR,192.52.193.0/24,no-resolve
   - IP-CIDR,192.88.99.0/24,no-resolve
   - IP-CIDR,198.18.0.0/15,no-resolve
   - IP-CIDR,198.51.100.0/24,no-resolve
   - IP-CIDR,203.0.113.0/24,no-resolve
-  - IP-CIDR,224.0.0.0/3,no-resolve
-  - IP-CIDR6,::/127,no-resolve
-  - IP-CIDR6,fc00::/7,no-resolve
-  - IP-CIDR6,fe80::/10,no-resolve
-  - IP-CIDR6,ff00::/8,no-resolve
-  - DOMAIN-SUFFIX,miwifi.com
-  - IP-CIDR,17.0.0.0/8,no-resolve
-  - IP-CIDR,192.31.196.0/24,no-resolve
-  - IP-CIDR,192.52.193.0/24,no-resolve
   - IP-CIDR6,100::/64,no-resolve
   - IP-CIDR6,2001::/23,no-resolve
   - IP-CIDR6,2001:db8::/32,no-resolve
@@ -162,3 +157,6 @@ payload:
   - IP-CIDR6,5f00::/16,no-resolve
   - IP-CIDR6,64:ff9b:1::/48,no-resolve
   - IP-CIDR6,64:ff9b::/96,no-resolve
+  - IP-CIDR6,::/127,no-resolve
+  - IP-CIDR6,fc00::/7,no-resolve
+  - IP-CIDR6,fe80::/10,no-resolve

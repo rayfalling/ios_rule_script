@@ -1,7 +1,7 @@
 # NAME: UC
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 39
 # TOTAL: 39
 DOMAIN-SUFFIX,appchaoshi.cn
@@ -35,6 +35,7 @@ DOMAIN-SUFFIX,ucfly.com
 DOMAIN-SUFFIX,ucweb.cn
 DOMAIN-SUFFIX,ucweb.com
 DOMAIN-SUFFIX,ucweb.com.cn
+DOMAIN-SUFFIX,uczzd.cn
 DOMAIN-SUFFIX,uflowx.com
 DOMAIN-SUFFIX,xiaomengquan.cn
 DOMAIN-SUFFIX,xmq123.cn
@@ -42,4 +43,3 @@ DOMAIN-SUFFIX,yun.cn
 DOMAIN-SUFFIX,zjbuc.cn
 DOMAIN-SUFFIX,zjbuc.com
 DOMAIN-SUFFIX,zjbuc.com.cn
-DOMAIN-SUFFIX,uczzd.cn

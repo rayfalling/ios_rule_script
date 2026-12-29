@@ -1,15 +1,14 @@
 # NAME: SystemOTA
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
-# DOMAIN: 65
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN: 53
 # DOMAIN-SUFFIX: 13
-# TOTAL: 78
+# TOTAL: 66
 payload:
   - DOMAIN,appldnld-cdn.apple.com.akadns.net
   - DOMAIN,appldnld-cdn.origin-apple.com.akadns.net
   - DOMAIN,appldnld.apple.com.mwcname.com
-  - DOMAIN,configuration.apple.com
   - DOMAIN,gdmf-cdn.apple.com.akadns.net
   - DOMAIN,gdmf-cdn.origin-apple.com.akadns.net
   - DOMAIN,gdmf-lb.apple.com.akadns.net
@@ -22,10 +21,6 @@ payload:
   - DOMAIN,gg.apple.com.akadns.net
   - DOMAIN,gg.apple.com.mwcname.com
   - DOMAIN,gg.g.aaplimg.com
-  - DOMAIN,gnf-mdn.apple.com
-  - DOMAIN,gnf-mr.apple.com
-  - DOMAIN,gs.apple.com
-  - DOMAIN,ig.apple.com
   - DOMAIN,iphonesubmissions-cdn.apple.com.akadns.net
   - DOMAIN,iphonesubmissions-cdn.origin-apple.com.akadns.net
   - DOMAIN,iphonesubmissions-lb.apple.com.akadns.net
@@ -41,8 +36,6 @@ payload:
   - DOMAIN,ocsp-cdn.origin-apple.com.akadns.net
   - DOMAIN,ocsp.apple.com.akadns.net
   - DOMAIN,ocsp.apple.com.mwcname.com
-  - DOMAIN,oscdn.apple.com
-  - DOMAIN,osrecovery.apple.com
   - DOMAIN,radarsubmissions-cdn.apple.com.akadns.net
   - DOMAIN,radarsubmissions-cdn.origin-apple.com.akadns.net
   - DOMAIN,radarsubmissions-lb.apple.com.akadns.net
@@ -50,11 +43,6 @@ payload:
   - DOMAIN,radarsubmissions.apple.com.akadns.net
   - DOMAIN,radarsubmissions.apple.com.mwcname.com
   - DOMAIN,radarsubmissions.g.aaplimg.com
-  - DOMAIN,skl.apple.com
-  - DOMAIN,swcdn.apple.com
-  - DOMAIN,swdist.apple.com
-  - DOMAIN,swdownload.apple.com
-  - DOMAIN,swpost.apple.com
   - DOMAIN,swscan-cdn.apple.com.akadns.net
   - DOMAIN,swscan-cdn.origin-apple.com.akadns.net
   - DOMAIN,swscan-lb.apple.com.akadns.net

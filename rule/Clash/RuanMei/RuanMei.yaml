@@ -1,9 +1,9 @@
 # NAME: RuanMei
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:37
-# DOMAIN-SUFFIX: 22
-# TOTAL: 22
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
 payload:
   - DOMAIN-SUFFIX,6655.com
   - DOMAIN-SUFFIX,cike.cn
@@ -13,7 +13,6 @@ payload:
   - DOMAIN-SUFFIX,henku.com
   - DOMAIN-SUFFIX,ithome.com
   - DOMAIN-SUFFIX,ithome.net
-  - DOMAIN-SUFFIX,jimeng.com
   - DOMAIN-SUFFIX,lapin365.com
   - DOMAIN-SUFFIX,loogoo.com
   - DOMAIN-SUFFIX,ruanmei.cn

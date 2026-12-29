@@ -1,18 +1,16 @@
 # NAME: Blued
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:42
-# DOMAIN-SUFFIX: 33
-# TOTAL: 33
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN-SUFFIX: 31
+# TOTAL: 31
 payload:
   - DOMAIN-SUFFIX,bf99.com
   - DOMAIN-SUFFIX,bldimg.com
   - DOMAIN-SUFFIX,bldlive.com
   - DOMAIN-SUFFIX,blue-city.com
-  - DOMAIN-SUFFIX,blued.cdn-gw-dv.net
   - DOMAIN-SUFFIX,blued.cn
   - DOMAIN-SUFFIX,blued.com
-  - DOMAIN-SUFFIX,blued.gw-dv.net
   - DOMAIN-SUFFIX,bluedgames.cn
   - DOMAIN-SUFFIX,bluedgames.com
   - DOMAIN-SUFFIX,bluedimg.cn

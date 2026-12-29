@@ -1,7 +1,13 @@
 # Groq
 
-自维护规则 `DOMAIN-SUFFIX,groq.com`，匹配主域名与所有子域名。
+共 1 条规则。
 
-[Clash / Mihomo 订阅](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Groq/Groq.yaml) · [维护源](../../../source/rule/AI/Groq.list)
+## 订阅
 
-behavior 请选择 `classical`。
+- [Groq.list](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Groq/Groq.list)
+- [Groq.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Groq/Groq.yaml)
+- [Groq_No_Resolve.yaml](https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/rule/Clash/Groq/Groq_No_Resolve.yaml)
+
+## 数据来源
+
+- https://raw.githubusercontent.com/rayfalling/ios_rule_script/master/source/rule/AI/Groq.list

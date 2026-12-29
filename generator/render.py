@@ -1,7 +1,6 @@
 """Render providers using the archived filename conventions, including split providers."""
 from collections import Counter
 from pathlib import Path
-import re
 
 ROOT = Path('rule/Clash')
 AD = Path('rule/AdGuard')
@@ -36,14 +35,14 @@ def project(rules, variant, outputs):
         if '_No_IPv6' in variant and (line.startswith('IP-CIDR6,') or (ip and line.startswith('IP-ASN,'))):
             continue
         if domain or ip:
-            if not line.startswith(DOM if domain else IP):
+            if not line.startswith(DOM if domain else IP[:2]):
                 continue
             val = line.split(',')[1]
             if line.startswith('DOMAIN-SUFFIX,'):
                 val = ('.' if variant == '_Domain.txt' else '+.') + val
             yield "  - '" + val + "'" if yaml else val
         else:
-            if split and (('_IP.yaml' in outputs and line.startswith(IP)) or
+            if split and (('_IP.yaml' in outputs and line.startswith(IP[:2])) or
                           ('_Domain.yaml' in outputs and line.startswith(DOM))):
                 continue
             if resolve:
@@ -52,22 +51,13 @@ def project(rules, variant, outputs):
 
 
 def adrows(rules):
-    return ['||' + x.split(',')[1] + '^' for x in rules if x.startswith(DOM)]
-
-
-def frozen(key, variant):
-    # Only present in the July 2022 output layout. Its payload is unrelated to today's list.
-    return key == 'ProxyLite' and variant == '_Domain.txt'
+    return sorted({'||' + x.split(',')[1] + '^' for x in rules if x.startswith(DOM)})
 
 
 def verify(key, spec, rules):
     if not rules:
         raise ValueError(f'{key}: empty list')
     for variant in spec['outputs']:
-        if frozen(key, variant):
-            if len(rows(read(path(key, variant)))) != 24559:
-                raise ValueError('frozen file changed')
-            continue
         if variant == '.list':
             continue
         actual = rows(read(path(key, variant)))
@@ -80,38 +70,30 @@ def verify(key, spec, rules):
             raise ValueError(f'{key}{variant} expected {len(expected)}, got {len(actual)}, '
                              f'diff {list(set(expected) ^ set(actual))[:2]}')
     ad = AD / key / (key + '.txt')
-    if ad.exists():
+    if key in AD_KEYS:
         actual = [x for x in read(ad).splitlines() if x and not x.startswith('!')]
         if sorted(actual) != sorted(adrows(rules)):
             raise ValueError(f'AdGuard {key}')
 
 
-def update_doc(folder, counts, stamp):
-    f = folder / 'README.md'
-    doc = read(f)
-    doc = re.sub('最后更新时间：[^\\n]*', '最后更新时间：' + stamp, doc)
-    table = ''.join(f'| {k} | {v}  | \n' for k, v in counts.items())
-    doc = re.sub(r'(?m)(?:^\| [A-Z6-]+ \| \d+\s*?\| *\n)+', lambda _: table, doc, count=1)
-    write(f, doc)
+AD_KEYS = {'Advertising', 'AdvertisingLite', 'AdvertisingTest', 'BlockHttpDNS', 'Privacy'}
 
 
 def render(key, spec, rules, stamp):
-    name = read(path(key)).splitlines()[0].split(': ', 1)[-1]
+    name = spec.get('name', Path(key).name)
+    (ROOT / key).mkdir(exist_ok=True, parents=True)
     count = dict(sorted(Counter(x.partition(',')[0] for x in rules).items()))
     count['TOTAL'] = len(rules)
     header = f'# NAME: {name}\n# AUTHOR: rayfalling (based on blackmatrix7)\n# REPO: {REPO}\n# UPDATED: {stamp}\n'
     header += ''.join(f'# {k}: {v}\n' for k, v in count.items())
     for v in spec['outputs']:
-        if frozen(key, v):
-            continue
         payload = '\n'.join(project(rules, v, spec['outputs']))
         if not payload:
             raise ValueError(f'Empty provider {key}{v}')
         write(path(key, v), header + ('payload:\n' if v.endswith('.yaml') else '') + payload + '\n')
-    update_doc(ROOT / key, count, stamp)
     out = AD / key / (key + '.txt')
-    if out.exists():
+    if key in AD_KEYS:
+        out.parent.mkdir(exist_ok=True, parents=True)
         data = adrows(rules)
         head = f'! Title: {key}\n! Author: rayfalling (based on blackmatrix7)\n! Homepage: {REPO}\n'
         write(out, head + f'! Updated: {stamp}\n! Total: {len(data)}\n\n\n' + '\n'.join(data) + '\n')
-        update_doc(out.parent, {'DOMAIN-SUFFIX': len(data), 'TOTAL': len(data)}, stamp)

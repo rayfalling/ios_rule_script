@@ -23,10 +23,17 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Check baseline and rewrite assets
+      - name: Check providers and rewrite assets
         run: |
           python3 -m unittest discover -s tests -v
           python3 -m generator.build --check
+      - name: Restore last verified source data and save on job success
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: .source-cache/v1
+          key: rule-inputs-v1-master-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            rule-inputs-v1-master-
       - name: Fetch, reconcile and verify
         run: |
           python3 -m generator.build --apply --report "$GITHUB_STEP_SUMMARY"
@@ -35,7 +42,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- rule/Clash rule/AdGuard config/managed.json
+          git add -- rule/Clash rule/AdGuard
           if git diff --cached --quiet; then
             echo "No rule changes."
             exit 0

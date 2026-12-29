@@ -1,0 +1,4 @@
+# Maintained locally. Initial rules from 082de7e7, rule/Clash/Anthropic/Anthropic.list
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai

@@ -1,16 +1,16 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
-# DOMAIN: 282
-# DOMAIN-KEYWORD: 11
-# DOMAIN-SUFFIX: 113454
-# IP-ASN: 1
-# IP-CIDR: 8278
-# IP-CIDR6: 4313
-# PROCESS-NAME: 14
-# TOTAL: 126353
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN: 48
+# DOMAIN-KEYWORD: 10
+# DOMAIN-SUFFIX: 108786
+# IP-CIDR: 7190
+# IP-CIDR6: 3969
+# PROCESS-NAME: 7
+# TOTAL: 120010
 payload:
+  - DOMAIN-KEYWORD,-cn
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn
   - DOMAIN-KEYWORD,alipay
@@ -19,20 +19,11 @@ payload:
   - DOMAIN-KEYWORD,beplay
   - DOMAIN-KEYWORD,officecdn
   - DOMAIN-KEYWORD,taobao
-  - DOMAIN-KEYWORD,hnagroup
-  - DOMAIN-KEYWORD,stripe
   - DOMAIN-KEYWORD,weibo
-  - PROCESS-NAME,com.taobao.taobao
-  - PROCESS-NAME,com.bilibili.app.blue
-  - PROCESS-NAME,com.bilibili.app.in
-  - PROCESS-NAME,com.bilibili.comic
-  - PROCESS-NAME,com.bilibili.comic.intl
-  - PROCESS-NAME,tv.danmaku.bili
-  - PROCESS-NAME,tv.danmaku.bilibilihd
-  - PROCESS-NAME,com.zhiliaoapp.musically
-  - PROCESS-NAME,com.jjwxc.reader
-  - PROCESS-NAME,com.xiaomi.mibrain.speech
-  - PROCESS-NAME,小米云服务.exe
   - PROCESS-NAME,Thunder
   - PROCESS-NAME,Thunder.exe
+  - PROCESS-NAME,com.jjwxc.reader
   - PROCESS-NAME,com.qiyi.video
+  - PROCESS-NAME,com.taobao.taobao
+  - PROCESS-NAME,com.xiaomi.mibrain.speech
+  - PROCESS-NAME,小米云服务.exe

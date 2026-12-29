@@ -1,13 +1,12 @@
 # NAME: Himalaya
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:30
-# DOMAIN-SUFFIX: 17
-# TOTAL: 17
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
 payload:
   - DOMAIN-SUFFIX,9nali.com
   - DOMAIN-SUFFIX,conchdate.com
-  - DOMAIN-SUFFIX,himalaya.com
   - DOMAIN-SUFFIX,himalaya.cool
   - DOMAIN-SUFFIX,qingxuetang.com
   - DOMAIN-SUFFIX,soundconch.com

@@ -1,7 +1,7 @@
 # NAME: CAS
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 44
 # TOTAL: 44
 DOMAIN-SUFFIX,acas.ac.cn
@@ -28,6 +28,7 @@ DOMAIN-SUFFIX,iauthor.ac.cn
 DOMAIN-SUFFIX,iauthor.cn
 DOMAIN-SUFFIX,infotech.ac.cn
 DOMAIN-SUFFIX,ipres2020.cn
+DOMAIN-SUFFIX,iscas.ac.cn
 DOMAIN-SUFFIX,jdis.org
 DOMAIN-SUFFIX,las.ac.cn
 DOMAIN-SUFFIX,lis.ac.cn
@@ -47,4 +48,3 @@ DOMAIN-SUFFIX,sciencechina.org.cn
 DOMAIN-SUFFIX,sciencefocus.ac.cn
 DOMAIN-SUFFIX,stmjsociety.com
 DOMAIN-SUFFIX,stpaper.cn
-DOMAIN-SUFFIX,iscas.ac.cn

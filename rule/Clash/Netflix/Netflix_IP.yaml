@@ -1,14 +1,14 @@
 # NAME: Netflix
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 30
+# DOMAIN-SUFFIX: 19
 # IP-CIDR: 1116
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
-# TOTAL: 1158
+# TOTAL: 1147
 payload:
   - '103.87.204.0/22'
   - '107.23.255.0/26'
@@ -1033,6 +1033,7 @@ payload:
   - '52.61.40.104/29'
   - '52.66.194.128/26'
   - '52.7.0.0/16'
+  - '52.71.0.0/16'
   - '52.72.0.0/16'
   - '52.76.127.0/24'
   - '52.78.247.128/26'
@@ -1129,4 +1130,3 @@ payload:
   - '2620:10c:7000::/44'
   - '2a00:86c0::/32'
   - '2a03:5640::/32'
-  - '52.71.0.0/16'

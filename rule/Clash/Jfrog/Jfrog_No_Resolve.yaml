@@ -1,12 +1,12 @@
 # NAME: Jfrog
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 3
 # TOTAL: 4
 payload:
+  - DOMAIN,d29vzk4ow07wi7.cloudfront.net
   - DOMAIN-SUFFIX,bintray.com
   - DOMAIN-SUFFIX,jfrog.com
   - DOMAIN-SUFFIX,jfrog.org
-  - DOMAIN,d29vzk4ow07wi7.cloudfront.net

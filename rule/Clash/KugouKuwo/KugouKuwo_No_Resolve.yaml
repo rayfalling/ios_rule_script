@@ -1,12 +1,13 @@
 # NAME: KugouKuwo
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 28
 # IP-CIDR: 90
 # TOTAL: 118
 payload:
   - DOMAIN-SUFFIX,2496.cn
+  - DOMAIN-SUFFIX,fanxingliveshow.com
   - DOMAIN-SUFFIX,gouwo.com
   - DOMAIN-SUFFIX,kgimg.com
   - DOMAIN-SUFFIX,kglink.cn
@@ -18,7 +19,15 @@ payload:
   - DOMAIN-SUFFIX,kugoo.com
   - DOMAIN-SUFFIX,kugou.com
   - DOMAIN-SUFFIX,kugou.net
+  - DOMAIN-SUFFIX,kugouaudio.com
   - DOMAIN-SUFFIX,kugouipv6.com
+  - DOMAIN-SUFFIX,kugoukid.com
+  - DOMAIN-SUFFIX,kugouliveshow.com
+  - DOMAIN-SUFFIX,kugouringtone.com
+  - DOMAIN-SUFFIX,kugousenior.com
+  - DOMAIN-SUFFIX,kugoustore.com
+  - DOMAIN-SUFFIX,kugouvoice.com
+  - DOMAIN-SUFFIX,kugouyouth.com
   - DOMAIN-SUFFIX,kumi.com
   - DOMAIN-SUFFIX,kuwo.cn
   - DOMAIN-SUFFIX,shuoba.com
@@ -115,12 +124,3 @@ payload:
   - IP-CIDR,61.48.115.0/24,no-resolve
   - IP-CIDR,61.54.121.0/24,no-resolve
   - IP-CIDR,61.54.7.0/24,no-resolve
-  - DOMAIN-SUFFIX,fanxingliveshow.com
-  - DOMAIN-SUFFIX,kugouaudio.com
-  - DOMAIN-SUFFIX,kugoukid.com
-  - DOMAIN-SUFFIX,kugouliveshow.com
-  - DOMAIN-SUFFIX,kugouringtone.com
-  - DOMAIN-SUFFIX,kugousenior.com
-  - DOMAIN-SUFFIX,kugoustore.com
-  - DOMAIN-SUFFIX,kugouvoice.com
-  - DOMAIN-SUFFIX,kugouyouth.com

@@ -1,11 +1,13 @@
 # NAME: Vivo
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 17
 # TOTAL: 17
 DOMAIN-SUFFIX,bbk.com
 DOMAIN-SUFFIX,bbktel.com.cn
+DOMAIN-SUFFIX,blueos.com.cn
+DOMAIN-SUFFIX,budingscan.com
 DOMAIN-SUFFIX,funtouchos.com
 DOMAIN-SUFFIX,gdbbk.com
 DOMAIN-SUFFIX,iqoo.com
@@ -18,6 +20,4 @@ DOMAIN-SUFFIX,vivosjpt.com
 DOMAIN-SUFFIX,vivotc.com
 DOMAIN-SUFFIX,vmic.xyz
 DOMAIN-SUFFIX,vsearch.club
-DOMAIN-SUFFIX,blueos.com.cn
-DOMAIN-SUFFIX,budingscan.com
 DOMAIN-SUFFIX,vvstc.com

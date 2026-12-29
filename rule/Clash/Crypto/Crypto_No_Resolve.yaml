@@ -1,14 +1,18 @@
 # NAME: Crypto
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 197
+# DOMAIN-SUFFIX: 196
 # PROCESS-NAME: 3
-# TOTAL: 205
+# TOTAL: 204
 payload:
   - DOMAIN,token-api.metaswap.codefi.network
+  - DOMAIN-KEYWORD,binance
+  - DOMAIN-KEYWORD,huobi
+  - DOMAIN-KEYWORD,metamask
+  - DOMAIN-KEYWORD,okx
   - DOMAIN-SUFFIX,1inch.io
   - DOMAIN-SUFFIX,1ml.com
   - DOMAIN-SUFFIX,aave.com
@@ -122,7 +126,6 @@ payload:
   - DOMAIN-SUFFIX,f2pool.com
   - DOMAIN-SUFFIX,filecoin.io
   - DOMAIN-SUFFIX,flashbots.net
-  - DOMAIN-SUFFIX,fragment.com
   - DOMAIN-SUFFIX,ftx.com
   - DOMAIN-SUFFIX,gate.ac
   - DOMAIN-SUFFIX,gate.io
@@ -134,6 +137,7 @@ payload:
   - DOMAIN-SUFFIX,hecochain.com
   - DOMAIN-SUFFIX,hecoview.com
   - DOMAIN-SUFFIX,icodrops.com
+  - DOMAIN-SUFFIX,infura.io
   - DOMAIN-SUFFIX,intotheblock.com
   - DOMAIN-SUFFIX,ipfs.io
   - DOMAIN-SUFFIX,jaxx.io
@@ -205,11 +209,6 @@ payload:
   - DOMAIN-SUFFIX,zb.live
   - DOMAIN-SUFFIX,zkscan.io
   - DOMAIN-SUFFIX,zksync.io
-  - DOMAIN-KEYWORD,binance
-  - DOMAIN-KEYWORD,huobi
-  - DOMAIN-KEYWORD,metamask
-  - DOMAIN-KEYWORD,okx
   - PROCESS-NAME,Binance.exe
   - PROCESS-NAME,Huobi.exe
   - PROCESS-NAME,OKX.exe
-  - DOMAIN-SUFFIX,infura.io

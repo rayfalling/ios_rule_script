@@ -1,23 +1,25 @@
 # NAME: GlobalMedia
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
-# DOMAIN: 40
-# DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 1279
-# IP-CIDR: 920
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN: 34
+# DOMAIN-KEYWORD: 29
+# DOMAIN-SUFFIX: 1041
+# IP-CIDR: 918
 # IP-CIDR6: 6
 # PROCESS-NAME: 3
-# TOTAL: 2274
+# TOTAL: 2031
 payload:
+  - DOMAIN-KEYWORD,-spotify-
+  - DOMAIN-KEYWORD,-spotify-com
+  - DOMAIN-KEYWORD,-tiktokcdn-com
   - DOMAIN-KEYWORD,abematv.akamaized.net
-  - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
   - DOMAIN-KEYWORD,avoddashs
   - DOMAIN-KEYWORD,bbcfmt
-  - DOMAIN-KEYWORD,claude
   - DOMAIN-KEYWORD,discovery.uplynk.com
   - DOMAIN-KEYWORD,dualstack.apiproxy-
+  - DOMAIN-KEYWORD,dualstack.apiproxy-device-prod-nlb-
   - DOMAIN-KEYWORD,dualstack.ichnaea-web-
   - DOMAIN-KEYWORD,hamivideo.cdn.hinet.net
   - DOMAIN-KEYWORD,hbogoasia
@@ -30,6 +32,7 @@ payload:
   - DOMAIN-KEYWORD,olevod
   - DOMAIN-KEYWORD,rthklive
   - DOMAIN-KEYWORD,spotify
+  - DOMAIN-KEYWORD,spotify.com
   - DOMAIN-KEYWORD,tiktokcdn
   - DOMAIN-KEYWORD,ttvnw
   - DOMAIN-KEYWORD,tvbanywhere
@@ -418,8 +421,7 @@ payload:
   - IP-CIDR,203.198.80.0/21
   - IP-CIDR,203.211.4.169/32
   - IP-CIDR,203.211.4.193/32
-  - IP-CIDR,203.74.95.131/32
-  - IP-CIDR,203.74.95.139/32
+  - IP-CIDR,203.74.95.128/28
   - IP-CIDR,203.74.95.153/32
   - IP-CIDR,203.75.84.0/24
   - IP-CIDR,203.80.97.203/32
@@ -608,6 +610,7 @@ payload:
   - IP-CIDR,52.5.0.0/16
   - IP-CIDR,52.54.0.0/16
   - IP-CIDR,52.7.0.0/16
+  - IP-CIDR,52.71.0.0/16
   - IP-CIDR,52.72.0.0/16
   - IP-CIDR,52.88.0.0/15
   - IP-CIDR,54.0.0.0/16
@@ -963,5 +966,3 @@ payload:
   - PROCESS-NAME,com.viu.pad
   - PROCESS-NAME,com.viu.phone
   - PROCESS-NAME,com.vuclip.viu
-  - IP-CIDR,203.74.95.128/28
-  - IP-CIDR,52.71.0.0/16

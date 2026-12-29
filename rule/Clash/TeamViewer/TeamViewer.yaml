@@ -1,7 +1,7 @@
 # NAME: TeamViewer
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 1
 # IP-CIDR: 4
 # IP-CIDR6: 4
@@ -10,9 +10,9 @@ payload:
   - DOMAIN-SUFFIX,teamviewer.com
   - IP-CIDR,139.220.243.27/32
   - IP-CIDR,172.16.102.56/32
+  - IP-CIDR,185.188.32.0/28
   - IP-CIDR,221.226.128.146/32
   - IP-CIDR6,2a0b:b580::/48
   - IP-CIDR6,2a0b:b581::/48
   - IP-CIDR6,2a0b:b582::/48
   - IP-CIDR6,2a0b:b583::/48
-  - IP-CIDR,185.188.32.0/28

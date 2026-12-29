@@ -1,13 +1,14 @@
 # NAME: TigerFintech
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 20
 # TOTAL: 20
 DOMAIN-SUFFIX,ftfast.com
 DOMAIN-SUFFIX,iotaskyt.com
 DOMAIN-SUFFIX,iotaskyty.com
 DOMAIN-SUFFIX,itiger.com
+DOMAIN-SUFFIX,itigergrowth.com
 DOMAIN-SUFFIX,itigergrowtha.com
 DOMAIN-SUFFIX,itigerup.com
 DOMAIN-SUFFIX,laohu8.com
@@ -23,4 +24,3 @@ DOMAIN-SUFFIX,tigr.link
 DOMAIN-SUFFIX,xiaohu8.com
 DOMAIN-SUFFIX,zhijianfengyi.cn
 DOMAIN-SUFFIX,zhijianfengyi.com
-DOMAIN-SUFFIX,itigergrowth.com

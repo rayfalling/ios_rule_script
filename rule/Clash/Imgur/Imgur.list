@@ -1,9 +1,9 @@
 # NAME: Imgur
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 3
 # TOTAL: 3
 DOMAIN-SUFFIX,imgur.com
-DOMAIN-SUFFIX,imgurinc.com
 DOMAIN-SUFFIX,imgur.io
+DOMAIN-SUFFIX,imgurinc.com

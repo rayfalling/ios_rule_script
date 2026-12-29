@@ -1,21 +1,18 @@
 # NAME: Download
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-KEYWORD: 5
 # DOMAIN-SUFFIX: 1
-# PROCESS-NAME: 28
-# TOTAL: 34
+# PROCESS-NAME: 24
+# TOTAL: 30
 payload:
-  - DOMAIN-SUFFIX,qbittorrent.org
+  - DOMAIN-KEYWORD,Thunder
+  - DOMAIN-KEYWORD,XLLiveUD
   - DOMAIN-KEYWORD,aria2
-  - DOMAIN-KEYWORD,thunder
-  - DOMAIN-KEYWORD,xlliveud
   - DOMAIN-KEYWORD,xunlei
   - DOMAIN-KEYWORD,yunpan
-  - PROCESS-NAME,BitComet
-  - PROCESS-NAME,BitComet.exe
-  - PROCESS-NAME,BitComet_x64.exe
+  - DOMAIN-SUFFIX,qbittorrent.org
   - PROCESS-NAME,DownloadService
   - PROCESS-NAME,DownloadService.exe
   - PROCESS-NAME,Folx
@@ -27,9 +24,9 @@ payload:
   - PROCESS-NAME,Transmission
   - PROCESS-NAME,Transmission.exe
   - PROCESS-NAME,WebTorrent
+  - PROCESS-NAME,WebTorrent Helper
+  - PROCESS-NAME,WebTorrent Helper.exe
   - PROCESS-NAME,WebTorrent.exe
-  - PROCESS-NAME,WebTorrentHelper
-  - PROCESS-NAME,WebTorrentHelper.exe
   - PROCESS-NAME,Weiyun
   - PROCESS-NAME,Weiyun.exe
   - PROCESS-NAME,aria2c
@@ -37,7 +34,6 @@ payload:
   - PROCESS-NAME,baidunetdisk.exe
   - PROCESS-NAME,fdm
   - PROCESS-NAME,fdm.exe
-  - PROCESS-NAME,qbittorrent
   - PROCESS-NAME,qbittorrent.exe
   - PROCESS-NAME,uTorrent
   - PROCESS-NAME,uTorrent.exe

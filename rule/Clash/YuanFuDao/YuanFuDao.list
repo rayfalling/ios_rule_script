@@ -1,7 +1,7 @@
 # NAME: YuanFuDao
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 92
 # TOTAL: 92
 DOMAIN-SUFFIX,52ml.net
@@ -28,7 +28,13 @@ DOMAIN-SUFFIX,bmm-mp.com
 DOMAIN-SUFFIX,bmm-wx.com
 DOMAIN-SUFFIX,checkmath.net
 DOMAIN-SUFFIX,fbcontent.cn
+DOMAIN-SUFFIX,fbstatic.cn
 DOMAIN-SUFFIX,fdzzjs.com
+DOMAIN-SUFFIX,fenbi.com
+DOMAIN-SUFFIX,fenbike.cn
+DOMAIN-SUFFIX,fenbike.com
+DOMAIN-SUFFIX,fenbilantian.cn
+DOMAIN-SUFFIX,fenbilantian.com
 DOMAIN-SUFFIX,haitunzixi.com
 DOMAIN-SUFFIX,nanguakexue.biz
 DOMAIN-SUFFIX,nanguakexue.com
@@ -90,9 +96,3 @@ DOMAIN-SUFFIX,zm-introduce.com
 DOMAIN-SUFFIX,zm-invite.com
 DOMAIN-SUFFIX,zm-mp.com
 DOMAIN-SUFFIX,zm-wx.com
-DOMAIN-SUFFIX,fbstatic.cn
-DOMAIN-SUFFIX,fenbi.com
-DOMAIN-SUFFIX,fenbike.cn
-DOMAIN-SUFFIX,fenbike.com
-DOMAIN-SUFFIX,fenbilantian.cn
-DOMAIN-SUFFIX,fenbilantian.com

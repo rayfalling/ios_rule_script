@@ -1,11 +1,22 @@
 # NAME: MeiTuan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:36
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# AUTHOR: rayfalling (based on blackmatrix7)
+# REPO: https://github.com/rayfalling/ios_rule_script
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
 payload:
+  - DOMAIN-SUFFIX,100.me
+  - DOMAIN-SUFFIX,51ping.com
+  - DOMAIN-SUFFIX,baobaoaichi.cn
+  - DOMAIN-SUFFIX,ddcorp.net
+  - DOMAIN-SUFFIX,ddfresh.net
+  - DOMAIN-SUFFIX,ddimg.mobi
+  - DOMAIN-SUFFIX,ddmaicai.net
+  - DOMAIN-SUFFIX,ddmc.mobi
+  - DOMAIN-SUFFIX,dduser.mobi
+  - DOMAIN-SUFFIX,ddxq.mobi
   - DOMAIN-SUFFIX,dianping.com
+  - DOMAIN-SUFFIX,imaicai.mobi
   - DOMAIN-SUFFIX,maoyan.com
   - DOMAIN-SUFFIX,meituan.com
   - DOMAIN-SUFFIX,meituan.net

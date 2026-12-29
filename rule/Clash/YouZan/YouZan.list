@@ -1,13 +1,13 @@
 # NAME: YouZan
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 7
 # TOTAL: 7
-DOMAIN-SUFFIX,youzan.com
-DOMAIN-SUFFIX,youzanyun.com
-DOMAIN-SUFFIX,yzcdn.cn
 DOMAIN-SUFFIX,daogou.ai
 DOMAIN-SUFFIX,koudaitong.com
 DOMAIN-SUFFIX,quntuantuan.cn
 DOMAIN-SUFFIX,xinlingshou.com
+DOMAIN-SUFFIX,youzan.com
+DOMAIN-SUFFIX,youzanyun.com
+DOMAIN-SUFFIX,yzcdn.cn

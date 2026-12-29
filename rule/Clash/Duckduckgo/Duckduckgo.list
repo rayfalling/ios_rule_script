@@ -1,7 +1,7 @@
 # NAME: Duckduckgo
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 44
 # TOTAL: 44
 DOMAIN-SUFFIX,cispaletter.com
@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,ddh.gg
 DOMAIN-SUFFIX,dgg.gg
 DOMAIN-SUFFIX,dontbubble.us
 DOMAIN-SUFFIX,donttrack.us
+DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,duck.co
 DOMAIN-SUFFIX,duck.com
 DOMAIN-SUFFIX,duckduckco.com
@@ -47,4 +48,3 @@ DOMAIN-SUFFIX,justduckit.com
 DOMAIN-SUFFIX,privacysimplified.com
 DOMAIN-SUFFIX,privatebrowsingmyths.com
 DOMAIN-SUFFIX,spreadprivacy.com
-DOMAIN-SUFFIX,duck.ai

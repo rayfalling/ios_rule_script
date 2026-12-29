@@ -8,7 +8,7 @@ import io
 import subprocess
 import zipfile
 
-LOCAL = 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/'
+LOCAL = 'source/rule/'
 RAW = 'https://raw.githubusercontent.com/'
 LIMIT = 24 << 20
 
@@ -43,13 +43,9 @@ def fetch(urls, cache):
 
     for url in sorted(urls):
         if url.startswith(LOCAL):
-            path = Path(url[len(LOCAL):])
-            if path.is_file() and path.as_posix().startswith('source/rule/'):
-                save(url, path.read_bytes())
-            else:
-                errors[url] = 'missing local source'
-        elif cache_path(cache, url).exists():
-            continue
+            if '..' in Path(url).parts or not Path(url).is_file():
+                raise ValueError('missing or unsafe local source')
+            save(url, Path(url).read_bytes())
         elif url.startswith(RAW):
             org, repo, branch, path = url[len(RAW):].split('/', 3)
             groups[f'{org}/{repo}/zip/refs/heads/{branch}'][unquote(path)] = url

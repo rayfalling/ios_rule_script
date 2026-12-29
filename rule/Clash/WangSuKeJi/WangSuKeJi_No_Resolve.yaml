@@ -1,7 +1,7 @@
 # NAME: WangSuKeJi
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 193
 # TOTAL: 193
 payload:
@@ -29,6 +29,7 @@ payload:
   - DOMAIN-SUFFIX,cdnexus.com
   - DOMAIN-SUFFIX,cdngtm.cn
   - DOMAIN-SUFFIX,cdngtm.com
+  - DOMAIN-SUFFIX,cdnmg.com
   - DOMAIN-SUFFIX,chinanetcenter.com
   - DOMAIN-SUFFIX,cloudcdnvip.com
   - DOMAIN-SUFFIX,cnccdn.com
@@ -52,6 +53,7 @@ payload:
   - DOMAIN-SUFFIX,lxdas.com
   - DOMAIN-SUFFIX,lxdfs.com
   - DOMAIN-SUFFIX,lxdms.com
+  - DOMAIN-SUFFIX,lxdns.cn
   - DOMAIN-SUFFIX,lxdns.com
   - DOMAIN-SUFFIX,lxdns.info
   - DOMAIN-SUFFIX,lxdns.net
@@ -69,6 +71,7 @@ payload:
   - DOMAIN-SUFFIX,mwcloudcdn.com
   - DOMAIN-SUFFIX,mwcname.com
   - DOMAIN-SUFFIX,mywirebox.com
+  - DOMAIN-SUFFIX,npsv6.com
   - DOMAIN-SUFFIX,ogccdn.com
   - DOMAIN-SUFFIX,ourcdns.com
   - DOMAIN-SUFFIX,ourcloudsec.com
@@ -169,6 +172,7 @@ payload:
   - DOMAIN-SUFFIX,wsdvs.com
   - DOMAIN-SUFFIX,wsdvs.net
   - DOMAIN-SUFFIX,wsfdn.com
+  - DOMAIN-SUFFIX,wsglb.com
   - DOMAIN-SUFFIX,wsglb.net
   - DOMAIN-SUFFIX,wsglb0.com
   - DOMAIN-SUFFIX,wsgtm1.com
@@ -194,7 +198,3 @@ payload:
   - DOMAIN-SUFFIX,wswebpic.org
   - DOMAIN-SUFFIX,wtxcdn.com
   - DOMAIN-SUFFIX,xs3cnc.com
-  - DOMAIN-SUFFIX,cdnmg.com
-  - DOMAIN-SUFFIX,lxdns.cn
-  - DOMAIN-SUFFIX,npsv6.com
-  - DOMAIN-SUFFIX,wsglb.com

@@ -1,10 +1,10 @@
 # NAME: Dandanplay
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 4
 # TOTAL: 4
 DOMAIN-SUFFIX,acplay.net
 DOMAIN-SUFFIX,dandanplay.com
-DOMAIN-SUFFIX,dandanplayer.com
 DOMAIN-SUFFIX,dandanplay.net
+DOMAIN-SUFFIX,dandanplayer.com

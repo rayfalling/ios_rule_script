@@ -1,14 +1,15 @@
 # NAME: China
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
-# DOMAIN: 17
-# DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3746
+# UPDATED: 2026-12-30 03:12:57
+# DOMAIN: 13
+# DOMAIN-KEYWORD: 10
+# DOMAIN-SUFFIX: 3698
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 3793
+# TOTAL: 3742
 payload:
+  - DOMAIN-KEYWORD,-cn
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn
   - DOMAIN-KEYWORD,alipay

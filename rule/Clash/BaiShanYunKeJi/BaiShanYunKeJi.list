@@ -1,7 +1,7 @@
 # NAME: BaiShanYunKeJi
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 02:08:57
+# UPDATED: 2026-12-30 03:12:57
 # DOMAIN-SUFFIX: 60
 # TOTAL: 60
 DOMAIN-SUFFIX,5gcdnx.com
@@ -55,6 +55,7 @@ DOMAIN-SUFFIX,edgefn.net
 DOMAIN-SUFFIX,fnedge.net
 DOMAIN-SUFFIX,ldgslb.com
 DOMAIN-SUFFIX,qingcdn.com
+DOMAIN-SUFFIX,saxyit.com
 DOMAIN-SUFFIX,saxysec.com
 DOMAIN-SUFFIX,scdncloud.com
 DOMAIN-SUFFIX,scdntop.com
@@ -63,4 +64,3 @@ DOMAIN-SUFFIX,trpcdn.com
 DOMAIN-SUFFIX,trpcdn.net
 DOMAIN-SUFFIX,whitecdnx.com
 DOMAIN-SUFFIX,zzcdnx.com
-DOMAIN-SUFFIX,saxyit.com

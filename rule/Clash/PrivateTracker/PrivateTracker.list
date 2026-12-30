@@ -1,17 +1,16 @@
 # NAME: PrivateTracker
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 03:12:57
-# DOMAIN: 118
+# UPDATED: 2026-12-31 07:43:56
+# DOMAIN: 116
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 108
 # IP-CIDR: 4
-# TOTAL: 233
+# TOTAL: 231
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
 DOMAIN,1337.abcvg.info
 DOMAIN,admin.52ywp.com
-DOMAIN,announce.augrains.com
 DOMAIN,archive.torrentonline.cc
 DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
 DOMAIN,bt1.archive.org
@@ -64,7 +63,6 @@ DOMAIN,tracker.23794.top
 DOMAIN,tracker.2550505.my
 DOMAIN,tracker.7471.top
 DOMAIN,tracker.aburaya.live
-DOMAIN,tracker.augrains.com
 DOMAIN,tracker.bittor.pw
 DOMAIN,tracker.bluefrog.pw
 DOMAIN,tracker.bunk.im
@@ -78,12 +76,12 @@ DOMAIN,tracker.edkj.club
 DOMAIN,tracker.evergarden.uk
 DOMAIN,tracker.fastpeer.top
 DOMAIN,tracker.filemail.com
-DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gcrenwp.top
 DOMAIN,tracker.gmi.gd
 DOMAIN,tracker.ilibr.org
 DOMAIN,tracker.internetwarriors.net
+DOMAIN,tracker.iperson.xyz
 DOMAIN,tracker.ixuexi.click
 DOMAIN,tracker.jdx3.org
 DOMAIN,tracker.kagami.blog

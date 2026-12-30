@@ -1,13 +1,13 @@
 # NAME: Advertising
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 03:12:57
+# UPDATED: 2026-12-31 07:43:56
 # DOMAIN: 16705
 # DOMAIN-KEYWORD: 122
-# DOMAIN-SUFFIX: 285119
+# DOMAIN-SUFFIX: 285838
 # IP-CIDR: 450
 # IP-CIDR6: 1
-# TOTAL: 302397
+# TOTAL: 303116
 payload:
   - DOMAIN-KEYWORD,-logging.nextmedia.com
   - DOMAIN-KEYWORD,-spiky.clevertap-prod.com

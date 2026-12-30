@@ -1,13 +1,13 @@
 # NAME: Global
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 03:12:57
-# DOMAIN: 162
+# UPDATED: 2026-12-31 07:43:56
+# DOMAIN: 163
 # DOMAIN-KEYWORD: 35
-# DOMAIN-SUFFIX: 26325
+# DOMAIN-SUFFIX: 26335
 # IP-CIDR: 90
 # IP-CIDR6: 4
-# TOTAL: 26616
+# TOTAL: 26627
 payload:
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,1e100

@@ -1,12 +1,12 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 03:12:57
+# UPDATED: 2026-12-31 07:43:56
 # DOMAIN: 55
 # DOMAIN-KEYWORD: 12
-# DOMAIN-SUFFIX: 108964
+# DOMAIN-SUFFIX: 108978
 # PROCESS-NAME: 9
-# TOTAL: 109040
+# TOTAL: 109054
 payload:
   - 'apd-pcdnvodstat.teg.tencent-cloud.net'
   - 'api.alibabacloud.com'
@@ -10256,6 +10256,10 @@ payload:
   - '+.allrace.com'
   - '+.allred.vip'
   - '+.allsafeip.com'
+  - '+.allsaints.group'
+  - '+.allsaints.site'
+  - '+.allsaints.tv'
+  - '+.allsaintsm.com'
   - '+.allsaintsmusic.com'
   - '+.allschool.com'
   - '+.allschoolcdn.com'
@@ -11525,6 +11529,9 @@ payload:
   - '+.aso114.com'
   - '+.aso120.com'
   - '+.asoasm.com'
+  - '+.asofme.com'
+  - '+.asofone.com'
+  - '+.asofone.xyz'
   - '+.asosde.com'
   - '+.asosoaiid.com'
   - '+.asp168.com'
@@ -17620,6 +17627,7 @@ payload:
   - '+.cddscj.com'
   - '+.cddsgk.com'
   - '+.cddwlkj.com'
+  - '+.cddyjy.com'
   - '+.cdeaa.com'
   - '+.cdedu.com'
   - '+.cdeledu.com'
@@ -18422,6 +18430,7 @@ payload:
   - '+.cgris.net'
   - '+.cgrpark.com'
   - '+.cgrzzl.com'
+  - '+.cgsan.com'
   - '+.cgsec.com'
   - '+.cgsfusion.com'
   - '+.cgsoft.net'
@@ -24971,6 +24980,7 @@ payload:
   - '+.cyservice.cn'
   - '+.cysq.com'
   - '+.cystool.com'
+  - '+.cysuo.com'
   - '+.cyswkj.com'
   - '+.cyswxa.com'
   - '+.cysygroup.com'
@@ -28182,6 +28192,7 @@ payload:
   - '+.doubaninfo.com'
   - '+.doubao-dev.com'
   - '+.doubao.cn'
+  - '+.doubao.link'
   - '+.doubaoapps.com'
   - '+.doubaocdn.com'
   - '+.doubaozhidao.com'
@@ -55329,6 +55340,7 @@ payload:
   - '+.kdclub.net'
   - '+.kdcnu.com'
   - '+.kdf.ink'
+  - '+.kdgalaxy.com'
   - '+.kdgcsoft.com'
   - '+.kdhaf.com'
   - '+.kdhj-edu.net'
@@ -71966,6 +71978,7 @@ payload:
   - '+.qianwanku.com'
   - '+.qianwen.com'
   - '+.qianwenai.com'
+  - '+.qianwenaiapi.com'
   - '+.qianxiangbank.com'
   - '+.qianxibj.net'
   - '+.qianximiye.com'
@@ -85611,6 +85624,7 @@ payload:
   - '+.tencentcloudlab.com'
   - '+.tencentcloudlive.cn'
   - '+.tencentcloudlive.com'
+  - '+.tencentcloudmaas.com'
   - '+.tencentcloudmarket.com'
   - '+.tencentcloudmq.cn'
   - '+.tencentcloudmq.com'

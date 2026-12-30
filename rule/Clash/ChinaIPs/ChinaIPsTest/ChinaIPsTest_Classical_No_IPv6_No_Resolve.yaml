@@ -1,10 +1,10 @@
 # NAME: ChinaIPsTest
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 04:10:59
-# IP-CIDR: 14541
-# IP-CIDR6: 5546
-# TOTAL: 20087
+# UPDATED: 2026-12-31 07:43:56
+# IP-CIDR: 14518
+# IP-CIDR6: 5562
+# TOTAL: 20080
 payload:
   - IP-CIDR,1.0.1.0/24,no-resolve
   - IP-CIDR,1.0.2.0/23,no-resolve
@@ -5994,11 +5994,7 @@ payload:
   - IP-CIDR,120.132.118.0/23,no-resolve
   - IP-CIDR,120.132.120.0/21,no-resolve
   - IP-CIDR,120.132.128.0/17,no-resolve
-  - IP-CIDR,120.132.128.0/22,no-resolve
-  - IP-CIDR,120.132.132.0/24,no-resolve
-  - IP-CIDR,120.132.133.0/24,no-resolve
-  - IP-CIDR,120.132.134.0/23,no-resolve
-  - IP-CIDR,120.132.136.0/21,no-resolve
+  - IP-CIDR,120.132.128.0/20,no-resolve
   - IP-CIDR,120.132.136.0/22,no-resolve
   - IP-CIDR,120.132.144.0/23,no-resolve
   - IP-CIDR,120.132.146.0/24,no-resolve
@@ -6068,14 +6064,6 @@ payload:
   - IP-CIDR,120.133.80.0/20,no-resolve
   - IP-CIDR,120.134.0.0/15,no-resolve
   - IP-CIDR,120.135.0.0/16,no-resolve
-  - IP-CIDR,120.135.1.0/24,no-resolve
-  - IP-CIDR,120.135.128.0/17,no-resolve
-  - IP-CIDR,120.135.16.0/20,no-resolve
-  - IP-CIDR,120.135.2.0/23,no-resolve
-  - IP-CIDR,120.135.32.0/19,no-resolve
-  - IP-CIDR,120.135.4.0/22,no-resolve
-  - IP-CIDR,120.135.64.0/18,no-resolve
-  - IP-CIDR,120.135.8.0/21,no-resolve
   - IP-CIDR,120.136.128.0/18,no-resolve
   - IP-CIDR,120.136.128.0/21,no-resolve
   - IP-CIDR,120.136.133.0/24,no-resolve
@@ -13088,9 +13076,7 @@ payload:
   - IP-CIDR,43.241.240.0/22,no-resolve
   - IP-CIDR,43.241.248.0/21,no-resolve
   - IP-CIDR,43.241.48.0/22,no-resolve
-  - IP-CIDR,43.241.48.0/23,no-resolve
   - IP-CIDR,43.241.48.0/24,no-resolve
-  - IP-CIDR,43.241.50.0/24,no-resolve
   - IP-CIDR,43.241.51.0/24,no-resolve
   - IP-CIDR,43.241.76.0/22,no-resolve
   - IP-CIDR,43.241.80.0/20,no-resolve
@@ -13863,7 +13849,6 @@ payload:
   - IP-CIDR,50.114.187.0/24,no-resolve
   - IP-CIDR,52.119.248.0/24,no-resolve
   - IP-CIDR,52.130.0.0/15,no-resolve
-  - IP-CIDR,52.130.93.0/24,no-resolve
   - IP-CIDR,52.144.224.192/26,no-resolve
   - IP-CIDR,52.144.225.0/26,no-resolve
   - IP-CIDR,52.80.0.0/14,no-resolve
@@ -14019,7 +14004,6 @@ payload:
   - IP-CIDR,58.83.0.0/16,no-resolve
   - IP-CIDR,58.83.0.0/20,no-resolve
   - IP-CIDR,58.83.128.0/17,no-resolve
-  - IP-CIDR,58.83.128.0/18,no-resolve
   - IP-CIDR,58.83.128.0/19,no-resolve
   - IP-CIDR,58.83.16.0/24,no-resolve
   - IP-CIDR,58.83.162.0/23,no-resolve
@@ -14030,15 +14014,8 @@ payload:
   - IP-CIDR,58.83.18.0/23,no-resolve
   - IP-CIDR,58.83.180.0/22,no-resolve
   - IP-CIDR,58.83.184.0/21,no-resolve
-  - IP-CIDR,58.83.192.0/19,no-resolve
   - IP-CIDR,58.83.20.0/22,no-resolve
-  - IP-CIDR,58.83.224.0/20,no-resolve
   - IP-CIDR,58.83.24.0/21,no-resolve
-  - IP-CIDR,58.83.240.0/21,no-resolve
-  - IP-CIDR,58.83.248.0/22,no-resolve
-  - IP-CIDR,58.83.252.0/23,no-resolve
-  - IP-CIDR,58.83.254.0/24,no-resolve
-  - IP-CIDR,58.83.255.0/24,no-resolve
   - IP-CIDR,58.83.32.0/19,no-resolve
   - IP-CIDR,58.83.64.0/18,no-resolve
   - IP-CIDR,58.87.64.0/18,no-resolve

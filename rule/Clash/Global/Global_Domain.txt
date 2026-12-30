@@ -1,19 +1,20 @@
 # NAME: Global
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 03:12:57
-# DOMAIN: 162
+# UPDATED: 2026-12-31 07:43:56
+# DOMAIN: 163
 # DOMAIN-KEYWORD: 35
-# DOMAIN-SUFFIX: 26325
+# DOMAIN-SUFFIX: 26335
 # IP-CIDR: 90
 # IP-CIDR6: 4
-# TOTAL: 26616
+# TOTAL: 26627
 1l-hit.mail.ru
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 ad4.mail.ru
 adfstat.yandex.ru
 adobeereg.com
+ads-api.twitter.com
 ads.yandex.com
 agb9r0ad.qllfkl.com
 ai.google.dev
@@ -3960,6 +3961,7 @@ yangzhi.app
 .blurams.com
 .blylq.buzz
 .blz-contentstack.com
+.blzstatic.com
 .bm-bank.ru
 .bmdru.com
 .bmfinn.com
@@ -12437,6 +12439,7 @@ yangzhi.app
 .instituteofwar.org
 .instructables.com
 .insuyo.xyz
+.int-azure-api.net
 .intagram.com
 .intagrm.com
 .intc.com
@@ -16475,6 +16478,7 @@ yangzhi.app
 .namgyalmonastery.org
 .namu.wiki
 .nan-net.com
+.nano.org
 .nanopool.org
 .nantobank.co.jp
 .nanyang.com
@@ -17302,6 +17306,7 @@ yangzhi.app
 .nudekenya.com
 .nudelive.com
 .nudematurewomenpics.com
+.nudeov.com
 .nudes7.com
 .nudespree.com
 .nudeteen.org
@@ -18792,6 +18797,7 @@ yangzhi.app
 .prostores.com
 .prostudiobeatscybersale.com
 .prothots.com
+.protobuf.dev
 .proton.me
 .protondb.com
 .protonmail.ch
@@ -19388,6 +19394,7 @@ yangzhi.app
 .regiongold.com
 .registerhulu.com
 .registeridm.com
+.regprivate.ru
 .reimu.net
 .relap.mail.ru
 .relateiq.com
@@ -20043,6 +20050,7 @@ yangzhi.app
 .screenwisetrendspanel.com
 .screw-my-wife.com
 .scribd.com
+.scriptcat.org
 .scripts-for-ucoz.ru
 .scriptspot.com
 .scrolller.com
@@ -23424,6 +23432,7 @@ yangzhi.app
 .usvimosquito.com
 .usvimosquitoproject.com
 .utdstc.com
+.utopia.cool
 .utopianpal.com
 .uu-gg.com
 .uug22.com
@@ -24149,6 +24158,7 @@ yangzhi.app
 .vmwservices.com
 .vmwxw.com
 .vnanchoi.ca
+.vneshtbank.ru
 .vnet.link
 .vnware.net
 .voa.gov
@@ -24947,6 +24957,7 @@ yangzhi.app
 .wilsoncenter.org
 .wimpmusic.com
 .windows-int.net
+.windows-ppe.net
 .windows.nl
 .windows8.hk
 .windowsazure.com

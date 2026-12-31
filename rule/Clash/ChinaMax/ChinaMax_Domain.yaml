@@ -1,14 +1,14 @@
 # NAME: ChinaMax
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-31 07:43:56
+# UPDATED: 2027-01-01 04:10:00
 # DOMAIN: 73
 # DOMAIN-KEYWORD: 12
 # DOMAIN-SUFFIX: 108978
-# IP-CIDR: 7214
+# IP-CIDR: 7213
 # IP-CIDR6: 3998
 # PROCESS-NAME: 9
-# TOTAL: 120284
+# TOTAL: 120283
 payload:
   - 'account-cn.alibabacloud.com'
   - 'apd-pcdnvodstat.teg.tencent-cloud.net'

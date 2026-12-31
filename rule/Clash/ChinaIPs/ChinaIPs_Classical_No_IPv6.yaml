@@ -1,7 +1,7 @@
 # NAME: ChinaIPs
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-30 04:10:59
+# UPDATED: 2027-01-01 04:10:00
 # IP-CIDR: 12554
 # IP-CIDR6: 5204
 # TOTAL: 17758
@@ -3739,6 +3739,7 @@ payload:
   - IP-CIDR,110.203.0.0/23
   - IP-CIDR,110.204.0.0/14
   - IP-CIDR,110.208.0.0/12
+  - IP-CIDR,110.211.0.0/22
   - IP-CIDR,110.211.0.0/23
   - IP-CIDR,110.218.0.0/15
   - IP-CIDR,110.228.0.0/14
@@ -6217,7 +6218,6 @@ payload:
   - IP-CIDR,138.113.236.0/23
   - IP-CIDR,138.113.242.0/24
   - IP-CIDR,138.113.30.0/24
-  - IP-CIDR,138.113.40.0/24
   - IP-CIDR,138.113.59.0/24
   - IP-CIDR,138.113.94.0/24
   - IP-CIDR,138.113.96.0/22

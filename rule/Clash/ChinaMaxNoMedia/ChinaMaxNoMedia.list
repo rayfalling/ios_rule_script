@@ -1,14 +1,14 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-31 07:43:56
+# UPDATED: 2027-01-01 04:10:00
 # DOMAIN: 48
 # DOMAIN-KEYWORD: 10
 # DOMAIN-SUFFIX: 108800
-# IP-CIDR: 7190
+# IP-CIDR: 7189
 # IP-CIDR6: 3969
 # PROCESS-NAME: 7
-# TOTAL: 120024
+# TOTAL: 120023
 DOMAIN,api.alibabacloud.com
 DOMAIN,api.blipsandchitz.me
 DOMAIN,blzddist1-a.akamaihd.net
@@ -112246,7 +112246,6 @@ IP-CIDR,138.113.222.0/24,no-resolve
 IP-CIDR,138.113.236.0/23,no-resolve
 IP-CIDR,138.113.242.0/24,no-resolve
 IP-CIDR,138.113.30.0/24,no-resolve
-IP-CIDR,138.113.40.0/24,no-resolve
 IP-CIDR,138.113.59.0/24,no-resolve
 IP-CIDR,138.113.60.0/24,no-resolve
 IP-CIDR,138.113.94.0/24,no-resolve

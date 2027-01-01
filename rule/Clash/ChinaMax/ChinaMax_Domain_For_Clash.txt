@@ -1,14 +1,14 @@
 # NAME: ChinaMax
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2027-01-01 04:10:00
+# UPDATED: 2027-01-02 04:10:02
 # DOMAIN: 73
 # DOMAIN-KEYWORD: 12
-# DOMAIN-SUFFIX: 108978
+# DOMAIN-SUFFIX: 109022
 # IP-CIDR: 7213
 # IP-CIDR6: 3998
 # PROCESS-NAME: 9
-# TOTAL: 120283
+# TOTAL: 120327
 account-cn.alibabacloud.com
 apd-pcdnvodstat.teg.tencent-cloud.net
 api.alibabacloud.com
@@ -5831,6 +5831,7 @@ yoo.gtimg.com
 +.5dfsd2.com
 +.5dgbgv941b.com
 +.5dgz.com
++.5dinc.com
 +.5ding.com
 +.5dmail.net
 +.5dplay.net
@@ -8949,6 +8950,7 @@ yoo.gtimg.com
 +.advance.ai
 +.advanced-microsemi.com
 +.advanced-pneumatics.com
++.advantagex.co
 +.advertcn.com
 +.adveteran.com
 +.advich.com
@@ -9084,6 +9086,7 @@ yoo.gtimg.com
 +.agelocer.com
 +.agenge.com
 +.agenow.com
++.agentos-worker.net
 +.agentscope.io
 +.agentyun.com
 +.agentzh.org
@@ -11675,6 +11678,7 @@ yoo.gtimg.com
 +.attomotion.com
 +.attop.com
 +.attri.mobi
++.attrifytech.com
 +.atuoyi.com
 +.atwbz.com
 +.atyomi.com
@@ -13937,6 +13941,7 @@ yoo.gtimg.com
 +.bidianer.com
 +.bidingxing.com
 +.bidizhaobiao.com
++.bidmatrixdsp.com
 +.bidns.net
 +.biduobao.com
 +.biduoxs.com
@@ -13979,6 +13984,7 @@ yoo.gtimg.com
 +.bigdatasafe.org
 +.bigdatastudy.net
 +.bigdatawuhan.com
++.bigdataxy.com
 +.bigddg.com
 +.bige0.com
 +.bigecko.com
@@ -17091,6 +17097,7 @@ yoo.gtimg.com
 +.casyueda.com
 +.catalike.com
 +.catalyst-loading.com
++.catarc.tech
 +.catcat321.com
 +.catchingdoll.com
 +.catchyrime.com
@@ -19179,6 +19186,7 @@ yoo.gtimg.com
 +.chiefpharma.com
 +.chieftin.org
 +.chietom.com
++.chiffonmai.cloud
 +.chihao.com
 +.chihealbio.com
 +.chiheba.com
@@ -28999,6 +29007,7 @@ yoo.gtimg.com
 +.dwywooden.com
 +.dwz.cn
 +.dwz.lc
++.dwz0.cc
 +.dwzhs.com
 +.dwzjd.com
 +.dx-job.com
@@ -30611,6 +30620,7 @@ yoo.gtimg.com
 +.eoacme3.com
 +.eoaluminium.com
 +.eobuwieplonline.com
++.eodeliver.com
 +.eoeandroid.com
 +.eoemarket.com
 +.eoemarket.net
@@ -31408,6 +31418,7 @@ yoo.gtimg.com
 +.ezhu.com
 +.ezhun.com
 +.ezhupei.com
++.ezijing.com
 +.eziot.com
 +.ezjhw.com
 +.ezlippi.com
@@ -40910,6 +40921,7 @@ yoo.gtimg.com
 +.hainanruiyuan.com
 +.hainanwangdai.com
 +.hainanyouxi.com
++.hainanyuanyu.com
 +.hainanyuyue.com
 +.hainanzuojia.com
 +.hainawater.com
@@ -42355,6 +42367,7 @@ yoo.gtimg.com
 +.healthcareyun.com
 +.healthcn.com
 +.healthjd.com
++.healthlinkiot.com
 +.healthpoint.cn
 +.healthpoint.com.cn
 +.healthr.com
@@ -42915,6 +42928,7 @@ yoo.gtimg.com
 +.heytapcs.com
 +.heytapdownload.com
 +.heytapugc.com
++.heytapvideomode.com
 +.heytea-co.com
 +.heytea.com
 +.heythings-iot.com
@@ -45822,6 +45836,7 @@ yoo.gtimg.com
 +.huayun.com
 +.huayunfl.com
 +.huayuzj.com
++.huazan.com
 +.huazhangautomation.com
 +.huazhanggroup.com
 +.huazhen-gs.com
@@ -48283,6 +48298,7 @@ yoo.gtimg.com
 +.iflyiot.com
 +.iflynote.com
 +.iflyos.cn
++.iflypix.com
 +.iflyread.cn
 +.iflyread.com
 +.iflyrec.com
@@ -55180,6 +55196,7 @@ yoo.gtimg.com
 +.kanshuge.com
 +.kanshushi.com
 +.kansp.com
++.kantai8.com
 +.kantao.net
 +.kantianqi.net
 +.kantsuu.com
@@ -55359,6 +55376,7 @@ yoo.gtimg.com
 +.kdclub.net
 +.kdcnu.com
 +.kdf.ink
++.kdfpy.com
 +.kdgalaxy.com
 +.kdgcsoft.com
 +.kdhaf.com
@@ -55808,6 +55826,8 @@ yoo.gtimg.com
 +.kingdee.com
 +.kingdee.com.tw
 +.kingdee.org
++.kingdeect.com
++.kingdeepay.com
 +.kingdeestar.com
 +.kingdeeyun.com
 +.kingdelgc.com
@@ -58107,6 +58127,7 @@ yoo.gtimg.com
 +.leisu.com
 +.leisu123.com
 +.leisuapi.com
++.leisudata.com
 +.leisurelypanda.com
 +.leitaibio.com
 +.leiting.com
@@ -63420,6 +63441,7 @@ yoo.gtimg.com
 +.mingjiudu.com
 +.mingjuyoupin.com
 +.minglian.com
++.mingluji.com
 +.minglunlaw.com
 +.minglv.cc
 +.minglv.com
@@ -63505,6 +63527,7 @@ yoo.gtimg.com
 +.minipacs.com
 +.miniprogramadmin.com
 +.minirizhi.com
++.miniscloud.com
 +.minisforum.com
 +.minishops.co
 +.miniso.com
@@ -64375,6 +64398,7 @@ yoo.gtimg.com
 +.moxz.net
 +.moyangmoyang.com
 +.moyann.com
++.moyincloud.com
 +.moyoyo.com
 +.moypk.com
 +.moyubuluo.com
@@ -65553,6 +65577,7 @@ yoo.gtimg.com
 +.nasgetinfo.com
 +.nasinet.com
 +.naslab.club
++.nassch.com
 +.nastcorp.com
 +.nasuiyile.com
 +.nasyeo.com
@@ -66385,6 +66410,7 @@ yoo.gtimg.com
 +.nightmare.press
 +.nihao.net
 +.nihaoafrica.org
++.nihaocdn.com
 +.nihaodd.com
 +.nihaorwanda.cn
 +.nihaotv.net
@@ -69225,6 +69251,7 @@ yoo.gtimg.com
 +.packsky.com
 +.packtom.com
 +.packty.com
++.packyapi.com
 +.pacmantwo.com
 +.pacs-plus.com
 +.pactera.com
@@ -72440,6 +72467,7 @@ yoo.gtimg.com
 +.qingyun.com
 +.qingyuntrip.com
 +.qingyunzu.com
++.qingyxr.com
 +.qingzhanshi.com
 +.qingzhicheng.com
 +.qingzhiwenku.com
@@ -74970,6 +74998,7 @@ yoo.gtimg.com
 +.roadsignads.com
 +.roadtoempress.com
 +.roadwaygroup.com
++.roai.cloud
 +.roai.shop
 +.roaing.com
 +.robam.com
@@ -75318,6 +75347,7 @@ yoo.gtimg.com
 +.rthpc.com
 +.rtmap.com
 +.rtmobi.cc
++.rtnsvc.com
 +.rtprc.org
 +.rtrrx.com
 +.rtsaas.com
@@ -78008,6 +78038,7 @@ yoo.gtimg.com
 +.shanglushan.com
 +.shanglv51.com
 +.shangnaxue.net
++.shangou.com
 +.shangpin.com
 +.shangpinshou.com
 +.shangpo.com
@@ -81726,6 +81757,7 @@ yoo.gtimg.com
 +.spsicloudport.com
 +.spsisctgroup.com
 +.spsisncl.com
++.spsspro.com
 +.spst1.com
 +.spsy.org
 +.sptcc.com
@@ -85307,6 +85339,7 @@ yoo.gtimg.com
 +.tebie6.com
 +.tebiefuza.cloud
 +.teboncapital.com
++.tec-do.com
 +.tec73.com
 +.tecenet.com
 +.tech-long.com
@@ -86347,6 +86380,7 @@ yoo.gtimg.com
 +.tianheoil.com
 +.tianhepiano.com
 +.tianheplaza.com
++.tianheshiye.com
 +.tianhetech.com
 +.tianhongchina.com
 +.tianhonglaser.com
@@ -93751,6 +93785,7 @@ yoo.gtimg.com
 +.wkdimg.com
 +.wkdty.com
 +.wkepu.com
++.wkfm.net
 +.wkhub.com
 +.wkimg.com
 +.wklken.me
@@ -95847,6 +95882,7 @@ yoo.gtimg.com
 +.xfannix.com
 +.xfaqwlw.com
 +.xfb315.com
++.xfb365.com
 +.xfbst.com
 +.xfcjn.com
 +.xfcn.com
@@ -96267,6 +96303,7 @@ yoo.gtimg.com
 +.xianyang888.com
 +.xianyongyong.com
 +.xianyouhe.com
++.xianyu.com
 +.xianyu.mobi
 +.xianyuange.com
 +.xianyudanji.net
@@ -96602,6 +96639,7 @@ yoo.gtimg.com
 +.xiaopaotec.com
 +.xiaopeiqing.com
 +.xiaopeng.com
++.xiaopeng.link
 +.xiaophy.com
 +.xiaopi.com
 +.xiaopinchuxing.com
@@ -98914,6 +98952,7 @@ yoo.gtimg.com
 +.xunfei.cn
 +.xunfeia.com
 +.xunfeib.com
++.xunfeihealthcare.com
 +.xunfeivr.com
 +.xunfeixxj.com
 +.xungejiang.com
@@ -102146,6 +102185,7 @@ yoo.gtimg.com
 +.yonjan.com
 +.yonkersz.com
 +.yonlive.com
++.yonsuite.com
 +.yonthin.com
 +.yonyou.com
 +.yonyouaud.com
@@ -103416,6 +103456,7 @@ yoo.gtimg.com
 +.yundangnet.com
 +.yundaomen.com
 +.yundasys.com
++.yundeeiot.com
 +.yundianseo.com
 +.yundiantech.com
 +.yundingdun.com
@@ -103567,6 +103608,7 @@ yoo.gtimg.com
 +.yunmianqian.com
 +.yunmoseo.com
 +.yunmoxing.com
++.yunmu.plus
 +.yunn-tech.com
 +.yunna.me
 +.yunnan.vip
@@ -104039,6 +104081,7 @@ yoo.gtimg.com
 +.yxtidc.com
 +.yxtk.xyz
 +.yxttzb.com
++.yxtv.online
 +.yxtvg.com
 +.yxuankeji.com
 +.yxun.net
@@ -107803,6 +107846,7 @@ yoo.gtimg.com
 +.zmnjtwx.com
 +.zmnoa.com
 +.zmnxbc.com
++.zmoyun.com
 +.zmpal.com
 +.zmqh.com
 +.zmqmt.com

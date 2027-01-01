@@ -1,10 +1,10 @@
 # NAME: EasyPrivacy
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2027-01-01 04:10:00
+# UPDATED: 2027-01-02 04:10:02
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 40789
-# TOTAL: 40793
+# DOMAIN-SUFFIX: 40790
+# TOTAL: 40794
 payload:
   - DOMAIN,_adobe_analytics.js
   - DOMAIN,_chartbeat.js
@@ -25935,6 +25935,7 @@ payload:
   - DOMAIN-SUFFIX,rzpjyz.pasona.co.jp
   - DOMAIN-SUFFIX,s-adobe.wacoal.jp
   - DOMAIN-SUFFIX,s-adobeanalytics.vice.com
+  - DOMAIN-SUFFIX,s-cdn.anthropic.com
   - DOMAIN-SUFFIX,s-omniture.yell.com
   - DOMAIN-SUFFIX,s-onetag.com
   - DOMAIN-SUFFIX,s-sitecatalyst.work.shiseido.co.jp

@@ -1,13 +1,13 @@
 # NAME: ChinaTest
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2026-12-31 07:43:56
+# UPDATED: 2027-01-02 04:10:02
 # DOMAIN: 23
 # DOMAIN-KEYWORD: 10
-# DOMAIN-SUFFIX: 107768
+# DOMAIN-SUFFIX: 107815
 # IP-CIDR: 11
 # IP-CIDR6: 4
-# TOTAL: 107816
+# TOTAL: 107863
 payload:
   - DOMAIN-KEYWORD,-cn
   - DOMAIN-KEYWORD,.tmall.com

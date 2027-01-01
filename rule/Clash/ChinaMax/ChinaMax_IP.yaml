@@ -1,14 +1,14 @@
 # NAME: ChinaMax
 # AUTHOR: rayfalling (based on blackmatrix7)
 # REPO: https://github.com/rayfalling/ios_rule_script
-# UPDATED: 2027-01-01 04:10:00
+# UPDATED: 2027-01-02 04:10:02
 # DOMAIN: 73
 # DOMAIN-KEYWORD: 12
-# DOMAIN-SUFFIX: 108978
+# DOMAIN-SUFFIX: 109022
 # IP-CIDR: 7213
 # IP-CIDR6: 3998
 # PROCESS-NAME: 9
-# TOTAL: 120283
+# TOTAL: 120327
 payload:
   - '1.0.1.0/24'
   - '1.0.2.0/23'
